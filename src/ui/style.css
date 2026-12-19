@@ -1,0 +1,532 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+/* Each colour is a light and a dark value; `color-scheme` picks one. With no
+   `data-theme` the browser follows the system setting. */
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#ffffff, #16181d);
+  --surface: light-dark(#f5f6f8, #1f2229);
+  --border: light-dark(#e2e5ea, #2e323b);
+  --text: light-dark(#1f2328, #e6e8ec);
+  --muted: light-dark(#667085, #98a2b3);
+  --accent: light-dark(#4f46e5, #818cf8);
+  --accent-text: light-dark(#ffffff, #11131a);
+  --warn-bg: light-dark(#fff4d6, #3d3212);
+  --warn-text: light-dark(#6b4a00, #ffdf8a);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font:
+    13px / 1.45 system-ui,
+    -apple-system,
+    "Segoe UI",
+    sans-serif;
+}
+
+/* A popup sizes itself to its content; the side panel fills what the browser gives it. */
+body.popup {
+  width: 440px;
+  height: 580px;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: 6px;
+  padding: 5px 10px;
+}
+
+button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+
+button.primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-text);
+  font-weight: 600;
+}
+
+button.link {
+  border: 0;
+  padding: 0;
+  background: none;
+  color: var(--accent);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+header,
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 6px 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+h1 {
+  margin: 0 6px;
+  font-size: 15px;
+}
+
+.spacer {
+  flex: 1;
+}
+
+main {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.icon-button {
+  display: inline-flex;
+  padding: 6px;
+  border: 0;
+  background: none;
+  color: var(--muted);
+}
+
+.icon-button:hover:not(:disabled) {
+  background: var(--surface);
+  color: var(--text);
+}
+
+.icon-button.active {
+  color: #e5a50a;
+}
+
+.spinning svg {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spinning svg {
+    animation: none;
+  }
+}
+
+.notice {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 7px 12px;
+  background: var(--warn-bg);
+  color: var(--warn-text);
+  overflow-wrap: anywhere;
+}
+
+.empty {
+  margin: auto;
+  padding: 24px;
+  text-align: center;
+  color: var(--muted);
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.dot {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+/* The colour picker of an account, drawn as a larger dot */
+.swatch {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.swatch::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+.swatch::-webkit-color-swatch,
+.swatch::-moz-color-swatch {
+  border: 0;
+  border-radius: 50%;
+}
+
+/* Account filter */
+.chips {
+  display: flex;
+  gap: 6px;
+  padding: 8px;
+  overflow-x: auto;
+  border-bottom: 1px solid var(--border);
+  flex: none;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  border-radius: 999px;
+  padding: 3px 10px;
+}
+
+.chip[aria-selected="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.chip b {
+  font-size: 11px;
+}
+
+/* Message list */
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.row {
+  position: relative;
+  border-bottom: 1px solid var(--border);
+}
+
+.row-main {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  padding: 8px 10px 8px 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  text-align: left;
+}
+
+.row:hover,
+.row:focus-within {
+  background: var(--surface);
+}
+
+.stripe {
+  flex: none;
+  width: 3px;
+  border-radius: 0 3px 3px 0;
+}
+
+.row-text {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.row-top {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--muted);
+}
+
+.row-top svg {
+  flex: none;
+  width: 13px;
+  height: 13px;
+}
+
+.row-top .starred {
+  display: inline-flex;
+  color: #e5a50a;
+}
+
+.sender {
+  flex: 1;
+  color: var(--text);
+}
+
+.sender,
+.subject,
+.snippet {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.snippet,
+time {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+time {
+  flex: none;
+}
+
+.row.unread .sender,
+.row.unread .subject {
+  font-weight: 700;
+}
+
+.row.unread .sender::before {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 6px;
+  border-radius: 50%;
+  /* Neutral, so it cannot be taken for an account colour. */
+  background: var(--text);
+}
+
+.row-actions {
+  position: absolute;
+  top: 4px;
+  right: 6px;
+  display: none;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+}
+
+.row:hover .row-actions,
+.row:focus-within .row-actions {
+  display: flex;
+}
+
+/* Reader */
+.reader {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+
+.headers {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.headers h2 {
+  margin: 0 0 6px;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+.meta {
+  display: flex;
+  gap: 6px;
+  overflow-wrap: anywhere;
+}
+
+.meta time {
+  margin-left: auto;
+}
+
+.body {
+  flex: 1;
+  min-height: 200px;
+  width: 100%;
+  border: 0;
+  background: #fff;
+}
+
+.body.plain {
+  margin: 0;
+  padding: 12px;
+  overflow: auto;
+  background: none;
+  font: inherit;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* Forms */
+.compose,
+.settings {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+}
+
+.compose {
+  flex: 1;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+label > span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+label.check {
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+label.check > span {
+  color: var(--text);
+  font-size: 13px;
+}
+
+input[type="text"],
+input[type="password"],
+select,
+textarea {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+}
+
+textarea {
+  flex: 1;
+  min-height: 160px;
+  resize: none;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.settings section,
+.settings form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.settings section {
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.settings section:last-child {
+  border-bottom: 0;
+}
+
+.settings label,
+.settings form,
+.accounts {
+  width: 100%;
+}
+
+.settings h3,
+.settings p {
+  margin: 0;
+}
+
+.settings h3 {
+  font-size: 13px;
+}
+
+.settings code {
+  user-select: all;
+  overflow-wrap: anywhere;
+}
+
+.accounts {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.accounts li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 0;
+}
+
+.account-name {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.account-name small {
+  color: var(--muted);
+}
+
+/* "Load more", under the last message */
+.more {
+  list-style: none;
+  padding: 10px;
+  text-align: center;
+}
+
+.more button {
+  width: 100%;
+  padding: 7px;
+}
