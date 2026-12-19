@@ -1,0 +1,89 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    # A push that changes only prose has nothing for the gates below to check.
+    # Markdown is still linted: `lint:docs` covers the whole tree, so the next
+    # code push reads every page, and every pull request runs it regardless -
+    # `paths-ignore` here is on `push` only, so a required check never waits on
+    # a workflow that did not start.
+    paths-ignore:
+      - "**/*.md"
+      - "docs/**"
+      - "LICENSE"
+      - ".github/ISSUE_TEMPLATE/**"
+      - ".github/FUNDING.yml"
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # PRs land as a squash merge, so the message that reaches `main` - the one the
+  # version bump and CHANGELOG.md are derived from - is the PR title, and no
+  # hook can see it: `commit-msg` only runs on the commits inside the branch.
+  # This validates the title's shape; the full rule set (scope-enum, the revert
+  # and breaking footers) stays in commitlint.config.js, where a title with no
+  # body could never satisfy it.
+  pr-title:
+    name: Validate PR title
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      pull-requests: read # read the title; the action reports through its own check run
+    steps:
+      # Default type list is conventional-commit-types, the same set commitlint
+      # enforces here - see CONTRIBUTING.md -> Commit messages.
+      - uses: amannn/action-semantic-pull-request@66e72920af32222769c386d81f89656ebcb6d6d5 # v6.1.4
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          # A branch's own commits are already gated by the hook, and they are
+          # squashed away on merge - only the title survives.
+          validateSingleCommit: false
+
+  check:
+    name: Typecheck, lint, test, build, end-to-end, docs
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Setup Node and pnpm
+        uses: ./.github/actions/setup-node-pnpm
+
+      - name: Typecheck
+        run: pnpm compile
+
+      - name: Lint
+        run: pnpm lint
+
+      - name: Unit tests
+        run: pnpm test
+
+      - name: Build unpacked extensions (chrome + firefox)
+        run: pnpm build
+
+      # The end-to-end check loads the built extension into Chromium and drives
+      # the popup against test/mock-server.mjs - no mail provider is contacted.
+      - name: Install Chromium for the end-to-end check
+        run: pnpm exec playwright install --with-deps chromium
+
+      - name: End-to-end check
+        run: pnpm smoke
+
+      # `!cancelled()`: a red test above must not swallow the Markdown result.
+      # Rule set + rationale for each disabled rule: .markdownlint-cli2.jsonc
+      - name: Lint Markdown
+        if: ${{ !cancelled() }}
+        run: pnpm lint:docs

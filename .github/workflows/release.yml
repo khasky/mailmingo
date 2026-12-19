@@ -1,0 +1,163 @@
+name: Release Extension Builds
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Existing release tag to package, for example v0.1.0"
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-extension-${{ github.event.inputs.tag || github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build and attach browser zips
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    # Only this job publishes - `gh release create/upload` needs write access to releases.
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.inputs.tag || github.ref }}
+          # Shallow on purpose: nothing here reads history. `release-notes.mjs`
+          # parses CHANGELOG.md, and the only git call is the `git rev-parse
+          # --verify` tag check below - which needs the tag ref, not its
+          # ancestry, hence `fetch-tags` instead of a full clone.
+          fetch-depth: 1
+          fetch-tags: true
+          persist-credentials: false
+
+      # Runs before `pnpm install` below on purpose: the dispatch input picks the
+      # checked-out ref, and install would execute that ref's dependency lifecycle
+      # scripts. Gating the tag first (shape, package.json match, ref exists) means an
+      # unvalidated ref never reaches an install.
+      - name: Validate release version
+        id: release
+        shell: bash
+        # The dispatch input is attacker-controlled, so it reaches this script
+        # through the environment, never through `${{ }}` interpolation - the
+        # expansion happens before bash parses the line, so a crafted tag would
+        # run as shell. Later steps interpolate `steps.release.outputs.version`
+        # instead, which the regex gate below has already validated.
+        env:
+          DISPATCH_TAG: ${{ github.event.inputs.tag }}
+        run: |
+          set -euo pipefail
+
+          tag="${GITHUB_REF_NAME}"
+          if [ "${GITHUB_EVENT_NAME}" = "workflow_dispatch" ]; then
+            tag="$DISPATCH_TAG"
+          fi
+
+          if ! [[ "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "::error::release tag must look like v1.2.3, got '$tag'"
+            exit 1
+          fi
+
+          version="${tag#v}"
+          package_version="$(node -p "require('./package.json').version")"
+          if [ "$package_version" != "$version" ]; then
+            echo "::error::tag $tag does not match package.json version $package_version"
+            exit 1
+          fi
+
+          git rev-parse --verify --quiet "$tag" >/dev/null
+
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+
+      - name: Setup Node and pnpm
+        uses: ./.github/actions/setup-node-pnpm
+
+      # ci.yml's gate minus the end-to-end check and `pnpm lint:docs`: a tag is cut
+      # from main, where ci.yml already ran both, and Markdown cannot change a
+      # shipped artifact. Everything that can still differ at a tag is repeated here.
+      - name: Typecheck
+        run: pnpm compile
+
+      - name: Lint
+        run: pnpm lint
+
+      - name: Unit tests
+        run: pnpm test
+
+      # The OAuth client IDs are public identifiers, not secrets, so they are
+      # repository variables. Unset, the build ships without a default and each
+      # user enters a client ID of their own in the settings.
+      - name: Build browser packages
+        env:
+          WXT_GOOGLE_CLIENT_ID: ${{ vars.WXT_GOOGLE_CLIENT_ID }}
+          WXT_MICROSOFT_CLIENT_ID: ${{ vars.WXT_MICROSOFT_CLIENT_ID }}
+        run: pnpm zip:all
+
+      # Every check that reads the shipped bytes runs HERE, ahead of the release
+      # upload below - the order is the gate: once `gh release upload` has run,
+      # the artifact has already left the runner.
+      - name: Verify release artifacts
+        shell: bash
+        env:
+          VERSION: ${{ steps.release.outputs.version }}
+        run: |
+          set -euo pipefail
+
+          for target in chrome-mv3 edge-mv3 firefox-mv2 safari-mv2; do
+            test -d ".output/$target"
+            TARGET="$target" node -e "const fs = require('fs'); const m = JSON.parse(fs.readFileSync('.output/' + process.env.TARGET + '/manifest.json', 'utf8')); if (m.version !== process.env.VERSION) { throw new Error(process.env.TARGET + ' manifest version ' + m.version + ' !== ' + process.env.VERSION); }"
+          done
+
+          expected=(
+            ".output/mailmingo-$VERSION-chrome.zip"
+            ".output/mailmingo-$VERSION-edge.zip"
+            ".output/mailmingo-$VERSION-firefox.zip"
+            ".output/mailmingo-$VERSION-safari.zip"
+            ".output/mailmingo-$VERSION-sources.zip"
+          )
+
+          for artifact in "${expected[@]}"; do
+            test -f "$artifact"
+          done
+
+      - name: Generate release notes
+        env:
+          VERSION: ${{ steps.release.outputs.version }}
+        run: node scripts/release-notes.mjs "${VERSION}" release-notes.md
+
+      - name: Upload workflow artifact
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: mailmingo-${{ steps.release.outputs.version }}-extension-builds
+          path: |
+            .output/mailmingo-${{ steps.release.outputs.version }}-*.zip
+            release-notes.md
+          if-no-files-found: error
+
+      - name: Create or update draft GitHub release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.release.outputs.tag }}
+          VERSION: ${{ steps.release.outputs.version }}
+        run: |
+          set -euo pipefail
+
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" .output/mailmingo-"$VERSION"-*.zip --clobber
+            gh release edit "$TAG" --title "$VERSION" --notes-file release-notes.md
+            exit 0
+          fi
+
+          gh release create "$TAG" .output/mailmingo-"$VERSION"-*.zip \
+            --draft \
+            --title "$VERSION" \
+            --notes-file release-notes.md \
+            --verify-tag
