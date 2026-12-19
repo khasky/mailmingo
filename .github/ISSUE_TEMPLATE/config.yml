@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Read the README first
+    url: https://github.com/khasky/mailmingo#readme
+    about: Supported providers and browsers, and how to connect each kind of account.
+  - name: Report a security vulnerability
+    url: https://github.com/khasky/mailmingo/security/advisories/new
+    about: Please report security issues privately, not as public issues.
+  - name: Support the project
+    url: https://github.com/sponsors/khasky
+    about: If Mailmingo is useful to you, you can support its development.
