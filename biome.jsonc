@@ -1,0 +1,53 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
+  "vcs": { "enabled": true, "clientKind": "git", "useIgnoreFile": true },
+  "files": {
+    "includes": ["**", "!public", "!**/*.md", "!pnpm-lock.yaml"]
+  },
+  "formatter": { "enabled": true, "indentStyle": "space", "indentWidth": 2, "lineWidth": 320 },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "preset": "recommended",
+      "correctness": {
+        "noUnusedVariables": "warn",
+        "noUnusedFunctionParameters": "warn",
+        "noUnusedImports": "warn",
+
+        // Component/hook rules, enabled by name.
+        // Biome gates these behind its `react` domain, which auto-activates only when
+        // a `react` dependency is present. This is Preact, so the whole group had
+        // never run once. Listing the
+        // ones that hold for Preact keeps the gate meaningful.
+        "noNestedComponentDefinitions": "error",
+        "useHookAtTopLevel": "error",
+        "noChildrenProp": "error",
+        "noRenderReturnValue": "error",
+        "noVoidElementsWithChildren": "error",
+
+        // Not enabled: the rule is syntactic, so a setter or a ref passed into a helper
+        // reads as a missing dependency. The omissions carry their reason at the hook.
+        "useExhaustiveDependencies": "off"
+      },
+      "suspicious": {
+        "noExplicitAny": "warn",
+        "noDuplicateJsxProps": "error",
+        "noDuplicatedSpreadProps": "error"
+      },
+      // Both listed by name for the reason the correctness block gives: the `react`
+      // domain that would carry them never activates on Preact.
+      "security": { "noDangerouslySetInnerHtml": "error", "noDangerouslySetInnerHtmlWithChildren": "error" },
+      "style": { "noNonNullAssertion": "off" }
+    }
+  },
+  "overrides": [
+    // A provider answers with JSON whose shape only the call site knows, so the
+    // request helpers default their result to `any` and each caller narrows it.
+    { "includes": ["src/providers/**"], "linter": { "rules": { "suspicious": { "noExplicitAny": "off" } } } },
+    // The end-to-end check reads what a user would see, which is `innerText` by
+    // definition; `textContent` would count hidden nodes too.
+    { "includes": ["scripts/smoke.mjs"], "linter": { "rules": { "performance": { "useDomNodeTextContent": "off" } } } }
+  ],
+  "assist": { "actions": { "source": { "organizeImports": "on" } } },
+  "css": { "formatter": { "enabled": true }, "linter": { "enabled": true } }
+}

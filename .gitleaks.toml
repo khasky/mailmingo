@@ -1,0 +1,3 @@
+# Extend the built-in gitleaks ruleset.
+[extend]
+useDefault = true
