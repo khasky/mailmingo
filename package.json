@@ -41,6 +41,7 @@
     "build:safari": "wxt build -b safari",
     "zip": "wxt zip -b chrome && wxt zip -b firefox",
     "zip:all": "wxt zip -b chrome && wxt zip -b edge && wxt zip -b firefox && wxt zip -b safari",
+    "zip:store": "wxt zip -b chrome --mode store && wxt zip -b edge --mode store",
     "compile": "tsc --noEmit",
     "test": "vitest run",
     "smoke": "node scripts/smoke.mjs",
