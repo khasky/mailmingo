@@ -20,13 +20,13 @@ The extension makes requests only to the mail APIs it supports. They run in the 
 | --- | --- |
 | `https://gmail.googleapis.com/*` | The Gmail REST API |
 | `https://graph.microsoft.com/*` | Microsoft Graph, for Outlook mailboxes |
-| `https://login.microsoftonline.com/*` | The Microsoft sign-in endpoint. The web auth flow opens it in the browser's own window; the extension makes no request to it |
 | `https://mail.proton.me/api/*` | The API of Proton's web app |
 
 ## What is not requested
 
 - **No content scripts and no access to the pages you visit.** The extension never reads or changes a web page, the mail sites included.
 - **No `tabs`, `cookies`, `webRequest` or `history`.** Opening a message on the provider's site uses `tabs.create`, which needs no permission. Sign-in does not read cookies: the browser's own auth window holds the provider's session.
+- **No host permission for the sign-in pages.** Google and Microsoft sign-in open in the browser's own auth window; the extension makes no request to them.
 - **No `<all_urls>`.** A message's remote images load only after you allow them, inside a sandboxed frame, as ordinary page requests rather than through the extension's host permissions.
 
 ## What leaves the browser

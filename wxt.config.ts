@@ -21,7 +21,7 @@ export default defineConfig({
     name: "Mailmingo",
     description: "One inbox for several mail accounts: Gmail, Outlook and Proton Mail, read and reply from the toolbar or side panel.",
     permissions: ["storage", "alarms", "notifications", "identity"],
-    host_permissions: ["https://gmail.googleapis.com/*", "https://graph.microsoft.com/*", "https://login.microsoftonline.com/*", "https://mail.proton.me/api/*", ...extraHosts],
+    host_permissions: ["https://gmail.googleapis.com/*", "https://graph.microsoft.com/*", "https://mail.proton.me/api/*", ...extraHosts],
     action: { default_title: "Mailmingo", default_icon: ICONS },
     icons: ICONS,
     ...(browser === "firefox" ? { browser_specific_settings: { gecko: { id: "mailmingo@khasky.github.io", strict_min_version: "128.0" } } } : { key: CHROMIUM_KEY }),
