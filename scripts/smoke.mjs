@@ -36,7 +36,8 @@ const profile = mkdtempSync(join(tmpdir(), "mailmingo-smoke-"));
 const context = await chromium.launchPersistentContext(profile, {
   channel: "chromium",
   headless: !headed,
-  args: [`--disable-extensions-except=${extension}`, `--load-extension=${extension}`],
+  // The checks look for the English interface, whatever language the machine runs in.
+  args: [`--disable-extensions-except=${extension}`, `--load-extension=${extension}`, "--lang=en-US"],
 });
 
 try {

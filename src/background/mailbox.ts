@@ -1,13 +1,14 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
-// Everything the UI can ask for. All provider traffic goes through here, so
-// tokens are renewed in one place and the popup can close mid-request.
 import { browser } from "wxt/browser";
 import * as gmail from "../providers/gmail";
 import * as outlook from "../providers/outlook";
 import { createProtonApi, type ProtonApi } from "../providers/proton/client";
 import * as proton from "../providers/proton/mail";
 import { AuthRequiredError } from "../shared/errors";
+// Everything the UI can ask for. All provider traffic goes through here, so
+// tokens are renewed in one place and the popup can close mid-request.
+import { t } from "../shared/i18n";
 import { horizon, mergedCount } from "../shared/inbox";
 import type { Handlers } from "../shared/rpc";
 import type { Account, InboxPage, InboxState, MessageAction, MessageSummary } from "../shared/types";
@@ -69,7 +70,7 @@ async function fetchUnread(account: Account): Promise<number> {
 
 async function findAccount(id: string): Promise<Account> {
   const account = (await store.getAccounts()).find((entry) => entry.id === id);
-  if (!account) throw new Error("This account was removed.");
+  if (!account) throw new Error(t("errorAccountRemoved"));
   return account;
 }
 
@@ -100,7 +101,7 @@ async function announce(account: Account, messages: MessageSummary[]): Promise<v
   await browser.notifications.create(`mail:${account.id}:${first.id}`, {
     type: "basic",
     iconUrl: browser.runtime.getURL("/icons/icon-128.png"),
-    title: fresh.length === 1 ? first.from.name || first.from.email : `${fresh.length} new messages`,
+    title: fresh.length === 1 ? first.from.name || first.from.email : t("notificationNewMessages", String(fresh.length)),
     message: fresh.length === 1 ? first.subject || "(no subject)" : account.email,
     contextMessage: account.email,
   });

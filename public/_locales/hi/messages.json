@@ -1,0 +1,325 @@
+{
+  "extName": {
+    "message": "Mailmingo"
+  },
+  "extDescription": {
+    "message": "Gmail, Outlook और Proton Mail के लिए एक ही इनबॉक्स। टूलबार या साइड पैनल से पढ़ें, जवाब दें और भेजें।"
+  },
+  "loading": {
+    "message": "लोड हो रहा है…"
+  },
+  "dismiss": {
+    "message": "बंद करें"
+  },
+  "titleMessage": {
+    "message": "संदेश"
+  },
+  "titleCompose": {
+    "message": "नया संदेश"
+  },
+  "titleReply": {
+    "message": "जवाब दें"
+  },
+  "titleSettings": {
+    "message": "खाते और सेटिंग"
+  },
+  "backToInbox": {
+    "message": "इनबॉक्स पर वापस जाएं"
+  },
+  "refresh": {
+    "message": "रीफ़्रेश करें"
+  },
+  "openSidePanel": {
+    "message": "साइड पैनल में खोलें"
+  },
+  "noAccounts": {
+    "message": "अभी कोई ईमेल खाता नहीं है।"
+  },
+  "addAccount": {
+    "message": "खाता जोड़ें"
+  },
+  "filterAll": {
+    "message": "सभी"
+  },
+  "signIn": {
+    "message": "साइन इन करें"
+  },
+  "inboxEmpty": {
+    "message": "इनबॉक्स खाली है।"
+  },
+  "openIn": {
+    "message": "$SITE$ में खोलें",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "markRead": {
+    "message": "पढ़ा गया के रूप में चिह्नित करें"
+  },
+  "markUnread": {
+    "message": "नहीं पढ़ा गया के रूप में चिह्नित करें"
+  },
+  "star": {
+    "message": "तारांकित करें"
+  },
+  "unstar": {
+    "message": "तारा हटाएं"
+  },
+  "archive": {
+    "message": "संग्रहित करें"
+  },
+  "trash": {
+    "message": "ट्रैश में ले जाएं"
+  },
+  "loadMore": {
+    "message": "और लोड करें"
+  },
+  "noSubject": {
+    "message": "(कोई विषय नहीं)"
+  },
+  "unknownSender": {
+    "message": "(अज्ञात प्रेषक)"
+  },
+  "metaTo": {
+    "message": "प्रति: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "alice@example.com, bob@example.com"
+      }
+    }
+  },
+  "metaCc": {
+    "message": "Cc: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "carol@example.com"
+      }
+    }
+  },
+  "imagesHidden": {
+    "message": "बाहरी इमेज छिपाई गई हैं।"
+  },
+  "showImages": {
+    "message": "इमेज दिखाएं"
+  },
+  "fieldFrom": {
+    "message": "प्रेषक"
+  },
+  "fieldTo": {
+    "message": "प्रति"
+  },
+  "fieldSubject": {
+    "message": "विषय"
+  },
+  "send": {
+    "message": "भेजें"
+  },
+  "sending": {
+    "message": "भेजा जा रहा है…"
+  },
+  "discard": {
+    "message": "खारिज करें"
+  },
+  "recipientsInvalid": {
+    "message": "पाने वालों के ईमेल पते कॉमा से अलग करके डालें।"
+  },
+  "crossAccountNote": {
+    "message": "यह संदेश उस खाते से नहीं भेजा जा रहा जिस पर मूल संदेश आया था, इसलिए इससे नई बातचीत शुरू होगी।"
+  },
+  "replyQuoteHeader": {
+    "message": "$DATE$ को, $NAME$ ने लिखा:",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "12/19/2026, 10:30 AM"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Alice"
+      }
+    }
+  },
+  "accounts": {
+    "message": "खाते"
+  },
+  "accountsNone": {
+    "message": "अभी कोई नहीं।"
+  },
+  "accountColour": {
+    "message": "खाते का रंग"
+  },
+  "accountColourOf": {
+    "message": "$EMAIL$ का रंग",
+    "placeholders": {
+      "email": {
+        "content": "$1",
+        "example": "alice@example.com"
+      }
+    }
+  },
+  "accountSignedOut": {
+    "message": "साइन आउट हो गया, दोबारा कनेक्ट करने के लिए इसे फिर से जोड़ें"
+  },
+  "remove": {
+    "message": "हटाएं"
+  },
+  "addProvider": {
+    "message": "$PROVIDER$ जोड़ें",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "googleClientId": {
+    "message": "Google OAuth क्लाइंट आईडी"
+  },
+  "googleHelp": {
+    "message": "Google Cloud में “Web application” प्रकार का OAuth क्लाइंट बनाएं, Gmail API चालू करें और यह रीडायरेक्ट URI जोड़ें:"
+  },
+  "microsoftClientId": {
+    "message": "Microsoft ऐप्लिकेशन (क्लाइंट) आईडी"
+  },
+  "microsoftHelp": {
+    "message": "Outlook.com, Hotmail और Microsoft 365 के लिए। Microsoft Entra में “Single-page application” प्लैटफ़ॉर्म वाला ऐप रजिस्टर करें, इंप्लिसिट फ़्लो के लिए ऐक्सेस टोकन की अनुमति दें और यह रीडायरेक्ट URI जोड़ें:"
+  },
+  "noAuthFlow": {
+    "message": "इस ब्राउज़र में वेब ऑथेंटिकेशन फ़्लो नहीं है, इसलिए इसमें $PROVIDER$ से साइन इन उपलब्ध नहीं है।",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "signInWith": {
+    "message": "$PROVIDER$ से साइन इन करें",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "waitingFor": {
+    "message": "$PROVIDER$ का इंतज़ार है…",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "protonSignIn": {
+    "message": "Proton में साइन इन करें"
+  },
+  "protonUsername": {
+    "message": "ईमेल या उपयोगकर्ता नाम"
+  },
+  "password": {
+    "message": "पासवर्ड"
+  },
+  "protonTotp": {
+    "message": "टू-फ़ैक्टर कोड (अगर चालू हो)"
+  },
+  "protonRemember": {
+    "message": "ब्राउज़र रीस्टार्ट होने के बाद भी साइन इन रहें (सेशन और कुंजी का पासवर्ड इस डिवाइस पर सेव रहेगा)"
+  },
+  "protonCaptcha": {
+    "message": "Proton पहले CAPTCHA हल करवाना चाहता है। इसे Proton के पेज पर पूरा करें, फिर यहां दोबारा साइन इन करें।"
+  },
+  "protonCaptchaLink": {
+    "message": "Proton का पुष्टि पेज खोलें"
+  },
+  "protonNote": {
+    "message": "Proton का कोई सार्वजनिक API नहीं है: यह वही API इस्तेमाल करता है जो उसका वेब ऐप करता है, और पासवर्ड सिर्फ़ इसी एक्सटेंशन के अंदर प्रोसेस होता है।"
+  },
+  "signingIn": {
+    "message": "साइन इन हो रहा है…"
+  },
+  "appearance": {
+    "message": "रंग-रूप"
+  },
+  "theme": {
+    "message": "थीम"
+  },
+  "themeSystem": {
+    "message": "सिस्टम"
+  },
+  "themeLight": {
+    "message": "हल्की"
+  },
+  "themeDark": {
+    "message": "गहरी"
+  },
+  "notifications": {
+    "message": "सूचनाएं"
+  },
+  "notifyNewMail": {
+    "message": "नया ईमेल आने पर सूचना दिखाएं"
+  },
+  "notificationNewMessages": {
+    "message": "नए संदेश: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorAuthRequired": {
+    "message": "इस खाते का इस्तेमाल जारी रखने के लिए दोबारा साइन इन करें।"
+  },
+  "errorAccountRemoved": {
+    "message": "यह खाता हटा दिया गया है।"
+  },
+  "errorClientIdMissing": {
+    "message": "पहले सेटिंग में अपनी $PROVIDER$ क्लाइंट आईडी डालें।",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "errorSignInFailed": {
+    "message": "$PROVIDER$ से साइन इन नहीं हो सका: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      },
+      "reason": {
+        "content": "$2",
+        "example": "access_denied"
+      }
+    }
+  },
+  "errorNoToken": {
+    "message": "कोई टोकन नहीं मिला"
+  },
+  "errorProtonSecurityKey": {
+    "message": "यह खाता दूसरे फ़ैक्टर के तौर पर सिर्फ़ सुरक्षा कुंजी की अनुमति देता है, जो Mailmingo में काम नहीं करती।"
+  },
+  "errorProtonTotpNeeded": {
+    "message": "इस खाते में टू-फ़ैक्टर ऑथेंटिकेशन चालू है: 6 अंकों का कोड डालें और दोबारा साइन इन करें।"
+  },
+  "errorProtonTwoPasswords": {
+    "message": "अलग मेलबॉक्स पासवर्ड वाले खाते काम नहीं करते।"
+  },
+  "errorProtonWrongPassword": {
+    "message": "Proton खाते की कुंजी अनलॉक नहीं हो सकी: क्या पासवर्ड गलत है?"
+  },
+  "errorProtonNoKey": {
+    "message": "इस Proton खाते में इस्तेमाल करने लायक कोई एन्क्रिप्शन कुंजी नहीं है।"
+  },
+  "errorProtonNoAddress": {
+    "message": "इस Proton खाते में कोई चालू पता नहीं है।"
+  }
+}

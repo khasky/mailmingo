@@ -1,0 +1,325 @@
+{
+  "extName": {
+    "message": "Mailmingo"
+  },
+  "extDescription": {
+    "message": "Viena gautųjų dėžutė Gmail, Outlook ir Proton Mail. Skaitykite, atsakykite ir siųskite iš įrankių juostos arba šoninio skydelio."
+  },
+  "loading": {
+    "message": "Įkeliama…"
+  },
+  "dismiss": {
+    "message": "Uždaryti"
+  },
+  "titleMessage": {
+    "message": "Laiškas"
+  },
+  "titleCompose": {
+    "message": "Naujas laiškas"
+  },
+  "titleReply": {
+    "message": "Atsakyti"
+  },
+  "titleSettings": {
+    "message": "Paskyros ir nustatymai"
+  },
+  "backToInbox": {
+    "message": "Atgal į gautuosius"
+  },
+  "refresh": {
+    "message": "Atnaujinti"
+  },
+  "openSidePanel": {
+    "message": "Atidaryti šoniniame skydelyje"
+  },
+  "noAccounts": {
+    "message": "Pašto paskyrų dar nėra."
+  },
+  "addAccount": {
+    "message": "Pridėti paskyrą"
+  },
+  "filterAll": {
+    "message": "Visi"
+  },
+  "signIn": {
+    "message": "Prisijungti"
+  },
+  "inboxEmpty": {
+    "message": "Gautųjų aplankas tuščias."
+  },
+  "openIn": {
+    "message": "Atidaryti svetainėje $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "markRead": {
+    "message": "Pažymėti kaip skaitytą"
+  },
+  "markUnread": {
+    "message": "Pažymėti kaip neskaitytą"
+  },
+  "star": {
+    "message": "Pažymėti žvaigždute"
+  },
+  "unstar": {
+    "message": "Pašalinti žvaigždutę"
+  },
+  "archive": {
+    "message": "Archyvuoti"
+  },
+  "trash": {
+    "message": "Perkelti į šiukšliadėžę"
+  },
+  "loadMore": {
+    "message": "Įkelti daugiau"
+  },
+  "noSubject": {
+    "message": "(be temos)"
+  },
+  "unknownSender": {
+    "message": "(nežinomas siuntėjas)"
+  },
+  "metaTo": {
+    "message": "Kam: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "alice@example.com, bob@example.com"
+      }
+    }
+  },
+  "metaCc": {
+    "message": "Kopija: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "carol@example.com"
+      }
+    }
+  },
+  "imagesHidden": {
+    "message": "Išoriniai vaizdai paslėpti."
+  },
+  "showImages": {
+    "message": "Rodyti vaizdus"
+  },
+  "fieldFrom": {
+    "message": "Nuo"
+  },
+  "fieldTo": {
+    "message": "Kam"
+  },
+  "fieldSubject": {
+    "message": "Tema"
+  },
+  "send": {
+    "message": "Siųsti"
+  },
+  "sending": {
+    "message": "Siunčiama…"
+  },
+  "discard": {
+    "message": "Atmesti"
+  },
+  "recipientsInvalid": {
+    "message": "Gavėjus nurodykite el. pašto adresais, atskirtais kableliais."
+  },
+  "crossAccountNote": {
+    "message": "Atsakymas siunčiamas ne iš tos paskyros, į kurią atėjo laiškas, todėl jis pradės naują pokalbį."
+  },
+  "replyQuoteHeader": {
+    "message": "$DATE$, $NAME$ rašė:",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "12/19/2026, 10:30 AM"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Alice"
+      }
+    }
+  },
+  "accounts": {
+    "message": "Paskyros"
+  },
+  "accountsNone": {
+    "message": "Kol kas nėra."
+  },
+  "accountColour": {
+    "message": "Paskyros spalva"
+  },
+  "accountColourOf": {
+    "message": "Paskyros $EMAIL$ spalva",
+    "placeholders": {
+      "email": {
+        "content": "$1",
+        "example": "alice@example.com"
+      }
+    }
+  },
+  "accountSignedOut": {
+    "message": "atsijungta, pridėkite paskyrą iš naujo, kad vėl prijungtumėte"
+  },
+  "remove": {
+    "message": "Pašalinti"
+  },
+  "addProvider": {
+    "message": "Pridėti $PROVIDER$ paskyrą",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "googleClientId": {
+    "message": "Google OAuth kliento ID"
+  },
+  "googleHelp": {
+    "message": "Google Cloud sukurkite “Web application” tipo OAuth klientą su įjungta Gmail API ir šiuo peradresavimo URI:"
+  },
+  "microsoftClientId": {
+    "message": "Microsoft programos (kliento) ID"
+  },
+  "microsoftHelp": {
+    "message": "Skirta Outlook.com, Hotmail ir Microsoft 365. Užregistruokite programą Microsoft Entra su platforma “Single-page application”, leiskite prieigos raktus numanomam srautui ir nurodykite šį peradresavimo URI:"
+  },
+  "noAuthFlow": {
+    "message": "Ši naršyklė nepalaiko žiniatinklio autentifikavimo, todėl prisijungti per $PROVIDER$ joje negalima.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "signInWith": {
+    "message": "Prisijungti per $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "waitingFor": {
+    "message": "Laukiama $PROVIDER$…",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "protonSignIn": {
+    "message": "Prisijungti prie Proton"
+  },
+  "protonUsername": {
+    "message": "El. paštas arba naudotojo vardas"
+  },
+  "password": {
+    "message": "Slaptažodis"
+  },
+  "protonTotp": {
+    "message": "Dviejų veiksnių kodas (jei įjungta)"
+  },
+  "protonRemember": {
+    "message": "Likti prisijungus iš naujo paleidus naršyklę (seansas ir rakto slaptažodis saugomi šiame įrenginyje)"
+  },
+  "protonCaptcha": {
+    "message": "Proton prašo pirmiausia išspręsti CAPTCHA. Išspręskite ją Proton puslapyje, tada čia prisijunkite dar kartą."
+  },
+  "protonCaptchaLink": {
+    "message": "Atidaryti Proton patvirtinimo puslapį"
+  },
+  "protonNote": {
+    "message": "Proton neturi viešos API: naudojama ta pati, kurią naudoja jo žiniatinklio programa, o slaptažodis apdorojamas tik šiame plėtinyje."
+  },
+  "signingIn": {
+    "message": "Jungiamasi…"
+  },
+  "appearance": {
+    "message": "Išvaizda"
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "themeSystem": {
+    "message": "Sistemos"
+  },
+  "themeLight": {
+    "message": "Šviesi"
+  },
+  "themeDark": {
+    "message": "Tamsi"
+  },
+  "notifications": {
+    "message": "Pranešimai"
+  },
+  "notifyNewMail": {
+    "message": "Rodyti pranešimą, kai gaunamas naujas laiškas"
+  },
+  "notificationNewMessages": {
+    "message": "Nauji laiškai: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorAuthRequired": {
+    "message": "Prisijunkite iš naujo, kad galėtumėte toliau naudotis šia paskyra."
+  },
+  "errorAccountRemoved": {
+    "message": "Ši paskyra pašalinta."
+  },
+  "errorClientIdMissing": {
+    "message": "Pirmiausia nustatymuose nurodykite $PROVIDER$ kliento ID.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "errorSignInFailed": {
+    "message": "Nepavyko prisijungti per $PROVIDER$: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      },
+      "reason": {
+        "content": "$2",
+        "example": "access_denied"
+      }
+    }
+  },
+  "errorNoToken": {
+    "message": "prieigos raktas negautas"
+  },
+  "errorProtonSecurityKey": {
+    "message": "Šioje paskyroje antruoju veiksniu gali būti tik saugos raktas, o Mailmingo jo nepalaiko."
+  },
+  "errorProtonTotpNeeded": {
+    "message": "Šioje paskyroje įjungtas dviejų veiksnių autentifikavimas: įveskite 6 skaitmenų kodą ir prisijunkite dar kartą."
+  },
+  "errorProtonTwoPasswords": {
+    "message": "Paskyros su atskiru pašto dėžutės slaptažodžiu nepalaikomos."
+  },
+  "errorProtonWrongPassword": {
+    "message": "Nepavyko atrakinti Proton paskyros rakto: neteisingas slaptažodis?"
+  },
+  "errorProtonNoKey": {
+    "message": "Ši Proton paskyra neturi tinkamo šifravimo rakto."
+  },
+  "errorProtonNoAddress": {
+    "message": "Ši Proton paskyra neturi aktyvaus adreso."
+  }
+}

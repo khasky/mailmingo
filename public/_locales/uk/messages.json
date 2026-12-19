@@ -1,0 +1,325 @@
+{
+  "extName": {
+    "message": "Mailmingo"
+  },
+  "extDescription": {
+    "message": "Одна скринька для Gmail, Outlook і Proton Mail. Читайте, відповідайте й надсилайте листи з панелі інструментів або бічної панелі."
+  },
+  "loading": {
+    "message": "Завантаження…"
+  },
+  "dismiss": {
+    "message": "Закрити"
+  },
+  "titleMessage": {
+    "message": "Лист"
+  },
+  "titleCompose": {
+    "message": "Новий лист"
+  },
+  "titleReply": {
+    "message": "Відповісти"
+  },
+  "titleSettings": {
+    "message": "Облікові записи й налаштування"
+  },
+  "backToInbox": {
+    "message": "Назад до вхідних"
+  },
+  "refresh": {
+    "message": "Оновити"
+  },
+  "openSidePanel": {
+    "message": "Відкрити в бічній панелі"
+  },
+  "noAccounts": {
+    "message": "Поштових облікових записів ще немає."
+  },
+  "addAccount": {
+    "message": "Додати обліковий запис"
+  },
+  "filterAll": {
+    "message": "Усі"
+  },
+  "signIn": {
+    "message": "Увійти"
+  },
+  "inboxEmpty": {
+    "message": "У вхідних порожньо."
+  },
+  "openIn": {
+    "message": "Відкрити в $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "markRead": {
+    "message": "Позначити як прочитане"
+  },
+  "markUnread": {
+    "message": "Позначити як непрочитане"
+  },
+  "star": {
+    "message": "Позначити зірочкою"
+  },
+  "unstar": {
+    "message": "Зняти зірочку"
+  },
+  "archive": {
+    "message": "Архівувати"
+  },
+  "trash": {
+    "message": "Перемістити в кошик"
+  },
+  "loadMore": {
+    "message": "Завантажити ще"
+  },
+  "noSubject": {
+    "message": "(без теми)"
+  },
+  "unknownSender": {
+    "message": "(невідомий відправник)"
+  },
+  "metaTo": {
+    "message": "Кому: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "alice@example.com, bob@example.com"
+      }
+    }
+  },
+  "metaCc": {
+    "message": "Копія: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "carol@example.com"
+      }
+    }
+  },
+  "imagesHidden": {
+    "message": "Зовнішні зображення приховано."
+  },
+  "showImages": {
+    "message": "Показати зображення"
+  },
+  "fieldFrom": {
+    "message": "Від"
+  },
+  "fieldTo": {
+    "message": "Кому"
+  },
+  "fieldSubject": {
+    "message": "Тема"
+  },
+  "send": {
+    "message": "Надіслати"
+  },
+  "sending": {
+    "message": "Надсилання…"
+  },
+  "discard": {
+    "message": "Видалити чернетку"
+  },
+  "recipientsInvalid": {
+    "message": "Укажіть одержувачів: адреси електронної пошти через кому."
+  },
+  "crossAccountNote": {
+    "message": "Відповідь надсилається не з того облікового запису, на який надійшов лист, тому вона почне нове листування."
+  },
+  "replyQuoteHeader": {
+    "message": "$DATE$, $NAME$ пише:",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "12/19/2026, 10:30 AM"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Alice"
+      }
+    }
+  },
+  "accounts": {
+    "message": "Облікові записи"
+  },
+  "accountsNone": {
+    "message": "Поки що немає."
+  },
+  "accountColour": {
+    "message": "Колір облікового запису"
+  },
+  "accountColourOf": {
+    "message": "Колір облікового запису $EMAIL$",
+    "placeholders": {
+      "email": {
+        "content": "$1",
+        "example": "alice@example.com"
+      }
+    }
+  },
+  "accountSignedOut": {
+    "message": "вихід виконано, додайте обліковий запис знову, щоб підключити його"
+  },
+  "remove": {
+    "message": "Вилучити"
+  },
+  "addProvider": {
+    "message": "Додати $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "googleClientId": {
+    "message": "Ідентифікатор клієнта Google OAuth"
+  },
+  "googleHelp": {
+    "message": "Створіть у Google Cloud клієнт OAuth типу “Web application” з увімкненим Gmail API і цим URI переспрямування:"
+  },
+  "microsoftClientId": {
+    "message": "Ідентифікатор програми (клієнта) Microsoft"
+  },
+  "microsoftHelp": {
+    "message": "Для Outlook.com, Hotmail і Microsoft 365. Зареєструйте програму в Microsoft Entra з платформою “Single-page application”, дозвольте маркери доступу для неявного потоку та вкажіть цей URI переспрямування:"
+  },
+  "noAuthFlow": {
+    "message": "У цьому браузері немає вебавтентифікації, тому вхід через $PROVIDER$ у ньому недоступний.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "signInWith": {
+    "message": "Увійти через $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "waitingFor": {
+    "message": "Очікування $PROVIDER$…",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "protonSignIn": {
+    "message": "Увійти в Proton"
+  },
+  "protonUsername": {
+    "message": "Електронна адреса або ім’я користувача"
+  },
+  "password": {
+    "message": "Пароль"
+  },
+  "protonTotp": {
+    "message": "Код двоетапної перевірки (якщо ввімкнено)"
+  },
+  "protonRemember": {
+    "message": "Залишатися в системі після перезапуску браузера (сеанс і пароль ключа зберігаються на цьому пристрої)"
+  },
+  "protonCaptcha": {
+    "message": "Proton просить спершу пройти CAPTCHA. Пройдіть її на сторінці Proton, а потім увійдіть тут ще раз."
+  },
+  "protonCaptchaLink": {
+    "message": "Відкрити сторінку перевірки Proton"
+  },
+  "protonNote": {
+    "message": "Proton не має відкритого API: використовується той самий, що й у його вебпрограмі, а пароль обробляється лише всередині цього розширення."
+  },
+  "signingIn": {
+    "message": "Вхід…"
+  },
+  "appearance": {
+    "message": "Вигляд"
+  },
+  "theme": {
+    "message": "Тема"
+  },
+  "themeSystem": {
+    "message": "Системна"
+  },
+  "themeLight": {
+    "message": "Світла"
+  },
+  "themeDark": {
+    "message": "Темна"
+  },
+  "notifications": {
+    "message": "Сповіщення"
+  },
+  "notifyNewMail": {
+    "message": "Показувати сповіщення про нові листи"
+  },
+  "notificationNewMessages": {
+    "message": "Нові листи: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorAuthRequired": {
+    "message": "Увійдіть знову, щоб і далі користуватися цим обліковим записом."
+  },
+  "errorAccountRemoved": {
+    "message": "Цей обліковий запис вилучено."
+  },
+  "errorClientIdMissing": {
+    "message": "Спершу вкажіть ідентифікатор клієнта $PROVIDER$ у налаштуваннях.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "errorSignInFailed": {
+    "message": "Не вдалося ввійти через $PROVIDER$: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      },
+      "reason": {
+        "content": "$2",
+        "example": "access_denied"
+      }
+    }
+  },
+  "errorNoToken": {
+    "message": "маркер не отримано"
+  },
+  "errorProtonSecurityKey": {
+    "message": "У цьому обліковому записі другим чинником може бути лише ключ безпеки, а Mailmingo його не підтримує."
+  },
+  "errorProtonTotpNeeded": {
+    "message": "У цьому обліковому записі ввімкнено двоетапну перевірку: введіть 6-значний код і ввійдіть знову."
+  },
+  "errorProtonTwoPasswords": {
+    "message": "Облікові записи з окремим паролем поштової скриньки не підтримуються."
+  },
+  "errorProtonWrongPassword": {
+    "message": "Не вдалося розблокувати ключ облікового запису Proton: неправильний пароль?"
+  },
+  "errorProtonNoKey": {
+    "message": "У цьому обліковому записі Proton немає придатного ключа шифрування."
+  },
+  "errorProtonNoAddress": {
+    "message": "У цьому обліковому записі Proton немає активної адреси."
+  }
+}

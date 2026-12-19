@@ -1,0 +1,325 @@
+{
+  "extName": {
+    "message": "Mailmingo"
+  },
+  "extDescription": {
+    "message": "Un'unica casella per Gmail, Outlook e Proton Mail. Leggi, rispondi e invia dalla barra degli strumenti o dal pannello laterale."
+  },
+  "loading": {
+    "message": "Caricamento…"
+  },
+  "dismiss": {
+    "message": "Chiudi"
+  },
+  "titleMessage": {
+    "message": "Messaggio"
+  },
+  "titleCompose": {
+    "message": "Nuovo messaggio"
+  },
+  "titleReply": {
+    "message": "Rispondi"
+  },
+  "titleSettings": {
+    "message": "Account e impostazioni"
+  },
+  "backToInbox": {
+    "message": "Torna a Posta in arrivo"
+  },
+  "refresh": {
+    "message": "Aggiorna"
+  },
+  "openSidePanel": {
+    "message": "Apri nel riquadro laterale"
+  },
+  "noAccounts": {
+    "message": "Ancora nessun account di posta."
+  },
+  "addAccount": {
+    "message": "Aggiungi un account"
+  },
+  "filterAll": {
+    "message": "Tutti"
+  },
+  "signIn": {
+    "message": "Accedi"
+  },
+  "inboxEmpty": {
+    "message": "La posta in arrivo è vuota."
+  },
+  "openIn": {
+    "message": "Apri in $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "markRead": {
+    "message": "Segna come letto"
+  },
+  "markUnread": {
+    "message": "Segna come da leggere"
+  },
+  "star": {
+    "message": "Aggiungi stella"
+  },
+  "unstar": {
+    "message": "Rimuovi stella"
+  },
+  "archive": {
+    "message": "Archivia"
+  },
+  "trash": {
+    "message": "Sposta nel cestino"
+  },
+  "loadMore": {
+    "message": "Carica altri"
+  },
+  "noSubject": {
+    "message": "(nessun oggetto)"
+  },
+  "unknownSender": {
+    "message": "(mittente sconosciuto)"
+  },
+  "metaTo": {
+    "message": "A: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "alice@example.com, bob@example.com"
+      }
+    }
+  },
+  "metaCc": {
+    "message": "Cc: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "carol@example.com"
+      }
+    }
+  },
+  "imagesHidden": {
+    "message": "Le immagini remote sono nascoste."
+  },
+  "showImages": {
+    "message": "Mostra immagini"
+  },
+  "fieldFrom": {
+    "message": "Da"
+  },
+  "fieldTo": {
+    "message": "A"
+  },
+  "fieldSubject": {
+    "message": "Oggetto"
+  },
+  "send": {
+    "message": "Invia"
+  },
+  "sending": {
+    "message": "Invio in corso…"
+  },
+  "discard": {
+    "message": "Elimina bozza"
+  },
+  "recipientsInvalid": {
+    "message": "Inserisci i destinatari come indirizzi email separati da virgole."
+  },
+  "crossAccountNote": {
+    "message": "Inviato da un account diverso da quello che ha ricevuto il messaggio, quindi avvia una nuova conversazione."
+  },
+  "replyQuoteHeader": {
+    "message": "Il giorno $DATE$, $NAME$ ha scritto:",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "12/19/2026, 10:30 AM"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Alice"
+      }
+    }
+  },
+  "accounts": {
+    "message": "Account"
+  },
+  "accountsNone": {
+    "message": "Ancora nessuno."
+  },
+  "accountColour": {
+    "message": "Colore dell'account"
+  },
+  "accountColourOf": {
+    "message": "Colore di $EMAIL$",
+    "placeholders": {
+      "email": {
+        "content": "$1",
+        "example": "alice@example.com"
+      }
+    }
+  },
+  "accountSignedOut": {
+    "message": "disconnesso, aggiungilo di nuovo per ricollegarlo"
+  },
+  "remove": {
+    "message": "Rimuovi"
+  },
+  "addProvider": {
+    "message": "Aggiungi $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "googleClientId": {
+    "message": "ID client OAuth di Google"
+  },
+  "googleHelp": {
+    "message": "Crea un client OAuth di tipo “Web application” in Google Cloud con la Gmail API abilitata e questo URI di reindirizzamento:"
+  },
+  "microsoftClientId": {
+    "message": "ID applicazione (client) di Microsoft"
+  },
+  "microsoftHelp": {
+    "message": "Per Outlook.com, Hotmail e Microsoft 365. Registra un'app in Microsoft Entra con una piattaforma “Single-page application”, i token di accesso consentiti per il flusso implicito e questo URI di reindirizzamento:"
+  },
+  "noAuthFlow": {
+    "message": "Questo browser non dispone di un flusso di autenticazione web, quindi l'accesso con $PROVIDER$ non è disponibile qui.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "signInWith": {
+    "message": "Accedi con $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "waitingFor": {
+    "message": "In attesa di $PROVIDER$…",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "protonSignIn": {
+    "message": "Accedi a Proton"
+  },
+  "protonUsername": {
+    "message": "Email o nome utente"
+  },
+  "password": {
+    "message": "Password"
+  },
+  "protonTotp": {
+    "message": "Codice a due fattori (se attivo)"
+  },
+  "protonRemember": {
+    "message": "Rimani connesso dopo il riavvio del browser (conserva la sessione e la password della chiave su questo dispositivo)"
+  },
+  "protonCaptcha": {
+    "message": "Proton richiede prima di risolvere un CAPTCHA. Completalo sulla pagina di Proton, poi accedi di nuovo qui."
+  },
+  "protonCaptchaLink": {
+    "message": "Apri la pagina di verifica di Proton"
+  },
+  "protonNote": {
+    "message": "Proton non ha un'API pubblica: viene usata quella della sua app web, e la password è elaborata solo all'interno di questa estensione."
+  },
+  "signingIn": {
+    "message": "Accesso in corso…"
+  },
+  "appearance": {
+    "message": "Aspetto"
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "themeSystem": {
+    "message": "Sistema"
+  },
+  "themeLight": {
+    "message": "Chiaro"
+  },
+  "themeDark": {
+    "message": "Scuro"
+  },
+  "notifications": {
+    "message": "Notifiche"
+  },
+  "notifyNewMail": {
+    "message": "Mostra una notifica all'arrivo di nuova posta"
+  },
+  "notificationNewMessages": {
+    "message": "Nuovi messaggi: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorAuthRequired": {
+    "message": "Accedi di nuovo per continuare a usare questo account."
+  },
+  "errorAccountRemoved": {
+    "message": "Questo account è stato rimosso."
+  },
+  "errorClientIdMissing": {
+    "message": "Imposta prima il tuo ID client $PROVIDER$ nelle impostazioni.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "errorSignInFailed": {
+    "message": "Accesso con $PROVIDER$ non riuscito: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      },
+      "reason": {
+        "content": "$2",
+        "example": "access_denied"
+      }
+    }
+  },
+  "errorNoToken": {
+    "message": "nessun token restituito"
+  },
+  "errorProtonSecurityKey": {
+    "message": "Questo account consente solo una chiave di sicurezza come secondo fattore, che Mailmingo non supporta."
+  },
+  "errorProtonTotpNeeded": {
+    "message": "Questo account usa l'autenticazione a due fattori: inserisci il codice a 6 cifre e accedi di nuovo."
+  },
+  "errorProtonTwoPasswords": {
+    "message": "Gli account con una password della casella di posta separata non sono supportati."
+  },
+  "errorProtonWrongPassword": {
+    "message": "Impossibile sbloccare la chiave dell'account Proton: password errata?"
+  },
+  "errorProtonNoKey": {
+    "message": "Questo account Proton non ha una chiave di crittografia utilizzabile."
+  },
+  "errorProtonNoAddress": {
+    "message": "Questo account Proton non ha alcun indirizzo attivo."
+  }
+}

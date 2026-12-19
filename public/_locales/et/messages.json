@@ -1,0 +1,325 @@
+{
+  "extName": {
+    "message": "Mailmingo"
+  },
+  "extDescription": {
+    "message": "Üks postkast Gmaili, Outlooki ja Proton Maili jaoks. Loe, vasta ja saada tööriistaribalt või külgpaneelilt."
+  },
+  "loading": {
+    "message": "Laadimine…"
+  },
+  "dismiss": {
+    "message": "Sulge"
+  },
+  "titleMessage": {
+    "message": "Kiri"
+  },
+  "titleCompose": {
+    "message": "Uus kiri"
+  },
+  "titleReply": {
+    "message": "Vasta"
+  },
+  "titleSettings": {
+    "message": "Kontod ja seaded"
+  },
+  "backToInbox": {
+    "message": "Tagasi sisendkausta"
+  },
+  "refresh": {
+    "message": "Värskenda"
+  },
+  "openSidePanel": {
+    "message": "Ava külgpaneelil"
+  },
+  "noAccounts": {
+    "message": "Meilikontosid veel pole."
+  },
+  "addAccount": {
+    "message": "Lisa konto"
+  },
+  "filterAll": {
+    "message": "Kõik"
+  },
+  "signIn": {
+    "message": "Logi sisse"
+  },
+  "inboxEmpty": {
+    "message": "Sisendkaust on tühi."
+  },
+  "openIn": {
+    "message": "Ava teenuses $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "markRead": {
+    "message": "Märgi loetuks"
+  },
+  "markUnread": {
+    "message": "Märgi mitteloetuks"
+  },
+  "star": {
+    "message": "Märgi tärniga"
+  },
+  "unstar": {
+    "message": "Eemalda tärn"
+  },
+  "archive": {
+    "message": "Arhiivi"
+  },
+  "trash": {
+    "message": "Teisalda prügikasti"
+  },
+  "loadMore": {
+    "message": "Laadi veel"
+  },
+  "noSubject": {
+    "message": "(teema puudub)"
+  },
+  "unknownSender": {
+    "message": "(tundmatu saatja)"
+  },
+  "metaTo": {
+    "message": "Adressaat: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "alice@example.com, bob@example.com"
+      }
+    }
+  },
+  "metaCc": {
+    "message": "Koopia: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "carol@example.com"
+      }
+    }
+  },
+  "imagesHidden": {
+    "message": "Välised pildid on peidetud."
+  },
+  "showImages": {
+    "message": "Kuva pildid"
+  },
+  "fieldFrom": {
+    "message": "Saatja"
+  },
+  "fieldTo": {
+    "message": "Adressaat"
+  },
+  "fieldSubject": {
+    "message": "Teema"
+  },
+  "send": {
+    "message": "Saada"
+  },
+  "sending": {
+    "message": "Saatmine…"
+  },
+  "discard": {
+    "message": "Loobu"
+  },
+  "recipientsInvalid": {
+    "message": "Sisesta adressaadid komadega eraldatud meiliaadressidena."
+  },
+  "crossAccountNote": {
+    "message": "Vastus saadetakse teiselt kontolt kui see, kuhu kiri saabus, seega algab sellest uus vestlus."
+  },
+  "replyQuoteHeader": {
+    "message": "$NAME$ kirjutas $DATE$:",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "12/19/2026, 10:30 AM"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Alice"
+      }
+    }
+  },
+  "accounts": {
+    "message": "Kontod"
+  },
+  "accountsNone": {
+    "message": "Veel pole."
+  },
+  "accountColour": {
+    "message": "Konto värv"
+  },
+  "accountColourOf": {
+    "message": "Konto $EMAIL$ värv",
+    "placeholders": {
+      "email": {
+        "content": "$1",
+        "example": "alice@example.com"
+      }
+    }
+  },
+  "accountSignedOut": {
+    "message": "välja logitud, uuesti ühendamiseks lisa konto uuesti"
+  },
+  "remove": {
+    "message": "Eemalda"
+  },
+  "addProvider": {
+    "message": "Lisa teenuse $PROVIDER$ konto",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "googleClientId": {
+    "message": "Google OAuth kliendi ID"
+  },
+  "googleHelp": {
+    "message": "Loo Google Cloudis “Web application” tüüpi OAuth klient, millel on lubatud Gmail API ja see ümbersuunamise URI:"
+  },
+  "microsoftClientId": {
+    "message": "Microsofti rakenduse (kliendi) ID"
+  },
+  "microsoftHelp": {
+    "message": "Teenuste Outlook.com, Hotmail ja Microsoft 365 jaoks. Registreeri Microsoft Entras rakendus platvormiga “Single-page application”, luba kaudse voo jaoks pääsutõendid ja lisa see ümbersuunamise URI:"
+  },
+  "noAuthFlow": {
+    "message": "Sellel brauseril pole veebipõhist autentimisvoogu, seega ei saa selles teenusega $PROVIDER$ sisse logida.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "signInWith": {
+    "message": "Logi sisse teenusega $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "waitingFor": {
+    "message": "Ootel: $PROVIDER$…",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "protonSignIn": {
+    "message": "Logi Protonisse sisse"
+  },
+  "protonUsername": {
+    "message": "Meiliaadress või kasutajanimi"
+  },
+  "password": {
+    "message": "Parool"
+  },
+  "protonTotp": {
+    "message": "Kaheastmelise kinnitamise kood (kui on lubatud)"
+  },
+  "protonRemember": {
+    "message": "Jää sisselogituks ka pärast brauseri taaskäivitamist (seanss ja võtme parool säilitatakse selles seadmes)"
+  },
+  "protonCaptcha": {
+    "message": "Proton nõuab kõigepealt CAPTCHA lahendamist. Lahenda see Protoni lehel ja logi siis siin uuesti sisse."
+  },
+  "protonCaptchaLink": {
+    "message": "Ava Protoni kinnitusleht"
+  },
+  "protonNote": {
+    "message": "Protonil pole avalikku API-t: kasutatakse sama, mida kasutab tema veebirakendus, ja parooli töödeldakse ainult selle laienduse sees."
+  },
+  "signingIn": {
+    "message": "Sisselogimine…"
+  },
+  "appearance": {
+    "message": "Välimus"
+  },
+  "theme": {
+    "message": "Kujundus"
+  },
+  "themeSystem": {
+    "message": "Süsteemi"
+  },
+  "themeLight": {
+    "message": "Hele"
+  },
+  "themeDark": {
+    "message": "Tume"
+  },
+  "notifications": {
+    "message": "Märguanded"
+  },
+  "notifyNewMail": {
+    "message": "Kuva märguanne, kui saabub uus kiri"
+  },
+  "notificationNewMessages": {
+    "message": "Uusi kirju: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorAuthRequired": {
+    "message": "Selle konto kasutamise jätkamiseks logi uuesti sisse."
+  },
+  "errorAccountRemoved": {
+    "message": "See konto on eemaldatud."
+  },
+  "errorClientIdMissing": {
+    "message": "Määra esmalt seadetes teenuse $PROVIDER$ kliendi ID.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "errorSignInFailed": {
+    "message": "Teenusega $PROVIDER$ sisselogimine ebaõnnestus: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      },
+      "reason": {
+        "content": "$2",
+        "example": "access_denied"
+      }
+    }
+  },
+  "errorNoToken": {
+    "message": "tõendit ei tagastatud"
+  },
+  "errorProtonSecurityKey": {
+    "message": "See konto lubab teise tegurina ainult turvavõtit, mida Mailmingo ei toeta."
+  },
+  "errorProtonTotpNeeded": {
+    "message": "See konto kasutab kaheastmelist kinnitamist: sisesta 6-kohaline kood ja logi uuesti sisse."
+  },
+  "errorProtonTwoPasswords": {
+    "message": "Eraldi postkastiparooliga kontosid ei toetata."
+  },
+  "errorProtonWrongPassword": {
+    "message": "Protoni konto võtit ei õnnestunud avada: kas parool on vale?"
+  },
+  "errorProtonNoKey": {
+    "message": "Sellel Protoni kontol pole kasutatavat krüptimisvõtit."
+  },
+  "errorProtonNoAddress": {
+    "message": "Sellel Protoni kontol pole aktiivset aadressi."
+  }
+}

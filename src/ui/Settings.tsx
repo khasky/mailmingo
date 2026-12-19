@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 import { useState } from "preact/hooks";
+import { t } from "../shared/i18n";
 import { call } from "../shared/rpc";
 import type { AppState, Theme } from "../shared/types";
 import { accountColor, errorText, PROVIDER_NAMES } from "./format";
@@ -61,21 +62,21 @@ export function Settings({ state, onChanged }: { state: AppState; onChanged: () 
       {error && <div class="notice">{error}</div>}
 
       <section>
-        <h3>Accounts</h3>
-        {state.accounts.length === 0 && <p class="muted">None yet.</p>}
+        <h3>{t("accounts")}</h3>
+        {state.accounts.length === 0 && <p class="muted">{t("accountsNone")}</p>}
         <ul class="accounts">
           {state.accounts.map((account) => (
             <li key={account.id}>
-              <input type="color" class="swatch" title="Account colour" aria-label={`Colour of ${account.email}`} value={accountColor(state.accounts, account.id)} onChange={(event) => run("color", () => call("account.color", { id: account.id, color: event.currentTarget.value }))} />
+              <input type="color" class="swatch" title={t("accountColour")} aria-label={t("accountColourOf", account.email)} value={accountColor(state.accounts, account.id)} onChange={(event) => run("color", () => call("account.color", { id: account.id, color: event.currentTarget.value }))} />
               <span class="account-name">
                 {account.email}
                 <small>
                   {PROVIDER_NAMES[account.provider]}
-                  {account.needsLogin ? " · signed out, add it again to reconnect" : ""}
+                  {account.needsLogin ? ` · ${t("accountSignedOut")}` : ""}
                 </small>
               </span>
               <button type="button" disabled={Boolean(busy)} onClick={() => run("remove", () => call("account.remove", { id: account.id }))}>
-                Remove
+                {t("remove")}
               </button>
             </li>
           ))}
@@ -83,101 +84,100 @@ export function Settings({ state, onChanged }: { state: AppState; onChanged: () 
       </section>
 
       <section>
-        <h3>Add Gmail</h3>
+        <h3>{t("addProvider", PROVIDER_NAMES.gmail)}</h3>
         <label>
-          <span>Google OAuth client ID</span>
+          <span>{t("googleClientId")}</span>
           <input type="text" value={clientId} placeholder="1234-abc.apps.googleusercontent.com" onInput={(event) => setClientId(event.currentTarget.value)} />
         </label>
         {state.redirectUrl ? (
           <p class="muted">
-            Create a “Web application” OAuth client in Google Cloud with the Gmail API enabled and this redirect URI: <code>{state.redirectUrl}</code>
+            {t("googleHelp")} <code>{state.redirectUrl}</code>
           </p>
         ) : (
-          <p class="muted">This browser has no web auth flow, so Google sign-in is not available in it.</p>
+          <p class="muted">{t("noAuthFlow", "Google")}</p>
         )}
         <button type="button" class="primary" disabled={Boolean(busy) || !clientId.trim() || !state.redirectUrl} onClick={addGmail}>
-          {busy === "gmail" ? "Waiting for Google…" : "Sign in with Google"}
+          {t(busy === "gmail" ? "waitingFor" : "signInWith", "Google")}
         </button>
       </section>
 
       <section>
-        <h3>Add Outlook</h3>
+        <h3>{t("addProvider", PROVIDER_NAMES.outlook)}</h3>
         <label>
-          <span>Microsoft application (client) ID</span>
+          <span>{t("microsoftClientId")}</span>
           <input type="text" value={microsoftId} placeholder="00000000-0000-0000-0000-000000000000" onInput={(event) => setMicrosoftId(event.currentTarget.value)} />
         </label>
         {state.redirectUrl ? (
           <p class="muted">
-            For Outlook.com, Hotmail and Microsoft 365. Register an app in Microsoft Entra with a “Single-page application” platform, access tokens allowed for the implicit flow, and this redirect URI: <code>{state.redirectUrl}</code>
+            {t("microsoftHelp")} <code>{state.redirectUrl}</code>
           </p>
         ) : (
-          <p class="muted">This browser has no web auth flow, so Microsoft sign-in is not available in it.</p>
+          <p class="muted">{t("noAuthFlow", "Microsoft")}</p>
         )}
         <button type="button" class="primary" disabled={Boolean(busy) || !microsoftId.trim() || !state.redirectUrl} onClick={addOutlook}>
-          {busy === "outlook" ? "Waiting for Microsoft…" : "Sign in with Microsoft"}
+          {t(busy === "outlook" ? "waitingFor" : "signInWith", "Microsoft")}
         </button>
       </section>
 
       <section>
-        <h3>Add Proton Mail</h3>
+        <h3>{t("addProvider", PROVIDER_NAMES.proton)}</h3>
         {!protonOpen ? (
           <button type="button" class="primary" disabled={Boolean(busy)} onClick={() => setProtonOpen(true)}>
-            Sign in to Proton
+            {t("protonSignIn")}
           </button>
         ) : (
           <form onSubmit={addProton}>
             <label>
-              <span>Email or username</span>
+              <span>{t("protonUsername")}</span>
               <input type="text" required autocomplete="username" value={proton.username} onInput={(event) => setProton({ ...proton, username: event.currentTarget.value })} />
             </label>
             <label>
-              <span>Password</span>
+              <span>{t("password")}</span>
               <input type="password" required autocomplete="current-password" value={proton.password} onInput={(event) => setProton({ ...proton, password: event.currentTarget.value })} />
             </label>
             <label>
-              <span>Two-factor code (if enabled)</span>
+              <span>{t("protonTotp")}</span>
               <input type="text" inputmode="numeric" autocomplete="one-time-code" value={proton.totp} onInput={(event) => setProton({ ...proton, totp: event.currentTarget.value })} />
             </label>
             <label class="check">
               <input type="checkbox" checked={proton.remember} onChange={(event) => setProton({ ...proton, remember: event.currentTarget.checked })} />
-              <span>Stay signed in after the browser restarts (keeps the session and key password on this device)</span>
+              <span>{t("protonRemember")}</span>
             </label>
             {verifyUrl && (
               <div class="notice">
                 <span>
-                  Proton wants a CAPTCHA solved first.{" "}
+                  {t("protonCaptcha")}{" "}
                   <a href={verifyUrl} target="_blank" rel="noreferrer">
-                    Open Proton’s verification page
+                    {t("protonCaptchaLink")}
                   </a>
-                  , complete it, then sign in here again.
                 </span>
               </div>
             )}
-            <p class="muted">Proton has no public API: this uses the one its web app uses, and the password is processed only inside this extension.</p>
+            <p class="muted">{t("protonNote")}</p>
             <button type="submit" class="primary" disabled={Boolean(busy)}>
-              {busy === "proton" ? "Signing in…" : "Sign in"}
+              {t(busy === "proton" ? "signingIn" : "signIn")}
             </button>
           </form>
         )}
       </section>
 
       <section>
-        <h3>Appearance</h3>
+        <h3>{t("appearance")}</h3>
         <label>
-          <span>Theme</span>
+          <span>{t("theme")}</span>
           <select value={state.settings.theme} onChange={(event) => run("settings", () => call("settings.set", { theme: event.currentTarget.value as Theme }))}>
-            <option value="system">System</option>
-            <option value="light">Light</option>
-            <option value="dark">Dark</option>
+            <option value="system">{t("themeSystem")}</option>
+            <option value="light">{t("themeLight")}</option>
+            <option value="dark">{t("themeDark")}</option>
           </select>
         </label>
       </section>
 
       <section>
-        <h3>Notifications</h3>
+        <h3>{t("notifications")}</h3>
         <label class="check">
           <input type="checkbox" checked={state.settings.notifications} onChange={(event) => run("settings", () => call("settings.set", { notifications: event.currentTarget.checked }))} />
-          <span>Show a notification when new mail arrives</span>
+          <span>{t("notifyNewMail")}</span>
         </label>
       </section>
     </div>

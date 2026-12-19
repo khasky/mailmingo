@@ -1,0 +1,325 @@
+{
+  "extName": {
+    "message": "Mailmingo"
+  },
+  "extDescription": {
+    "message": "Egy postaláda a Gmailhez, az Outlookhoz és a Proton Mailhez. Olvasás, válasz és küldés az eszköztárról vagy az oldalpanelről."
+  },
+  "loading": {
+    "message": "Betöltés…"
+  },
+  "dismiss": {
+    "message": "Bezárás"
+  },
+  "titleMessage": {
+    "message": "Üzenet"
+  },
+  "titleCompose": {
+    "message": "Új üzenet"
+  },
+  "titleReply": {
+    "message": "Válasz"
+  },
+  "titleSettings": {
+    "message": "Fiókok és beállítások"
+  },
+  "backToInbox": {
+    "message": "Vissza a beérkező levelekhez"
+  },
+  "refresh": {
+    "message": "Frissítés"
+  },
+  "openSidePanel": {
+    "message": "Megnyitás az oldalpanelen"
+  },
+  "noAccounts": {
+    "message": "Még nincs levelezőfiók."
+  },
+  "addAccount": {
+    "message": "Fiók hozzáadása"
+  },
+  "filterAll": {
+    "message": "Összes"
+  },
+  "signIn": {
+    "message": "Bejelentkezés"
+  },
+  "inboxEmpty": {
+    "message": "A beérkező levelek mappája üres."
+  },
+  "openIn": {
+    "message": "Megnyitás itt: $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "markRead": {
+    "message": "Megjelölés olvasottként"
+  },
+  "markUnread": {
+    "message": "Megjelölés olvasatlanként"
+  },
+  "star": {
+    "message": "Csillagozás"
+  },
+  "unstar": {
+    "message": "Csillag eltávolítása"
+  },
+  "archive": {
+    "message": "Archiválás"
+  },
+  "trash": {
+    "message": "Áthelyezés a kukába"
+  },
+  "loadMore": {
+    "message": "Továbbiak betöltése"
+  },
+  "noSubject": {
+    "message": "(nincs tárgy)"
+  },
+  "unknownSender": {
+    "message": "(ismeretlen feladó)"
+  },
+  "metaTo": {
+    "message": "Címzett: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "alice@example.com, bob@example.com"
+      }
+    }
+  },
+  "metaCc": {
+    "message": "Másolat: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "carol@example.com"
+      }
+    }
+  },
+  "imagesHidden": {
+    "message": "A távoli képek el vannak rejtve."
+  },
+  "showImages": {
+    "message": "Képek megjelenítése"
+  },
+  "fieldFrom": {
+    "message": "Feladó"
+  },
+  "fieldTo": {
+    "message": "Címzett"
+  },
+  "fieldSubject": {
+    "message": "Tárgy"
+  },
+  "send": {
+    "message": "Küldés"
+  },
+  "sending": {
+    "message": "Küldés…"
+  },
+  "discard": {
+    "message": "Elvetés"
+  },
+  "recipientsInvalid": {
+    "message": "A címzetteket vesszővel elválasztott e-mail-címekként adja meg."
+  },
+  "crossAccountNote": {
+    "message": "Nem abból a fiókból küldi, amelyikbe az üzenet érkezett, ezért új beszélgetés indul."
+  },
+  "replyQuoteHeader": {
+    "message": "$NAME$ ezt írta (időpont: $DATE$):",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "12/19/2026, 10:30 AM"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Alice"
+      }
+    }
+  },
+  "accounts": {
+    "message": "Fiókok"
+  },
+  "accountsNone": {
+    "message": "Még nincs."
+  },
+  "accountColour": {
+    "message": "Fiók színe"
+  },
+  "accountColourOf": {
+    "message": "Fiók színe: $EMAIL$",
+    "placeholders": {
+      "email": {
+        "content": "$1",
+        "example": "alice@example.com"
+      }
+    }
+  },
+  "accountSignedOut": {
+    "message": "kijelentkezve, a csatlakozáshoz adja hozzá újra"
+  },
+  "remove": {
+    "message": "Eltávolítás"
+  },
+  "addProvider": {
+    "message": "$PROVIDER$ hozzáadása",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "googleClientId": {
+    "message": "Google OAuth ügyfél-azonosító"
+  },
+  "googleHelp": {
+    "message": "Hozzon létre egy “Web application” típusú OAuth-ügyfelet a Google Cloudban, engedélyezett Gmail API-val és ezzel az átirányítási URI-val:"
+  },
+  "microsoftClientId": {
+    "message": "Microsoft-alkalmazás (ügyfél) azonosítója"
+  },
+  "microsoftHelp": {
+    "message": "Outlook.com, Hotmail és Microsoft 365 esetén. Regisztráljon egy alkalmazást a Microsoft Entrában “Single-page application” platformmal, az implicit folyamathoz engedélyezett hozzáférési jogkivonatokkal és ezzel az átirányítási URI-val:"
+  },
+  "noAuthFlow": {
+    "message": "Ez a böngésző nem támogatja a webes hitelesítési folyamatot, ezért itt nem érhető el $PROVIDER$-bejelentkezés.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "signInWith": {
+    "message": "Bejelentkezés $PROVIDER$-fiókkal",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "waitingFor": {
+    "message": "Várakozás erre: $PROVIDER$…",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "protonSignIn": {
+    "message": "Bejelentkezés a Protonba"
+  },
+  "protonUsername": {
+    "message": "E-mail-cím vagy felhasználónév"
+  },
+  "password": {
+    "message": "Jelszó"
+  },
+  "protonTotp": {
+    "message": "Kétlépcsős kód (ha be van kapcsolva)"
+  },
+  "protonRemember": {
+    "message": "Maradjak bejelentkezve a böngésző újraindítása után is (a munkamenetet és a kulcs jelszavát ezen az eszközön tárolja)"
+  },
+  "protonCaptcha": {
+    "message": "A Proton előbb egy CAPTCHA megoldását kéri. Oldja meg a Proton oldalán, majd jelentkezzen be itt újra."
+  },
+  "protonCaptchaLink": {
+    "message": "A Proton ellenőrző oldalának megnyitása"
+  },
+  "protonNote": {
+    "message": "A Protonnak nincs nyilvános API-ja: a bővítmény azt használja, amelyet a Proton webalkalmazása, a jelszót pedig kizárólag ez a bővítmény dolgozza fel."
+  },
+  "signingIn": {
+    "message": "Bejelentkezés…"
+  },
+  "appearance": {
+    "message": "Megjelenés"
+  },
+  "theme": {
+    "message": "Téma"
+  },
+  "themeSystem": {
+    "message": "Rendszer"
+  },
+  "themeLight": {
+    "message": "Világos"
+  },
+  "themeDark": {
+    "message": "Sötét"
+  },
+  "notifications": {
+    "message": "Értesítések"
+  },
+  "notifyNewMail": {
+    "message": "Értesítés megjelenítése új levél érkezésekor"
+  },
+  "notificationNewMessages": {
+    "message": "Új üzenetek: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorAuthRequired": {
+    "message": "A fiók további használatához jelentkezzen be újra."
+  },
+  "errorAccountRemoved": {
+    "message": "Ezt a fiókot eltávolították."
+  },
+  "errorClientIdMissing": {
+    "message": "Előbb adjon meg $PROVIDER$ ügyfél-azonosítót a beállításokban.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "errorSignInFailed": {
+    "message": "Sikertelen $PROVIDER$-bejelentkezés: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      },
+      "reason": {
+        "content": "$2",
+        "example": "access_denied"
+      }
+    }
+  },
+  "errorNoToken": {
+    "message": "nem érkezett jogkivonat"
+  },
+  "errorProtonSecurityKey": {
+    "message": "Ez a fiók második tényezőként csak biztonsági kulcsot engedélyez, amelyet a Mailmingo nem támogat."
+  },
+  "errorProtonTotpNeeded": {
+    "message": "Ez a fiók kétlépcsős hitelesítést használ: adja meg a 6 számjegyű kódot, és jelentkezzen be újra."
+  },
+  "errorProtonTwoPasswords": {
+    "message": "A külön postafiókjelszót használó fiókok nem támogatottak."
+  },
+  "errorProtonWrongPassword": {
+    "message": "Nem sikerült feloldani a Proton-fiók kulcsát: hibás a jelszó?"
+  },
+  "errorProtonNoKey": {
+    "message": "Ennek a Proton-fióknak nincs használható titkosítási kulcsa."
+  },
+  "errorProtonNoAddress": {
+    "message": "Ennek a Proton-fióknak nincs aktív címe."
+  }
+}

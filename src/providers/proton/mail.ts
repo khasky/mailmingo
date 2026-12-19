@@ -1,9 +1,10 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
-// Proton Mail on top of the private API: sign-in, key unlocking, reading and
-// sending. Mail bodies are end-to-end encrypted, so all OpenPGP work happens here.
 import * as openpgp from "openpgp";
 import { INBOX_PAGE_SIZE } from "../../shared/config";
+// Proton Mail on top of the private API: sign-in, key unlocking, reading and
+// sending. Mail bodies are end-to-end encrypted, so all OpenPGP work happens here.
+import { t } from "../../shared/i18n";
 import { base64ToBytes, bytesToBase64, makeSnippet } from "../../shared/mime";
 import type { Address, InboxPage, MessageAction, MessageFull, MessageSummary, OutgoingMessage, ProtonLogin } from "../../shared/types";
 import { anonymousApi, createProtonApi, HUMAN_VERIFICATION, type ProtonApi, ProtonError, type ProtonSession } from "./client";
@@ -120,17 +121,17 @@ export async function login({ username, password, totp }: Omit<ProtonLogin, "rem
   try {
     const twoFactor: number = auth["2FA"]?.Enabled ?? 0;
     if (twoFactor) {
-      if (!(twoFactor & TOTP)) throw new Error("This account only allows a security key as its second factor, which this prototype does not support.");
-      if (!totp) throw new Error("This account uses two-factor authentication: enter the 6-digit code and sign in again.");
+      if (!(twoFactor & TOTP)) throw new Error(t("errorProtonSecurityKey"));
+      if (!totp) throw new Error(t("errorProtonTotpNeeded"));
       await api("POST", "/core/v4/auth/2fa", { TwoFactorCode: totp });
     }
-    if (auth.PasswordMode === TWO_PASSWORD_MODE) throw new Error("Accounts with a separate mailbox password are not supported by this prototype.");
+    if (auth.PasswordMode === TWO_PASSWORD_MODE) throw new Error(t("errorProtonTwoPasswords"));
 
     const [{ User }, { KeySalts }, { Addresses }] = await Promise.all([api("GET", "/core/v4/users"), api("GET", "/core/v4/keys/salts"), api("GET", "/core/v4/addresses")]);
     const userKeys = (User.Keys as ApiKey[]).filter((key) => key.Active === 1);
     const primary = userKeys.find((key) => key.Primary === 1) ?? userKeys[0];
     const salt = (KeySalts as { ID: string; KeySalt: string | null }[]).find((entry) => entry.ID === primary?.ID)?.KeySalt;
-    if (!primary || !salt) throw new Error("This Proton account has no usable encryption key.");
+    if (!primary || !salt) throw new Error(t("errorProtonNoKey"));
     const keyPassword = await computeKeyPassword(password, base64ToBytes(salt));
 
     const addresses = (Addresses as ApiAddress[])
@@ -143,7 +144,7 @@ export async function login({ username, password, totp }: Omit<ProtonLogin, "rem
         keys: address.Keys.filter((key) => key.Active === 1).map((key) => (key.Token ? { privateKey: key.PrivateKey, token: key.Token } : { privateKey: key.PrivateKey })),
       }));
     const first = addresses[0];
-    if (!first) throw new Error("This Proton account has no active address.");
+    if (!first) throw new Error(t("errorProtonNoAddress"));
 
     const secret: ProtonSecret = { ...session, keyPassword, userKeys: userKeys.map((key) => key.PrivateKey), addresses };
     await unlock(secret);
@@ -178,7 +179,7 @@ async function unlockAll(secret: ProtonSecret): Promise<Unlocked> {
       () => {},
     );
   }
-  if (!userKeys.length) throw new Error("Could not unlock the Proton account key: wrong password?");
+  if (!userKeys.length) throw new Error(t("errorProtonWrongPassword"));
 
   const addresses: Unlocked["addresses"] = [];
   for (const address of secret.addresses) {

@@ -1,0 +1,325 @@
+{
+  "extName": {
+    "message": "Mailmingo"
+  },
+  "extDescription": {
+    "message": "Eén inbox voor Gmail, Outlook en Proton Mail. Lees, beantwoord en verstuur vanuit de werkbalk of het zijpaneel."
+  },
+  "loading": {
+    "message": "Laden…"
+  },
+  "dismiss": {
+    "message": "Sluiten"
+  },
+  "titleMessage": {
+    "message": "Bericht"
+  },
+  "titleCompose": {
+    "message": "Nieuw bericht"
+  },
+  "titleReply": {
+    "message": "Beantwoorden"
+  },
+  "titleSettings": {
+    "message": "Accounts en instellingen"
+  },
+  "backToInbox": {
+    "message": "Terug naar Postvak IN"
+  },
+  "refresh": {
+    "message": "Vernieuwen"
+  },
+  "openSidePanel": {
+    "message": "Openen in het zijvenster"
+  },
+  "noAccounts": {
+    "message": "Nog geen e-mailaccounts."
+  },
+  "addAccount": {
+    "message": "Account toevoegen"
+  },
+  "filterAll": {
+    "message": "Alle"
+  },
+  "signIn": {
+    "message": "Inloggen"
+  },
+  "inboxEmpty": {
+    "message": "Postvak IN is leeg."
+  },
+  "openIn": {
+    "message": "Openen in $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "markRead": {
+    "message": "Markeren als gelezen"
+  },
+  "markUnread": {
+    "message": "Markeren als ongelezen"
+  },
+  "star": {
+    "message": "Ster toevoegen"
+  },
+  "unstar": {
+    "message": "Ster verwijderen"
+  },
+  "archive": {
+    "message": "Archiveren"
+  },
+  "trash": {
+    "message": "Verplaatsen naar prullenbak"
+  },
+  "loadMore": {
+    "message": "Meer laden"
+  },
+  "noSubject": {
+    "message": "(geen onderwerp)"
+  },
+  "unknownSender": {
+    "message": "(onbekende afzender)"
+  },
+  "metaTo": {
+    "message": "Aan: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "alice@example.com, bob@example.com"
+      }
+    }
+  },
+  "metaCc": {
+    "message": "Cc: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "carol@example.com"
+      }
+    }
+  },
+  "imagesHidden": {
+    "message": "Externe afbeeldingen zijn verborgen."
+  },
+  "showImages": {
+    "message": "Afbeeldingen weergeven"
+  },
+  "fieldFrom": {
+    "message": "Van"
+  },
+  "fieldTo": {
+    "message": "Aan"
+  },
+  "fieldSubject": {
+    "message": "Onderwerp"
+  },
+  "send": {
+    "message": "Verzenden"
+  },
+  "sending": {
+    "message": "Verzenden…"
+  },
+  "discard": {
+    "message": "Weggooien"
+  },
+  "recipientsInvalid": {
+    "message": "Voer de ontvangers in als e-mailadressen, gescheiden door komma's."
+  },
+  "crossAccountNote": {
+    "message": "Verzonden vanaf een ander account dan het account dat het bericht heeft ontvangen, dus er begint een nieuw gesprek."
+  },
+  "replyQuoteHeader": {
+    "message": "Op $DATE$ schreef $NAME$:",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "12/19/2026, 10:30 AM"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Alice"
+      }
+    }
+  },
+  "accounts": {
+    "message": "Accounts"
+  },
+  "accountsNone": {
+    "message": "Nog geen."
+  },
+  "accountColour": {
+    "message": "Accountkleur"
+  },
+  "accountColourOf": {
+    "message": "Kleur van $EMAIL$",
+    "placeholders": {
+      "email": {
+        "content": "$1",
+        "example": "alice@example.com"
+      }
+    }
+  },
+  "accountSignedOut": {
+    "message": "uitgelogd, voeg het opnieuw toe om verbinding te maken"
+  },
+  "remove": {
+    "message": "Verwijderen"
+  },
+  "addProvider": {
+    "message": "$PROVIDER$ toevoegen",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "googleClientId": {
+    "message": "Google OAuth-client-ID"
+  },
+  "googleHelp": {
+    "message": "Maak in Google Cloud een OAuth-client van het type “Web application” met de Gmail API ingeschakeld en deze omleidings-URI:"
+  },
+  "microsoftClientId": {
+    "message": "Microsoft-toepassings-ID (client)"
+  },
+  "microsoftHelp": {
+    "message": "Voor Outlook.com, Hotmail en Microsoft 365. Registreer in Microsoft Entra een app met het platform “Single-page application”, toegangstokens toegestaan voor de impliciete stroom en deze omleidings-URI:"
+  },
+  "noAuthFlow": {
+    "message": "Deze browser heeft geen webauthenticatiestroom, dus inloggen bij $PROVIDER$ is hier niet mogelijk.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "signInWith": {
+    "message": "Inloggen met $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "waitingFor": {
+    "message": "Wachten op $PROVIDER$…",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "protonSignIn": {
+    "message": "Inloggen bij Proton"
+  },
+  "protonUsername": {
+    "message": "E-mailadres of gebruikersnaam"
+  },
+  "password": {
+    "message": "Wachtwoord"
+  },
+  "protonTotp": {
+    "message": "Tweestapscode (indien ingeschakeld)"
+  },
+  "protonRemember": {
+    "message": "Ingelogd blijven nadat de browser opnieuw is gestart (bewaart de sessie en het sleutelwachtwoord op dit apparaat)"
+  },
+  "protonCaptcha": {
+    "message": "Proton wil dat je eerst een CAPTCHA oplost. Doe dat op de pagina van Proton en log daarna hier opnieuw in."
+  },
+  "protonCaptchaLink": {
+    "message": "Verificatiepagina van Proton openen"
+  },
+  "protonNote": {
+    "message": "Proton heeft geen openbare API: hier wordt de API van de Proton-webapp gebruikt, en het wachtwoord wordt alleen binnen deze extensie verwerkt."
+  },
+  "signingIn": {
+    "message": "Inloggen…"
+  },
+  "appearance": {
+    "message": "Weergave"
+  },
+  "theme": {
+    "message": "Thema"
+  },
+  "themeSystem": {
+    "message": "Systeem"
+  },
+  "themeLight": {
+    "message": "Licht"
+  },
+  "themeDark": {
+    "message": "Donker"
+  },
+  "notifications": {
+    "message": "Meldingen"
+  },
+  "notifyNewMail": {
+    "message": "Een melding tonen wanneer er nieuwe e-mail binnenkomt"
+  },
+  "notificationNewMessages": {
+    "message": "Nieuwe berichten: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorAuthRequired": {
+    "message": "Log opnieuw in om dit account te blijven gebruiken."
+  },
+  "errorAccountRemoved": {
+    "message": "Dit account is verwijderd."
+  },
+  "errorClientIdMissing": {
+    "message": "Stel eerst je client-ID voor $PROVIDER$ in bij Instellingen.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "errorSignInFailed": {
+    "message": "Inloggen bij $PROVIDER$ mislukt: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      },
+      "reason": {
+        "content": "$2",
+        "example": "access_denied"
+      }
+    }
+  },
+  "errorNoToken": {
+    "message": "geen token ontvangen"
+  },
+  "errorProtonSecurityKey": {
+    "message": "Dit account staat alleen een beveiligingssleutel toe als tweede factor, en die ondersteunt Mailmingo niet."
+  },
+  "errorProtonTotpNeeded": {
+    "message": "Dit account gebruikt tweestapsverificatie: voer de 6-cijferige code in en log opnieuw in."
+  },
+  "errorProtonTwoPasswords": {
+    "message": "Accounts met een apart postvakwachtwoord worden niet ondersteund."
+  },
+  "errorProtonWrongPassword": {
+    "message": "Kan de sleutel van het Proton-account niet ontgrendelen: verkeerd wachtwoord?"
+  },
+  "errorProtonNoKey": {
+    "message": "Dit Proton-account heeft geen bruikbare versleutelingssleutel."
+  },
+  "errorProtonNoAddress": {
+    "message": "Dit Proton-account heeft geen actief adres."
+  }
+}

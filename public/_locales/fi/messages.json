@@ -1,0 +1,325 @@
+{
+  "extName": {
+    "message": "Mailmingo"
+  },
+  "extDescription": {
+    "message": "Yksi saapuneet-kansio Gmailille, Outlookille ja Proton Mailille. Lue, vastaa ja lähetä työkalupalkista tai sivupaneelista."
+  },
+  "loading": {
+    "message": "Ladataan…"
+  },
+  "dismiss": {
+    "message": "Sulje"
+  },
+  "titleMessage": {
+    "message": "Viesti"
+  },
+  "titleCompose": {
+    "message": "Uusi viesti"
+  },
+  "titleReply": {
+    "message": "Vastaa"
+  },
+  "titleSettings": {
+    "message": "Tilit ja asetukset"
+  },
+  "backToInbox": {
+    "message": "Takaisin saapuneisiin"
+  },
+  "refresh": {
+    "message": "Päivitä"
+  },
+  "openSidePanel": {
+    "message": "Avaa sivupaneelissa"
+  },
+  "noAccounts": {
+    "message": "Sähköpostitilejä ei ole vielä."
+  },
+  "addAccount": {
+    "message": "Lisää tili"
+  },
+  "filterAll": {
+    "message": "Kaikki"
+  },
+  "signIn": {
+    "message": "Kirjaudu sisään"
+  },
+  "inboxEmpty": {
+    "message": "Saapuneet-kansio on tyhjä."
+  },
+  "openIn": {
+    "message": "Avaa palvelussa $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "markRead": {
+    "message": "Merkitse luetuksi"
+  },
+  "markUnread": {
+    "message": "Merkitse lukemattomaksi"
+  },
+  "star": {
+    "message": "Lisää tähti"
+  },
+  "unstar": {
+    "message": "Poista tähti"
+  },
+  "archive": {
+    "message": "Arkistoi"
+  },
+  "trash": {
+    "message": "Siirrä roskakoriin"
+  },
+  "loadMore": {
+    "message": "Lataa lisää"
+  },
+  "noSubject": {
+    "message": "(ei aihetta)"
+  },
+  "unknownSender": {
+    "message": "(tuntematon lähettäjä)"
+  },
+  "metaTo": {
+    "message": "Vastaanottaja: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "alice@example.com, bob@example.com"
+      }
+    }
+  },
+  "metaCc": {
+    "message": "Kopio: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "carol@example.com"
+      }
+    }
+  },
+  "imagesHidden": {
+    "message": "Ulkoiset kuvat on piilotettu."
+  },
+  "showImages": {
+    "message": "Näytä kuvat"
+  },
+  "fieldFrom": {
+    "message": "Lähettäjä"
+  },
+  "fieldTo": {
+    "message": "Vastaanottaja"
+  },
+  "fieldSubject": {
+    "message": "Aihe"
+  },
+  "send": {
+    "message": "Lähetä"
+  },
+  "sending": {
+    "message": "Lähetetään…"
+  },
+  "discard": {
+    "message": "Hylkää"
+  },
+  "recipientsInvalid": {
+    "message": "Anna vastaanottajat sähköpostiosoitteina pilkuilla erotettuina."
+  },
+  "crossAccountNote": {
+    "message": "Viesti lähetetään eri tililtä kuin se, jolle alkuperäinen viesti saapui, joten se aloittaa uuden keskustelun."
+  },
+  "replyQuoteHeader": {
+    "message": "$NAME$ kirjoitti $DATE$:",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "12/19/2026, 10:30 AM"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Alice"
+      }
+    }
+  },
+  "accounts": {
+    "message": "Tilit"
+  },
+  "accountsNone": {
+    "message": "Ei vielä yhtään."
+  },
+  "accountColour": {
+    "message": "Tilin väri"
+  },
+  "accountColourOf": {
+    "message": "Tilin $EMAIL$ väri",
+    "placeholders": {
+      "email": {
+        "content": "$1",
+        "example": "alice@example.com"
+      }
+    }
+  },
+  "accountSignedOut": {
+    "message": "kirjattu ulos, yhdistä uudelleen lisäämällä tili uudestaan"
+  },
+  "remove": {
+    "message": "Poista"
+  },
+  "addProvider": {
+    "message": "Lisää $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "googleClientId": {
+    "message": "Googlen OAuth-asiakastunnus"
+  },
+  "googleHelp": {
+    "message": "Luo Google Cloudissa OAuth-asiakas, jonka tyyppi on “Web application” ja jossa Gmail API on käytössä, ja lisää tämä uudelleenohjaus-URI:"
+  },
+  "microsoftClientId": {
+    "message": "Microsoftin sovelluksen (asiakkaan) tunnus"
+  },
+  "microsoftHelp": {
+    "message": "Palveluille Outlook.com, Hotmail ja Microsoft 365. Rekisteröi Microsoft Entrassa sovellus, jonka alusta on “Single-page application”, salli käyttöoikeustietueet implisiittiselle työnkululle ja lisää tämä uudelleenohjaus-URI:"
+  },
+  "noAuthFlow": {
+    "message": "Tässä selaimessa ei ole verkkotodennusta, joten $PROVIDER$-kirjautuminen ei ole siinä käytettävissä.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "signInWith": {
+    "message": "Kirjaudu palvelulla $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "waitingFor": {
+    "message": "Odotetaan palvelua $PROVIDER$…",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "protonSignIn": {
+    "message": "Kirjaudu Protoniin"
+  },
+  "protonUsername": {
+    "message": "Sähköposti tai käyttäjätunnus"
+  },
+  "password": {
+    "message": "Salasana"
+  },
+  "protonTotp": {
+    "message": "Kaksivaiheisen todennuksen koodi (jos käytössä)"
+  },
+  "protonRemember": {
+    "message": "Pysy kirjautuneena selaimen uudelleenkäynnistyksen jälkeen (istunto ja avaimen salasana säilytetään tällä laitteella)"
+  },
+  "protonCaptcha": {
+    "message": "Proton vaatii ensin CAPTCHA-tarkistuksen. Suorita se Protonin sivulla ja kirjaudu sitten täällä uudelleen."
+  },
+  "protonCaptchaLink": {
+    "message": "Avaa Protonin vahvistussivu"
+  },
+  "protonNote": {
+    "message": "Protonilla ei ole julkista rajapintaa: tämä käyttää samaa rajapintaa kuin Protonin verkkosovellus, ja salasana käsitellään vain tämän laajennuksen sisällä."
+  },
+  "signingIn": {
+    "message": "Kirjaudutaan…"
+  },
+  "appearance": {
+    "message": "Ulkoasu"
+  },
+  "theme": {
+    "message": "Teema"
+  },
+  "themeSystem": {
+    "message": "Järjestelmä"
+  },
+  "themeLight": {
+    "message": "Vaalea"
+  },
+  "themeDark": {
+    "message": "Tumma"
+  },
+  "notifications": {
+    "message": "Ilmoitukset"
+  },
+  "notifyNewMail": {
+    "message": "Näytä ilmoitus, kun uutta postia saapuu"
+  },
+  "notificationNewMessages": {
+    "message": "Uusia viestejä: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorAuthRequired": {
+    "message": "Kirjaudu uudelleen, jotta voit jatkaa tämän tilin käyttöä."
+  },
+  "errorAccountRemoved": {
+    "message": "Tämä tili on poistettu."
+  },
+  "errorClientIdMissing": {
+    "message": "Määritä ensin $PROVIDER$-asiakastunnus asetuksissa.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "errorSignInFailed": {
+    "message": "$PROVIDER$-kirjautuminen epäonnistui: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      },
+      "reason": {
+        "content": "$2",
+        "example": "access_denied"
+      }
+    }
+  },
+  "errorNoToken": {
+    "message": "tunnistetta ei palautettu"
+  },
+  "errorProtonSecurityKey": {
+    "message": "Tämä tili sallii toiseksi todennustekijäksi vain suojausavaimen, jota Mailmingo ei tue."
+  },
+  "errorProtonTotpNeeded": {
+    "message": "Tämä tili käyttää kaksivaiheista todennusta: anna 6-numeroinen koodi ja kirjaudu uudelleen."
+  },
+  "errorProtonTwoPasswords": {
+    "message": "Tilejä, joilla on erillinen postilaatikon salasana, ei tueta."
+  },
+  "errorProtonWrongPassword": {
+    "message": "Proton-tilin avaimen lukitusta ei voitu avata: väärä salasana?"
+  },
+  "errorProtonNoKey": {
+    "message": "Tällä Proton-tilillä ei ole käyttökelpoista salausavainta."
+  },
+  "errorProtonNoAddress": {
+    "message": "Tällä Proton-tilillä ei ole aktiivista osoitetta."
+  }
+}

@@ -1,0 +1,325 @@
+{
+  "extName": {
+    "message": "Mailmingo"
+  },
+  "extDescription": {
+    "message": "Satu peti masuk untuk Gmail, Outlook dan Proton Mail. Baca, balas dan hantar dari bar alat atau panel sisi."
+  },
+  "loading": {
+    "message": "Memuatkan…"
+  },
+  "dismiss": {
+    "message": "Tutup"
+  },
+  "titleMessage": {
+    "message": "Mesej"
+  },
+  "titleCompose": {
+    "message": "Mesej baharu"
+  },
+  "titleReply": {
+    "message": "Balas"
+  },
+  "titleSettings": {
+    "message": "Akaun dan tetapan"
+  },
+  "backToInbox": {
+    "message": "Kembali ke peti masuk"
+  },
+  "refresh": {
+    "message": "Muat semula"
+  },
+  "openSidePanel": {
+    "message": "Buka dalam panel sisi"
+  },
+  "noAccounts": {
+    "message": "Belum ada akaun e-mel."
+  },
+  "addAccount": {
+    "message": "Tambah akaun"
+  },
+  "filterAll": {
+    "message": "Semua"
+  },
+  "signIn": {
+    "message": "Log masuk"
+  },
+  "inboxEmpty": {
+    "message": "Peti masuk kosong."
+  },
+  "openIn": {
+    "message": "Buka dalam $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "markRead": {
+    "message": "Tandai sebagai dibaca"
+  },
+  "markUnread": {
+    "message": "Tandai sebagai belum dibaca"
+  },
+  "star": {
+    "message": "Bintangi"
+  },
+  "unstar": {
+    "message": "Alih keluar bintang"
+  },
+  "archive": {
+    "message": "Arkibkan"
+  },
+  "trash": {
+    "message": "Alihkan ke sampah"
+  },
+  "loadMore": {
+    "message": "Muatkan lagi"
+  },
+  "noSubject": {
+    "message": "(tiada subjek)"
+  },
+  "unknownSender": {
+    "message": "(pengirim tidak diketahui)"
+  },
+  "metaTo": {
+    "message": "Kepada: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "alice@example.com, bob@example.com"
+      }
+    }
+  },
+  "metaCc": {
+    "message": "Sk: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "carol@example.com"
+      }
+    }
+  },
+  "imagesHidden": {
+    "message": "Imej jauh disembunyikan."
+  },
+  "showImages": {
+    "message": "Tunjukkan imej"
+  },
+  "fieldFrom": {
+    "message": "Daripada"
+  },
+  "fieldTo": {
+    "message": "Kepada"
+  },
+  "fieldSubject": {
+    "message": "Subjek"
+  },
+  "send": {
+    "message": "Hantar"
+  },
+  "sending": {
+    "message": "Menghantar…"
+  },
+  "discard": {
+    "message": "Buang"
+  },
+  "recipientsInvalid": {
+    "message": "Masukkan penerima sebagai alamat e-mel yang dipisahkan dengan koma."
+  },
+  "crossAccountNote": {
+    "message": "Dihantar daripada akaun yang berbeza daripada akaun yang menerima mesej itu, jadi perbualan baharu akan dimulakan."
+  },
+  "replyQuoteHeader": {
+    "message": "Pada $DATE$, $NAME$ menulis:",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "12/19/2026, 10:30 AM"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Alice"
+      }
+    }
+  },
+  "accounts": {
+    "message": "Akaun"
+  },
+  "accountsNone": {
+    "message": "Belum ada."
+  },
+  "accountColour": {
+    "message": "Warna akaun"
+  },
+  "accountColourOf": {
+    "message": "Warna $EMAIL$",
+    "placeholders": {
+      "email": {
+        "content": "$1",
+        "example": "alice@example.com"
+      }
+    }
+  },
+  "accountSignedOut": {
+    "message": "telah dilog keluar, tambahkannya semula untuk menyambung semula"
+  },
+  "remove": {
+    "message": "Alih keluar"
+  },
+  "addProvider": {
+    "message": "Tambah $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "googleClientId": {
+    "message": "ID klien OAuth Google"
+  },
+  "googleHelp": {
+    "message": "Cipta klien OAuth jenis “Web application” dalam Google Cloud dengan Gmail API didayakan dan URI ubah hala ini:"
+  },
+  "microsoftClientId": {
+    "message": "ID aplikasi (klien) Microsoft"
+  },
+  "microsoftHelp": {
+    "message": "Untuk Outlook.com, Hotmail dan Microsoft 365. Daftarkan aplikasi dalam Microsoft Entra dengan platform “Single-page application”, token akses dibenarkan untuk aliran tersirat dan URI ubah hala ini:"
+  },
+  "noAuthFlow": {
+    "message": "Pelayar ini tiada aliran pengesahan web, jadi log masuk $PROVIDER$ tidak tersedia padanya.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "signInWith": {
+    "message": "Log masuk dengan $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "waitingFor": {
+    "message": "Menunggu $PROVIDER$…",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "protonSignIn": {
+    "message": "Log masuk ke Proton"
+  },
+  "protonUsername": {
+    "message": "E-mel atau nama pengguna"
+  },
+  "password": {
+    "message": "Kata laluan"
+  },
+  "protonTotp": {
+    "message": "Kod dua faktor (jika didayakan)"
+  },
+  "protonRemember": {
+    "message": "Kekal log masuk selepas pelayar dimulakan semula (sesi dan kata laluan kunci disimpan pada peranti ini)"
+  },
+  "protonCaptcha": {
+    "message": "Proton mahu CAPTCHA diselesaikan dahulu. Lengkapkannya di halaman Proton, kemudian log masuk semula di sini."
+  },
+  "protonCaptchaLink": {
+    "message": "Buka halaman pengesahan Proton"
+  },
+  "protonNote": {
+    "message": "Proton tiada API awam: sambungan ini menggunakan API yang digunakan oleh aplikasi webnya, dan kata laluan diproses dalam sambungan ini sahaja."
+  },
+  "signingIn": {
+    "message": "Melog masuk…"
+  },
+  "appearance": {
+    "message": "Penampilan"
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "themeSystem": {
+    "message": "Sistem"
+  },
+  "themeLight": {
+    "message": "Cerah"
+  },
+  "themeDark": {
+    "message": "Gelap"
+  },
+  "notifications": {
+    "message": "Pemberitahuan"
+  },
+  "notifyNewMail": {
+    "message": "Tunjukkan pemberitahuan apabila e-mel baharu tiba"
+  },
+  "notificationNewMessages": {
+    "message": "Mesej baharu: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorAuthRequired": {
+    "message": "Log masuk semula untuk terus menggunakan akaun ini."
+  },
+  "errorAccountRemoved": {
+    "message": "Akaun ini telah dialih keluar."
+  },
+  "errorClientIdMissing": {
+    "message": "Tetapkan ID klien $PROVIDER$ anda dalam Tetapan dahulu.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "errorSignInFailed": {
+    "message": "Log masuk $PROVIDER$ gagal: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      },
+      "reason": {
+        "content": "$2",
+        "example": "access_denied"
+      }
+    }
+  },
+  "errorNoToken": {
+    "message": "tiada token dikembalikan"
+  },
+  "errorProtonSecurityKey": {
+    "message": "Akaun ini hanya membenarkan kunci keselamatan sebagai faktor kedua, yang tidak disokong oleh Mailmingo."
+  },
+  "errorProtonTotpNeeded": {
+    "message": "Akaun ini menggunakan pengesahan dua faktor: masukkan kod 6 digit dan log masuk semula."
+  },
+  "errorProtonTwoPasswords": {
+    "message": "Akaun dengan kata laluan peti mel yang berasingan tidak disokong."
+  },
+  "errorProtonWrongPassword": {
+    "message": "Kunci akaun Proton tidak dapat dibuka: kata laluan salah?"
+  },
+  "errorProtonNoKey": {
+    "message": "Akaun Proton ini tiada kunci penyulitan yang boleh digunakan."
+  },
+  "errorProtonNoAddress": {
+    "message": "Akaun Proton ini tiada alamat aktif."
+  }
+}

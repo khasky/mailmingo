@@ -1,0 +1,325 @@
+{
+  "extName": {
+    "message": "Mailmingo"
+  },
+  "extDescription": {
+    "message": "Общий ящик для Gmail, Outlook и Proton Mail. Читайте, отвечайте и отправляйте письма с панели инструментов или из боковой панели."
+  },
+  "loading": {
+    "message": "Загрузка…"
+  },
+  "dismiss": {
+    "message": "Закрыть"
+  },
+  "titleMessage": {
+    "message": "Письмо"
+  },
+  "titleCompose": {
+    "message": "Новое письмо"
+  },
+  "titleReply": {
+    "message": "Ответить"
+  },
+  "titleSettings": {
+    "message": "Аккаунты и настройки"
+  },
+  "backToInbox": {
+    "message": "Назад ко входящим"
+  },
+  "refresh": {
+    "message": "Обновить"
+  },
+  "openSidePanel": {
+    "message": "Открыть в боковой панели"
+  },
+  "noAccounts": {
+    "message": "Почтовых аккаунтов пока нет."
+  },
+  "addAccount": {
+    "message": "Добавить аккаунт"
+  },
+  "filterAll": {
+    "message": "Все"
+  },
+  "signIn": {
+    "message": "Войти"
+  },
+  "inboxEmpty": {
+    "message": "Во входящих пусто."
+  },
+  "openIn": {
+    "message": "Открыть в $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "markRead": {
+    "message": "Отметить как прочитанное"
+  },
+  "markUnread": {
+    "message": "Отметить как непрочитанное"
+  },
+  "star": {
+    "message": "Пометить звёздочкой"
+  },
+  "unstar": {
+    "message": "Снять пометку"
+  },
+  "archive": {
+    "message": "Архивировать"
+  },
+  "trash": {
+    "message": "Переместить в корзину"
+  },
+  "loadMore": {
+    "message": "Загрузить ещё"
+  },
+  "noSubject": {
+    "message": "(без темы)"
+  },
+  "unknownSender": {
+    "message": "(неизвестный отправитель)"
+  },
+  "metaTo": {
+    "message": "Кому: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "alice@example.com, bob@example.com"
+      }
+    }
+  },
+  "metaCc": {
+    "message": "Копия: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "carol@example.com"
+      }
+    }
+  },
+  "imagesHidden": {
+    "message": "Внешние изображения скрыты."
+  },
+  "showImages": {
+    "message": "Показать изображения"
+  },
+  "fieldFrom": {
+    "message": "От"
+  },
+  "fieldTo": {
+    "message": "Кому"
+  },
+  "fieldSubject": {
+    "message": "Тема"
+  },
+  "send": {
+    "message": "Отправить"
+  },
+  "sending": {
+    "message": "Отправка…"
+  },
+  "discard": {
+    "message": "Удалить черновик"
+  },
+  "recipientsInvalid": {
+    "message": "Укажите получателей: адреса электронной почты через запятую."
+  },
+  "crossAccountNote": {
+    "message": "Ответ уходит не с того аккаунта, на который пришло письмо, поэтому он начнёт новую переписку."
+  },
+  "replyQuoteHeader": {
+    "message": "$DATE$, $NAME$ пишет:",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "12/19/2026, 10:30 AM"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Alice"
+      }
+    }
+  },
+  "accounts": {
+    "message": "Аккаунты"
+  },
+  "accountsNone": {
+    "message": "Пока нет."
+  },
+  "accountColour": {
+    "message": "Цвет аккаунта"
+  },
+  "accountColourOf": {
+    "message": "Цвет аккаунта $EMAIL$",
+    "placeholders": {
+      "email": {
+        "content": "$1",
+        "example": "alice@example.com"
+      }
+    }
+  },
+  "accountSignedOut": {
+    "message": "выполнен выход, добавьте аккаунт заново, чтобы подключить его"
+  },
+  "remove": {
+    "message": "Удалить"
+  },
+  "addProvider": {
+    "message": "Добавить $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "googleClientId": {
+    "message": "Идентификатор клиента Google OAuth"
+  },
+  "googleHelp": {
+    "message": "Создайте в Google Cloud клиент OAuth типа “Web application” с включённым Gmail API и этим URI перенаправления:"
+  },
+  "microsoftClientId": {
+    "message": "Идентификатор приложения (клиента) Microsoft"
+  },
+  "microsoftHelp": {
+    "message": "Для Outlook.com, Hotmail и Microsoft 365. Зарегистрируйте приложение в Microsoft Entra с платформой “Single-page application”, разрешите токены доступа для неявного потока и укажите этот URI перенаправления:"
+  },
+  "noAuthFlow": {
+    "message": "В этом браузере нет веб-авторизации, поэтому вход через $PROVIDER$ в нём недоступен.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "signInWith": {
+    "message": "Войти через $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "waitingFor": {
+    "message": "Ожидание $PROVIDER$…",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "protonSignIn": {
+    "message": "Войти в Proton"
+  },
+  "protonUsername": {
+    "message": "Адрес почты или имя пользователя"
+  },
+  "password": {
+    "message": "Пароль"
+  },
+  "protonTotp": {
+    "message": "Код двухфакторной аутентификации (если включена)"
+  },
+  "protonRemember": {
+    "message": "Оставаться в системе после перезапуска браузера (сеанс и пароль ключа хранятся на этом устройстве)"
+  },
+  "protonCaptcha": {
+    "message": "Proton просит сначала пройти CAPTCHA. Пройдите её на странице Proton, затем войдите здесь ещё раз."
+  },
+  "protonCaptchaLink": {
+    "message": "Открыть страницу проверки Proton"
+  },
+  "protonNote": {
+    "message": "У Proton нет открытого API: используется тот же, что и в его веб-приложении, а пароль обрабатывается только внутри этого расширения."
+  },
+  "signingIn": {
+    "message": "Вход…"
+  },
+  "appearance": {
+    "message": "Оформление"
+  },
+  "theme": {
+    "message": "Тема"
+  },
+  "themeSystem": {
+    "message": "Системная"
+  },
+  "themeLight": {
+    "message": "Светлая"
+  },
+  "themeDark": {
+    "message": "Тёмная"
+  },
+  "notifications": {
+    "message": "Уведомления"
+  },
+  "notifyNewMail": {
+    "message": "Показывать уведомление о новых письмах"
+  },
+  "notificationNewMessages": {
+    "message": "Новые письма: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorAuthRequired": {
+    "message": "Войдите снова, чтобы и дальше пользоваться этим аккаунтом."
+  },
+  "errorAccountRemoved": {
+    "message": "Этот аккаунт удалён."
+  },
+  "errorClientIdMissing": {
+    "message": "Сначала укажите идентификатор клиента $PROVIDER$ в настройках.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "errorSignInFailed": {
+    "message": "Не удалось войти через $PROVIDER$: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      },
+      "reason": {
+        "content": "$2",
+        "example": "access_denied"
+      }
+    }
+  },
+  "errorNoToken": {
+    "message": "токен не получен"
+  },
+  "errorProtonSecurityKey": {
+    "message": "В этом аккаунте вторым фактором может быть только ключ безопасности, а Mailmingo его не поддерживает."
+  },
+  "errorProtonTotpNeeded": {
+    "message": "В этом аккаунте включена двухфакторная аутентификация: введите 6-значный код и войдите снова."
+  },
+  "errorProtonTwoPasswords": {
+    "message": "Аккаунты с отдельным паролем почтового ящика не поддерживаются."
+  },
+  "errorProtonWrongPassword": {
+    "message": "Не удалось разблокировать ключ аккаунта Proton: неверный пароль?"
+  },
+  "errorProtonNoKey": {
+    "message": "В этом аккаунте Proton нет пригодного ключа шифрования."
+  },
+  "errorProtonNoAddress": {
+    "message": "В этом аккаунте Proton нет активного адреса."
+  }
+}

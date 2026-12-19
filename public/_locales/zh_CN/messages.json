@@ -1,0 +1,325 @@
+{
+  "extName": {
+    "message": "Mailmingo"
+  },
+  "extDescription": {
+    "message": "一个收件箱，汇集 Gmail、Outlook 和 Proton Mail。在工具栏或侧边栏中阅读、回复和发送邮件。"
+  },
+  "loading": {
+    "message": "正在加载…"
+  },
+  "dismiss": {
+    "message": "关闭"
+  },
+  "titleMessage": {
+    "message": "邮件"
+  },
+  "titleCompose": {
+    "message": "写邮件"
+  },
+  "titleReply": {
+    "message": "回复"
+  },
+  "titleSettings": {
+    "message": "账号和设置"
+  },
+  "backToInbox": {
+    "message": "返回收件箱"
+  },
+  "refresh": {
+    "message": "刷新"
+  },
+  "openSidePanel": {
+    "message": "在侧边栏中打开"
+  },
+  "noAccounts": {
+    "message": "尚未添加邮箱账号。"
+  },
+  "addAccount": {
+    "message": "添加账号"
+  },
+  "filterAll": {
+    "message": "全部"
+  },
+  "signIn": {
+    "message": "登录"
+  },
+  "inboxEmpty": {
+    "message": "收件箱为空。"
+  },
+  "openIn": {
+    "message": "在 $SITE$ 中打开",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "markRead": {
+    "message": "标记为已读"
+  },
+  "markUnread": {
+    "message": "标记为未读"
+  },
+  "star": {
+    "message": "加星标"
+  },
+  "unstar": {
+    "message": "移除星标"
+  },
+  "archive": {
+    "message": "归档"
+  },
+  "trash": {
+    "message": "移至已删除邮件"
+  },
+  "loadMore": {
+    "message": "加载更多"
+  },
+  "noSubject": {
+    "message": "（无主题）"
+  },
+  "unknownSender": {
+    "message": "（未知发件人）"
+  },
+  "metaTo": {
+    "message": "收件人：$RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "alice@example.com, bob@example.com"
+      }
+    }
+  },
+  "metaCc": {
+    "message": "抄送：$RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "carol@example.com"
+      }
+    }
+  },
+  "imagesHidden": {
+    "message": "已隐藏远程图片。"
+  },
+  "showImages": {
+    "message": "显示图片"
+  },
+  "fieldFrom": {
+    "message": "发件人"
+  },
+  "fieldTo": {
+    "message": "收件人"
+  },
+  "fieldSubject": {
+    "message": "主题"
+  },
+  "send": {
+    "message": "发送"
+  },
+  "sending": {
+    "message": "正在发送…"
+  },
+  "discard": {
+    "message": "舍弃"
+  },
+  "recipientsInvalid": {
+    "message": "请输入收件人的邮箱地址，多个地址用逗号分隔。"
+  },
+  "crossAccountNote": {
+    "message": "发件账号与收到该邮件的账号不同，因此会开启新的会话。"
+  },
+  "replyQuoteHeader": {
+    "message": "$NAME$ 于 $DATE$ 写道：",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "12/19/2026, 10:30 AM"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Alice"
+      }
+    }
+  },
+  "accounts": {
+    "message": "账号"
+  },
+  "accountsNone": {
+    "message": "暂无。"
+  },
+  "accountColour": {
+    "message": "账号颜色"
+  },
+  "accountColourOf": {
+    "message": "$EMAIL$ 的颜色",
+    "placeholders": {
+      "email": {
+        "content": "$1",
+        "example": "alice@example.com"
+      }
+    }
+  },
+  "accountSignedOut": {
+    "message": "已退出登录，重新添加即可恢复连接"
+  },
+  "remove": {
+    "message": "移除"
+  },
+  "addProvider": {
+    "message": "添加 $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "googleClientId": {
+    "message": "Google OAuth 客户端 ID"
+  },
+  "googleHelp": {
+    "message": "在 Google Cloud 中启用 Gmail API，创建“Web application”类型的 OAuth 客户端，并使用以下重定向 URI："
+  },
+  "microsoftClientId": {
+    "message": "Microsoft 应用程序(客户端) ID"
+  },
+  "microsoftHelp": {
+    "message": "适用于 Outlook.com、Hotmail 和 Microsoft 365。在 Microsoft Entra 中注册应用，平台选择“Single-page application”，允许隐式流使用访问令牌，并使用以下重定向 URI："
+  },
+  "noAuthFlow": {
+    "message": "此浏览器不支持网页身份验证流程，因此无法在其中使用 $PROVIDER$ 登录。",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "signInWith": {
+    "message": "使用 $PROVIDER$ 登录",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "waitingFor": {
+    "message": "正在等待 $PROVIDER$…",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "protonSignIn": {
+    "message": "登录 Proton"
+  },
+  "protonUsername": {
+    "message": "邮箱地址或用户名"
+  },
+  "password": {
+    "message": "密码"
+  },
+  "protonTotp": {
+    "message": "双重验证码（如已启用）"
+  },
+  "protonRemember": {
+    "message": "浏览器重启后保持登录（会话和密钥密码将保存在此设备上）"
+  },
+  "protonCaptcha": {
+    "message": "Proton 要求先完成 CAPTCHA 验证。请在 Proton 的页面上完成，然后回到这里重新登录。"
+  },
+  "protonCaptchaLink": {
+    "message": "打开 Proton 验证页面"
+  },
+  "protonNote": {
+    "message": "Proton 没有公开 API：这里使用的是其网页应用所用的 API，密码只在本扩展程序内处理。"
+  },
+  "signingIn": {
+    "message": "正在登录…"
+  },
+  "appearance": {
+    "message": "外观"
+  },
+  "theme": {
+    "message": "主题"
+  },
+  "themeSystem": {
+    "message": "跟随系统"
+  },
+  "themeLight": {
+    "message": "浅色"
+  },
+  "themeDark": {
+    "message": "深色"
+  },
+  "notifications": {
+    "message": "通知"
+  },
+  "notifyNewMail": {
+    "message": "收到新邮件时显示通知"
+  },
+  "notificationNewMessages": {
+    "message": "新邮件：$COUNT$ 封",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorAuthRequired": {
+    "message": "请重新登录以继续使用此账号。"
+  },
+  "errorAccountRemoved": {
+    "message": "此账号已被移除。"
+  },
+  "errorClientIdMissing": {
+    "message": "请先在设置中填写 $PROVIDER$ 客户端 ID。",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "errorSignInFailed": {
+    "message": "$PROVIDER$ 登录失败：$REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      },
+      "reason": {
+        "content": "$2",
+        "example": "access_denied"
+      }
+    }
+  },
+  "errorNoToken": {
+    "message": "未返回令牌"
+  },
+  "errorProtonSecurityKey": {
+    "message": "此账号仅允许使用安全密钥作为第二重验证，而 Mailmingo 不支持安全密钥。"
+  },
+  "errorProtonTotpNeeded": {
+    "message": "此账号已启用双重验证：请输入 6 位验证码后重新登录。"
+  },
+  "errorProtonTwoPasswords": {
+    "message": "不支持单独设置了邮箱密码的账号。"
+  },
+  "errorProtonWrongPassword": {
+    "message": "无法解锁 Proton 账号密钥：密码是否有误？"
+  },
+  "errorProtonNoKey": {
+    "message": "此 Proton 账号没有可用的加密密钥。"
+  },
+  "errorProtonNoAddress": {
+    "message": "此 Proton 账号没有有效的地址。"
+  }
+}

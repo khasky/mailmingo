@@ -1,0 +1,325 @@
+{
+  "extName": {
+    "message": "Mailmingo"
+  },
+  "extDescription": {
+    "message": "En inkorg för Gmail, Outlook och Proton Mail. Läs, svara och skicka från verktygsfältet eller sidopanelen."
+  },
+  "loading": {
+    "message": "Läser in…"
+  },
+  "dismiss": {
+    "message": "Stäng"
+  },
+  "titleMessage": {
+    "message": "Meddelande"
+  },
+  "titleCompose": {
+    "message": "Nytt meddelande"
+  },
+  "titleReply": {
+    "message": "Svara"
+  },
+  "titleSettings": {
+    "message": "Konton och inställningar"
+  },
+  "backToInbox": {
+    "message": "Tillbaka till inkorgen"
+  },
+  "refresh": {
+    "message": "Uppdatera"
+  },
+  "openSidePanel": {
+    "message": "Öppna i sidopanelen"
+  },
+  "noAccounts": {
+    "message": "Inga e-postkonton ännu."
+  },
+  "addAccount": {
+    "message": "Lägg till ett konto"
+  },
+  "filterAll": {
+    "message": "Alla"
+  },
+  "signIn": {
+    "message": "Logga in"
+  },
+  "inboxEmpty": {
+    "message": "Inkorgen är tom."
+  },
+  "openIn": {
+    "message": "Öppna i $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "markRead": {
+    "message": "Markera som läst"
+  },
+  "markUnread": {
+    "message": "Markera som oläst"
+  },
+  "star": {
+    "message": "Stjärnmärk"
+  },
+  "unstar": {
+    "message": "Ta bort stjärna"
+  },
+  "archive": {
+    "message": "Arkivera"
+  },
+  "trash": {
+    "message": "Flytta till papperskorgen"
+  },
+  "loadMore": {
+    "message": "Läs in fler"
+  },
+  "noSubject": {
+    "message": "(inget ämne)"
+  },
+  "unknownSender": {
+    "message": "(okänd avsändare)"
+  },
+  "metaTo": {
+    "message": "Till: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "alice@example.com, bob@example.com"
+      }
+    }
+  },
+  "metaCc": {
+    "message": "Kopia: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "carol@example.com"
+      }
+    }
+  },
+  "imagesHidden": {
+    "message": "Externa bilder är dolda."
+  },
+  "showImages": {
+    "message": "Visa bilder"
+  },
+  "fieldFrom": {
+    "message": "Från"
+  },
+  "fieldTo": {
+    "message": "Till"
+  },
+  "fieldSubject": {
+    "message": "Ämne"
+  },
+  "send": {
+    "message": "Skicka"
+  },
+  "sending": {
+    "message": "Skickar…"
+  },
+  "discard": {
+    "message": "Släng"
+  },
+  "recipientsInvalid": {
+    "message": "Ange mottagarna som e-postadresser åtskilda med kommatecken."
+  },
+  "crossAccountNote": {
+    "message": "Skickas från ett annat konto än det som tog emot meddelandet, så det startar en ny konversation."
+  },
+  "replyQuoteHeader": {
+    "message": "Den $DATE$ skrev $NAME$:",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "12/19/2026, 10:30 AM"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Alice"
+      }
+    }
+  },
+  "accounts": {
+    "message": "Konton"
+  },
+  "accountsNone": {
+    "message": "Inga ännu."
+  },
+  "accountColour": {
+    "message": "Kontofärg"
+  },
+  "accountColourOf": {
+    "message": "Färg för $EMAIL$",
+    "placeholders": {
+      "email": {
+        "content": "$1",
+        "example": "alice@example.com"
+      }
+    }
+  },
+  "accountSignedOut": {
+    "message": "utloggad, lägg till det igen för att återansluta"
+  },
+  "remove": {
+    "message": "Ta bort"
+  },
+  "addProvider": {
+    "message": "Lägg till $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "googleClientId": {
+    "message": "Google OAuth-klient-ID"
+  },
+  "googleHelp": {
+    "message": "Skapa en OAuth-klient av typen “Web application” i Google Cloud med Gmail API aktiverat och denna omdirigerings-URI:"
+  },
+  "microsoftClientId": {
+    "message": "Microsoft-program-ID (klient)"
+  },
+  "microsoftHelp": {
+    "message": "För Outlook.com, Hotmail och Microsoft 365. Registrera en app i Microsoft Entra med plattformen “Single-page application”, åtkomsttoken tillåtna för det implicita flödet och denna omdirigerings-URI:"
+  },
+  "noAuthFlow": {
+    "message": "Den här webbläsaren saknar flöde för webbautentisering, så inloggning med $PROVIDER$ är inte tillgänglig i den.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "signInWith": {
+    "message": "Logga in med $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "waitingFor": {
+    "message": "Väntar på $PROVIDER$…",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "protonSignIn": {
+    "message": "Logga in på Proton"
+  },
+  "protonUsername": {
+    "message": "E-postadress eller användarnamn"
+  },
+  "password": {
+    "message": "Lösenord"
+  },
+  "protonTotp": {
+    "message": "Tvåfaktorskod (om aktiverad)"
+  },
+  "protonRemember": {
+    "message": "Förbli inloggad när webbläsaren startas om (sparar sessionen och nyckellösenordet på den här enheten)"
+  },
+  "protonCaptcha": {
+    "message": "Proton kräver att en CAPTCHA löses först. Lös den på Protons sida och logga sedan in här igen."
+  },
+  "protonCaptchaLink": {
+    "message": "Öppna Protons verifieringssida"
+  },
+  "protonNote": {
+    "message": "Proton har inget offentligt API: här används det som Protons webbapp använder, och lösenordet behandlas bara i det här tillägget."
+  },
+  "signingIn": {
+    "message": "Loggar in…"
+  },
+  "appearance": {
+    "message": "Utseende"
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "themeSystem": {
+    "message": "System"
+  },
+  "themeLight": {
+    "message": "Ljust"
+  },
+  "themeDark": {
+    "message": "Mörkt"
+  },
+  "notifications": {
+    "message": "Aviseringar"
+  },
+  "notifyNewMail": {
+    "message": "Visa en avisering när ny e-post kommer"
+  },
+  "notificationNewMessages": {
+    "message": "Nya meddelanden: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorAuthRequired": {
+    "message": "Logga in igen för att fortsätta använda det här kontot."
+  },
+  "errorAccountRemoved": {
+    "message": "Det här kontot har tagits bort."
+  },
+  "errorClientIdMissing": {
+    "message": "Ange först ditt klient-ID för $PROVIDER$ i Inställningar.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "errorSignInFailed": {
+    "message": "Inloggningen med $PROVIDER$ misslyckades: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      },
+      "reason": {
+        "content": "$2",
+        "example": "access_denied"
+      }
+    }
+  },
+  "errorNoToken": {
+    "message": "ingen token returnerades"
+  },
+  "errorProtonSecurityKey": {
+    "message": "Det här kontot tillåter bara en säkerhetsnyckel som andra faktor, och det stöder inte Mailmingo."
+  },
+  "errorProtonTotpNeeded": {
+    "message": "Det här kontot använder tvåfaktorsautentisering: ange den 6-siffriga koden och logga in igen."
+  },
+  "errorProtonTwoPasswords": {
+    "message": "Konton med ett separat lösenord för brevlådan stöds inte."
+  },
+  "errorProtonWrongPassword": {
+    "message": "Det gick inte att låsa upp Proton-kontots nyckel: fel lösenord?"
+  },
+  "errorProtonNoKey": {
+    "message": "Det här Proton-kontot har ingen användbar krypteringsnyckel."
+  },
+  "errorProtonNoAddress": {
+    "message": "Det här Proton-kontot har ingen aktiv adress."
+  }
+}

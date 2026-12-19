@@ -16,13 +16,18 @@ const extraHosts = (process.env.WXT_EXTRA_HOSTS ?? "").split(",").filter(Boolean
 
 export default defineConfig({
   srcDir: "src",
-  vite: () => ({ plugins: [preact() as never] }),
+  vite: () => ({
+    plugins: [preact() as never],
+    // The English dictionary behind `t()` is a fallback for Vitest only (src/shared/i18n.ts).
+    define: { __MM_I18N_FALLBACK__: JSON.stringify(false) },
+  }),
   manifest: ({ browser }) => ({
-    name: "Mailmingo",
-    description: "One inbox for several mail accounts: Gmail, Outlook and Proton Mail, read and reply from the toolbar or side panel.",
+    default_locale: "en",
+    name: "__MSG_extName__",
+    description: "__MSG_extDescription__",
     permissions: ["storage", "alarms", "notifications", "identity"],
     host_permissions: ["https://gmail.googleapis.com/*", "https://graph.microsoft.com/*", "https://mail.proton.me/api/*", ...extraHosts],
-    action: { default_title: "Mailmingo", default_icon: ICONS },
+    action: { default_title: "__MSG_extName__", default_icon: ICONS },
     icons: ICONS,
     ...(browser === "firefox" ? { browser_specific_settings: { gecko: { id: "mailmingo@khasky.github.io", strict_min_version: "128.0" } } } : { key: CHROMIUM_KEY }),
   }),

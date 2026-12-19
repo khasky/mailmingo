@@ -1,0 +1,325 @@
+{
+  "extName": {
+    "message": "Mailmingo"
+  },
+  "extDescription": {
+    "message": "Gmail、Outlook、Proton Mail をひとつの受信トレイに。ツールバーやサイドパネルから読む・返信する・送信する。"
+  },
+  "loading": {
+    "message": "読み込み中…"
+  },
+  "dismiss": {
+    "message": "閉じる"
+  },
+  "titleMessage": {
+    "message": "メッセージ"
+  },
+  "titleCompose": {
+    "message": "新規メッセージ"
+  },
+  "titleReply": {
+    "message": "返信"
+  },
+  "titleSettings": {
+    "message": "アカウントと設定"
+  },
+  "backToInbox": {
+    "message": "受信トレイに戻る"
+  },
+  "refresh": {
+    "message": "更新"
+  },
+  "openSidePanel": {
+    "message": "サイドパネルで開く"
+  },
+  "noAccounts": {
+    "message": "メール アカウントがまだありません。"
+  },
+  "addAccount": {
+    "message": "アカウントを追加"
+  },
+  "filterAll": {
+    "message": "すべて"
+  },
+  "signIn": {
+    "message": "ログイン"
+  },
+  "inboxEmpty": {
+    "message": "受信トレイは空です。"
+  },
+  "openIn": {
+    "message": "$SITE$ で開く",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "markRead": {
+    "message": "既読にする"
+  },
+  "markUnread": {
+    "message": "未読にする"
+  },
+  "star": {
+    "message": "スターを付ける"
+  },
+  "unstar": {
+    "message": "スターを外す"
+  },
+  "archive": {
+    "message": "アーカイブ"
+  },
+  "trash": {
+    "message": "ゴミ箱に移動"
+  },
+  "loadMore": {
+    "message": "さらに読み込む"
+  },
+  "noSubject": {
+    "message": "（件名なし）"
+  },
+  "unknownSender": {
+    "message": "（差出人不明）"
+  },
+  "metaTo": {
+    "message": "宛先: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "alice@example.com, bob@example.com"
+      }
+    }
+  },
+  "metaCc": {
+    "message": "Cc: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "carol@example.com"
+      }
+    }
+  },
+  "imagesHidden": {
+    "message": "外部の画像は表示されていません。"
+  },
+  "showImages": {
+    "message": "画像を表示"
+  },
+  "fieldFrom": {
+    "message": "差出人"
+  },
+  "fieldTo": {
+    "message": "宛先"
+  },
+  "fieldSubject": {
+    "message": "件名"
+  },
+  "send": {
+    "message": "送信"
+  },
+  "sending": {
+    "message": "送信中…"
+  },
+  "discard": {
+    "message": "破棄"
+  },
+  "recipientsInvalid": {
+    "message": "宛先はメールアドレスをカンマで区切って入力してください。"
+  },
+  "crossAccountNote": {
+    "message": "メッセージを受信したアカウントとは別のアカウントから送信するため、新しいスレッドになります。"
+  },
+  "replyQuoteHeader": {
+    "message": "$DATE$、$NAME$ のメール:",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "12/19/2026, 10:30 AM"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Alice"
+      }
+    }
+  },
+  "accounts": {
+    "message": "アカウント"
+  },
+  "accountsNone": {
+    "message": "まだありません。"
+  },
+  "accountColour": {
+    "message": "アカウントの色"
+  },
+  "accountColourOf": {
+    "message": "$EMAIL$ の色",
+    "placeholders": {
+      "email": {
+        "content": "$1",
+        "example": "alice@example.com"
+      }
+    }
+  },
+  "accountSignedOut": {
+    "message": "ログアウト済み。再接続するにはもう一度追加してください"
+  },
+  "remove": {
+    "message": "削除"
+  },
+  "addProvider": {
+    "message": "$PROVIDER$ を追加",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "googleClientId": {
+    "message": "Google OAuth クライアント ID"
+  },
+  "googleHelp": {
+    "message": "Google Cloud で Gmail API を有効にして “Web application” タイプの OAuth クライアントを作成し、次のリダイレクト URI を設定してください:"
+  },
+  "microsoftClientId": {
+    "message": "Microsoft アプリケーション (クライアント) ID"
+  },
+  "microsoftHelp": {
+    "message": "Outlook.com、Hotmail、Microsoft 365 用です。Microsoft Entra でアプリを登録し、プラットフォームに “Single-page application” を選び、暗黙的フローのアクセス トークンを許可して、次のリダイレクト URI を設定してください:"
+  },
+  "noAuthFlow": {
+    "message": "このブラウザはウェブ認証フローに対応していないため、$PROVIDER$ でのログインは利用できません。",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "signInWith": {
+    "message": "$PROVIDER$ でログイン",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "waitingFor": {
+    "message": "$PROVIDER$ の応答を待っています…",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "protonSignIn": {
+    "message": "Proton にログイン"
+  },
+  "protonUsername": {
+    "message": "メールアドレスまたはユーザー名"
+  },
+  "password": {
+    "message": "パスワード"
+  },
+  "protonTotp": {
+    "message": "2 要素認証コード（有効な場合）"
+  },
+  "protonRemember": {
+    "message": "ブラウザの再起動後もログインしたままにする（セッションと鍵のパスワードをこのデバイスに保存します）"
+  },
+  "protonCaptcha": {
+    "message": "Proton では先に CAPTCHA の認証が必要です。Proton のページで完了してから、ここでもう一度ログインしてください。"
+  },
+  "protonCaptchaLink": {
+    "message": "Proton の確認ページを開く"
+  },
+  "protonNote": {
+    "message": "Proton には公開 API がないため、ウェブアプリと同じ API を使用します。パスワードはこの拡張機能の中でのみ処理されます。"
+  },
+  "signingIn": {
+    "message": "ログイン中…"
+  },
+  "appearance": {
+    "message": "外観"
+  },
+  "theme": {
+    "message": "テーマ"
+  },
+  "themeSystem": {
+    "message": "システム"
+  },
+  "themeLight": {
+    "message": "ライト"
+  },
+  "themeDark": {
+    "message": "ダーク"
+  },
+  "notifications": {
+    "message": "通知"
+  },
+  "notifyNewMail": {
+    "message": "新着メールが届いたら通知を表示する"
+  },
+  "notificationNewMessages": {
+    "message": "新着メッセージ: $COUNT$ 件",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorAuthRequired": {
+    "message": "このアカウントを引き続き使用するには、もう一度ログインしてください。"
+  },
+  "errorAccountRemoved": {
+    "message": "このアカウントは削除されました。"
+  },
+  "errorClientIdMissing": {
+    "message": "先に設定で $PROVIDER$ のクライアント ID を入力してください。",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "errorSignInFailed": {
+    "message": "$PROVIDER$ へのログインに失敗しました: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      },
+      "reason": {
+        "content": "$2",
+        "example": "access_denied"
+      }
+    }
+  },
+  "errorNoToken": {
+    "message": "トークンが返されませんでした"
+  },
+  "errorProtonSecurityKey": {
+    "message": "このアカウントは 2 つ目の認証要素としてセキュリティ キーのみを許可していますが、Mailmingo はセキュリティ キーに対応していません。"
+  },
+  "errorProtonTotpNeeded": {
+    "message": "このアカウントは 2 要素認証を使用しています。6 桁のコードを入力して、もう一度ログインしてください。"
+  },
+  "errorProtonTwoPasswords": {
+    "message": "メールボックス パスワードを別に設定しているアカウントには対応していません。"
+  },
+  "errorProtonWrongPassword": {
+    "message": "Proton アカウントの鍵をロック解除できませんでした。パスワードが間違っていませんか？"
+  },
+  "errorProtonNoKey": {
+    "message": "この Proton アカウントには使用できる暗号鍵がありません。"
+  },
+  "errorProtonNoAddress": {
+    "message": "この Proton アカウントには有効なアドレスがありません。"
+  }
+}

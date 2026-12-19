@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 import { useEffect, useState } from "preact/hooks";
+import { t } from "../shared/i18n";
 import { call } from "../shared/rpc";
 import type { Address, MessageAction, MessageFull, MessageSummary } from "../shared/types";
 import { displayName, errorText, formatTime } from "./format";
@@ -43,44 +44,44 @@ export function Reader({ summary, accountEmail, siteName, onOpenSite, onBack, on
   return (
     <div class="reader">
       <div class="toolbar">
-        <IconButton name="reply" label="Reply" disabled={!message} onClick={() => message && onReply(message)} />
-        <IconButton name="external" label={`Open in ${siteName}`} onClick={() => onOpenSite(summary)} />
-        <IconButton name="star" filled={summary.starred} label={summary.starred ? "Remove star" : "Star"} onClick={() => onAct(summary, summary.starred ? "unstar" : "star")} />
+        <IconButton name="reply" label={t("titleReply")} disabled={!message} onClick={() => message && onReply(message)} />
+        <IconButton name="external" label={t("openIn", siteName)} onClick={() => onOpenSite(summary)} />
+        <IconButton name="star" filled={summary.starred} label={t(summary.starred ? "unstar" : "star")} onClick={() => onAct(summary, summary.starred ? "unstar" : "star")} />
         <IconButton
           name="unread"
-          label="Mark as unread"
+          label={t("markUnread")}
           onClick={() => {
             onAct(summary, "unread");
             onBack();
           }}
         />
-        <IconButton name="archive" label="Archive" onClick={() => onAct(summary, "archive")} />
-        <IconButton name="trash" label="Move to trash" onClick={() => onAct(summary, "trash")} />
+        <IconButton name="archive" label={t("archive")} onClick={() => onAct(summary, "archive")} />
+        <IconButton name="trash" label={t("trash")} onClick={() => onAct(summary, "trash")} />
       </div>
 
       <div class="headers">
-        <h2>{summary.subject || "(no subject)"}</h2>
+        <h2>{summary.subject || t("noSubject")}</h2>
         <div class="meta">
           <b>{displayName(summary.from)}</b> <span>{summary.from.name ? `<${summary.from.email}>` : ""}</span>
           <time>{formatTime(summary.date)}</time>
         </div>
         <div class="meta muted">
-          to {addressList(summary.to) || accountEmail}
-          {message?.cc.length ? `, cc ${addressList(message.cc)}` : ""}
+          {t("metaTo", addressList(summary.to) || accountEmail)}
+          {message?.cc.length ? ` · ${t("metaCc", addressList(message.cc))}` : ""}
         </div>
       </div>
 
       {error && <div class="notice">{error}</div>}
-      {!message && !error && <div class="empty">Loading…</div>}
+      {!message && !error && <div class="empty">{t("loading")}</div>}
       {message?.html !== undefined && !images && REMOTE_CONTENT.test(message.html) && (
         <div class="notice">
-          <span>Remote images are hidden.</span>
+          <span>{t("imagesHidden")}</span>
           <button type="button" class="link" onClick={() => setImages(true)}>
-            Show images
+            {t("showImages")}
           </button>
         </div>
       )}
-      {message?.html !== undefined && <iframe class="body" title="Message" sandbox="allow-popups allow-popups-to-escape-sandbox" srcdoc={frameDocument(message.html, images)} />}
+      {message?.html !== undefined && <iframe class="body" title={t("titleMessage")} sandbox="allow-popups allow-popups-to-escape-sandbox" srcdoc={frameDocument(message.html, images)} />}
       {message && message.html === undefined && <pre class="body plain">{message.text}</pre>}
     </div>
   );

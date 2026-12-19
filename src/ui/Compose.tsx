@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "preact/hooks";
 import { browser } from "wxt/browser";
+import { t } from "../shared/i18n";
 import { parseAddressList } from "../shared/mime";
 import { call } from "../shared/rpc";
 import type { Account, MessageFull, OutgoingMessage } from "../shared/types";
@@ -40,7 +41,7 @@ export function replyDraft(message: MessageFull): Draft {
     accountId: message.accountId,
     to: target.email,
     subject: /^re:/i.test(message.subject) ? message.subject : `Re: ${message.subject}`,
-    text: `\n\nOn ${new Date(message.date).toLocaleString()}, ${displayName(message.from)} wrote:\n${quoted}`,
+    text: `\n\n${t("replyQuoteHeader", [new Date(message.date).toLocaleString(), displayName(message.from)])}\n${quoted}`,
     replyAccountId: message.accountId,
     inReplyTo: {
       id: message.id,
@@ -94,7 +95,7 @@ export function Compose({ accounts, initial, stored, onDone }: { accounts: Accou
     event.preventDefault();
     const to = parseAddressList(draft.to);
     if (!to.length || to.some((address) => !EMAIL.test(address.email))) {
-      setError("Enter the recipients as email addresses separated by commas.");
+      setError(t("recipientsInvalid"));
       return;
     }
     setSending(true);
@@ -112,7 +113,7 @@ export function Compose({ accounts, initial, stored, onDone }: { accounts: Accou
   return (
     <form class="compose" onSubmit={submit}>
       <label>
-        <span>From</span>
+        <span>{t("fieldFrom")}</span>
         <select value={draft.accountId} onChange={(event) => update({ accountId: event.currentTarget.value })}>
           {usable.map((account) => (
             <option key={account.id} value={account.id}>
@@ -121,23 +122,23 @@ export function Compose({ accounts, initial, stored, onDone }: { accounts: Accou
           ))}
         </select>
       </label>
-      {draft.inReplyTo && !threaded && <p class="muted">Sent from another account than the one that received the message, so it starts a new conversation.</p>}
+      {draft.inReplyTo && !threaded && <p class="muted">{t("crossAccountNote")}</p>}
       <label>
-        <span>To</span>
+        <span>{t("fieldTo")}</span>
         <input type="text" required value={draft.to} placeholder="name@example.com" onInput={(event) => update({ to: event.currentTarget.value })} />
       </label>
       <label>
-        <span>Subject</span>
+        <span>{t("fieldSubject")}</span>
         <input type="text" value={draft.subject} onInput={(event) => update({ subject: event.currentTarget.value })} />
       </label>
-      <textarea aria-label="Message" required value={draft.text} onInput={(event) => update({ text: event.currentTarget.value })} />
+      <textarea aria-label={t("titleMessage")} required value={draft.text} onInput={(event) => update({ text: event.currentTarget.value })} />
       {error && <div class="notice">{error}</div>}
       <div class="actions">
         <button type="submit" class="primary" disabled={sending || !usable.length}>
-          <Icon name="send" /> {sending ? "Sending…" : "Send"}
+          <Icon name="send" /> {t(sending ? "sending" : "send")}
         </button>
         <button type="button" disabled={sending} onClick={() => finish(false)}>
-          Discard
+          {t("discard")}
         </button>
       </div>
     </form>

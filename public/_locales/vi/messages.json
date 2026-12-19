@@ -1,0 +1,325 @@
+{
+  "extName": {
+    "message": "Mailmingo"
+  },
+  "extDescription": {
+    "message": "Một hộp thư đến cho Gmail, Outlook và Proton Mail. Đọc, trả lời và gửi thư ngay từ thanh công cụ hoặc bảng điều khiển bên."
+  },
+  "loading": {
+    "message": "Đang tải…"
+  },
+  "dismiss": {
+    "message": "Đóng"
+  },
+  "titleMessage": {
+    "message": "Thư"
+  },
+  "titleCompose": {
+    "message": "Thư mới"
+  },
+  "titleReply": {
+    "message": "Trả lời"
+  },
+  "titleSettings": {
+    "message": "Tài khoản và cài đặt"
+  },
+  "backToInbox": {
+    "message": "Quay lại hộp thư đến"
+  },
+  "refresh": {
+    "message": "Làm mới"
+  },
+  "openSidePanel": {
+    "message": "Mở trong bảng điều khiển bên"
+  },
+  "noAccounts": {
+    "message": "Chưa có tài khoản thư nào."
+  },
+  "addAccount": {
+    "message": "Thêm tài khoản"
+  },
+  "filterAll": {
+    "message": "Tất cả"
+  },
+  "signIn": {
+    "message": "Đăng nhập"
+  },
+  "inboxEmpty": {
+    "message": "Hộp thư đến trống."
+  },
+  "openIn": {
+    "message": "Mở trong $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "markRead": {
+    "message": "Đánh dấu là đã đọc"
+  },
+  "markUnread": {
+    "message": "Đánh dấu là chưa đọc"
+  },
+  "star": {
+    "message": "Gắn dấu sao"
+  },
+  "unstar": {
+    "message": "Bỏ gắn dấu sao"
+  },
+  "archive": {
+    "message": "Lưu trữ"
+  },
+  "trash": {
+    "message": "Chuyển vào thùng rác"
+  },
+  "loadMore": {
+    "message": "Tải thêm"
+  },
+  "noSubject": {
+    "message": "(không có tiêu đề)"
+  },
+  "unknownSender": {
+    "message": "(không rõ người gửi)"
+  },
+  "metaTo": {
+    "message": "Tới: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "alice@example.com, bob@example.com"
+      }
+    }
+  },
+  "metaCc": {
+    "message": "Cc: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "carol@example.com"
+      }
+    }
+  },
+  "imagesHidden": {
+    "message": "Hình ảnh từ xa đã bị ẩn."
+  },
+  "showImages": {
+    "message": "Hiện hình ảnh"
+  },
+  "fieldFrom": {
+    "message": "Từ"
+  },
+  "fieldTo": {
+    "message": "Tới"
+  },
+  "fieldSubject": {
+    "message": "Tiêu đề"
+  },
+  "send": {
+    "message": "Gửi"
+  },
+  "sending": {
+    "message": "Đang gửi…"
+  },
+  "discard": {
+    "message": "Hủy"
+  },
+  "recipientsInvalid": {
+    "message": "Hãy nhập người nhận dưới dạng các địa chỉ email, phân tách bằng dấu phẩy."
+  },
+  "crossAccountNote": {
+    "message": "Thư được gửi từ một tài khoản khác với tài khoản đã nhận thư gốc, nên sẽ bắt đầu một cuộc trò chuyện mới."
+  },
+  "replyQuoteHeader": {
+    "message": "Vào $DATE$, $NAME$ đã viết:",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "12/19/2026, 10:30 AM"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Alice"
+      }
+    }
+  },
+  "accounts": {
+    "message": "Tài khoản"
+  },
+  "accountsNone": {
+    "message": "Chưa có."
+  },
+  "accountColour": {
+    "message": "Màu tài khoản"
+  },
+  "accountColourOf": {
+    "message": "Màu của $EMAIL$",
+    "placeholders": {
+      "email": {
+        "content": "$1",
+        "example": "alice@example.com"
+      }
+    }
+  },
+  "accountSignedOut": {
+    "message": "đã đăng xuất, hãy thêm lại để kết nối lại"
+  },
+  "remove": {
+    "message": "Xóa"
+  },
+  "addProvider": {
+    "message": "Thêm $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "googleClientId": {
+    "message": "Mã ứng dụng khách OAuth của Google"
+  },
+  "googleHelp": {
+    "message": "Tạo một ứng dụng khách OAuth loại “Web application” trong Google Cloud, bật Gmail API và dùng URI chuyển hướng này:"
+  },
+  "microsoftClientId": {
+    "message": "Mã ứng dụng (khách) của Microsoft"
+  },
+  "microsoftHelp": {
+    "message": "Dành cho Outlook.com, Hotmail và Microsoft 365. Đăng ký một ứng dụng trong Microsoft Entra với nền tảng “Single-page application”, cho phép mã truy cập cho luồng ngầm định và dùng URI chuyển hướng này:"
+  },
+  "noAuthFlow": {
+    "message": "Trình duyệt này không có luồng xác thực web, nên không thể đăng nhập bằng $PROVIDER$ trong trình duyệt này.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "signInWith": {
+    "message": "Đăng nhập bằng $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "waitingFor": {
+    "message": "Đang chờ $PROVIDER$…",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "protonSignIn": {
+    "message": "Đăng nhập vào Proton"
+  },
+  "protonUsername": {
+    "message": "Email hoặc tên người dùng"
+  },
+  "password": {
+    "message": "Mật khẩu"
+  },
+  "protonTotp": {
+    "message": "Mã xác thực hai yếu tố (nếu đã bật)"
+  },
+  "protonRemember": {
+    "message": "Duy trì đăng nhập sau khi trình duyệt khởi động lại (lưu phiên và mật khẩu khóa trên thiết bị này)"
+  },
+  "protonCaptcha": {
+    "message": "Proton yêu cầu giải CAPTCHA trước. Hãy hoàn tất trên trang của Proton, rồi đăng nhập lại tại đây."
+  },
+  "protonCaptchaLink": {
+    "message": "Mở trang xác minh của Proton"
+  },
+  "protonNote": {
+    "message": "Proton không có API công khai: tiện ích này dùng API mà ứng dụng web của Proton sử dụng, và mật khẩu chỉ được xử lý bên trong tiện ích này."
+  },
+  "signingIn": {
+    "message": "Đang đăng nhập…"
+  },
+  "appearance": {
+    "message": "Giao diện"
+  },
+  "theme": {
+    "message": "Chủ đề"
+  },
+  "themeSystem": {
+    "message": "Hệ thống"
+  },
+  "themeLight": {
+    "message": "Sáng"
+  },
+  "themeDark": {
+    "message": "Tối"
+  },
+  "notifications": {
+    "message": "Thông báo"
+  },
+  "notifyNewMail": {
+    "message": "Hiện thông báo khi có thư mới"
+  },
+  "notificationNewMessages": {
+    "message": "Thư mới: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorAuthRequired": {
+    "message": "Hãy đăng nhập lại để tiếp tục dùng tài khoản này."
+  },
+  "errorAccountRemoved": {
+    "message": "Tài khoản này đã bị xóa."
+  },
+  "errorClientIdMissing": {
+    "message": "Trước tiên, hãy đặt mã ứng dụng khách $PROVIDER$ của bạn trong phần Cài đặt.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "errorSignInFailed": {
+    "message": "Đăng nhập bằng $PROVIDER$ không thành công: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      },
+      "reason": {
+        "content": "$2",
+        "example": "access_denied"
+      }
+    }
+  },
+  "errorNoToken": {
+    "message": "không nhận được mã thông báo"
+  },
+  "errorProtonSecurityKey": {
+    "message": "Tài khoản này chỉ cho phép dùng khóa bảo mật làm yếu tố thứ hai, mà Mailmingo không hỗ trợ."
+  },
+  "errorProtonTotpNeeded": {
+    "message": "Tài khoản này dùng xác thực hai yếu tố: hãy nhập mã 6 chữ số rồi đăng nhập lại."
+  },
+  "errorProtonTwoPasswords": {
+    "message": "Không hỗ trợ tài khoản có mật khẩu hộp thư riêng."
+  },
+  "errorProtonWrongPassword": {
+    "message": "Không thể giải mã khóa của tài khoản Proton: sai mật khẩu?"
+  },
+  "errorProtonNoKey": {
+    "message": "Tài khoản Proton này không có khóa mã hóa dùng được."
+  },
+  "errorProtonNoAddress": {
+    "message": "Tài khoản Proton này không có địa chỉ nào đang hoạt động."
+  }
+}

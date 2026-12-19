@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
+import { t } from "../shared/i18n";
 import type { Account, Address, MessageSummary } from "../shared/types";
 
 const COLORS = ["#4f46e5", "#0d9488", "#d97706", "#db2777", "#2563eb", "#65a30d"];
@@ -26,7 +27,7 @@ export function webUrl(account: Account, message: MessageSummary): string {
 }
 
 export function displayName(address: Address): string {
-  return address.name || address.email || "(unknown sender)";
+  return address.name || address.email || t("unknownSender");
 }
 
 export function formatTime(date: number, now = new Date()): string {

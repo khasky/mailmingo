@@ -23,6 +23,7 @@ A free, open source browser extension that puts your Gmail, Outlook and Proton M
 - **Unread count** on the toolbar icon and a notification for new mail, checked every minute.
 - **20 messages at a time:** "Load more" under the last message fetches the next page.
 - **Toolbar popup or side panel**, light, dark or system theme.
+- **26 interface languages**, following the language of the browser; see [docs/localization.md](docs/localization.md).
 - **No server of its own.** The extension talks to the mail providers directly; nothing passes through a Mailmingo backend, because there is none.
 
 Mailmingo is at an early stage: it is not in the browser stores yet, and you connect Gmail and Outlook with an OAuth client of your own.

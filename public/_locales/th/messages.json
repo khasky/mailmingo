@@ -1,0 +1,325 @@
+{
+  "extName": {
+    "message": "Mailmingo"
+  },
+  "extDescription": {
+    "message": "กล่องจดหมายเดียวสำหรับ Gmail, Outlook และ Proton Mail อ่าน ตอบ และส่งได้จากแถบเครื่องมือหรือแผงด้านข้าง"
+  },
+  "loading": {
+    "message": "กำลังโหลด…"
+  },
+  "dismiss": {
+    "message": "ปิด"
+  },
+  "titleMessage": {
+    "message": "ข้อความ"
+  },
+  "titleCompose": {
+    "message": "ข้อความใหม่"
+  },
+  "titleReply": {
+    "message": "ตอบกลับ"
+  },
+  "titleSettings": {
+    "message": "บัญชีและการตั้งค่า"
+  },
+  "backToInbox": {
+    "message": "กลับไปที่กล่องจดหมาย"
+  },
+  "refresh": {
+    "message": "รีเฟรช"
+  },
+  "openSidePanel": {
+    "message": "เปิดในแผงด้านข้าง"
+  },
+  "noAccounts": {
+    "message": "ยังไม่มีบัญชีอีเมล"
+  },
+  "addAccount": {
+    "message": "เพิ่มบัญชี"
+  },
+  "filterAll": {
+    "message": "ทั้งหมด"
+  },
+  "signIn": {
+    "message": "ลงชื่อเข้าใช้"
+  },
+  "inboxEmpty": {
+    "message": "กล่องจดหมายว่างเปล่า"
+  },
+  "openIn": {
+    "message": "เปิดใน $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "markRead": {
+    "message": "ทำเครื่องหมายว่าอ่านแล้ว"
+  },
+  "markUnread": {
+    "message": "ทำเครื่องหมายว่ายังไม่อ่าน"
+  },
+  "star": {
+    "message": "ติดดาว"
+  },
+  "unstar": {
+    "message": "นำดาวออก"
+  },
+  "archive": {
+    "message": "เก็บถาวร"
+  },
+  "trash": {
+    "message": "ย้ายไปที่ถังขยะ"
+  },
+  "loadMore": {
+    "message": "โหลดเพิ่มเติม"
+  },
+  "noSubject": {
+    "message": "(ไม่มีเรื่อง)"
+  },
+  "unknownSender": {
+    "message": "(ไม่ทราบผู้ส่ง)"
+  },
+  "metaTo": {
+    "message": "ถึง: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "alice@example.com, bob@example.com"
+      }
+    }
+  },
+  "metaCc": {
+    "message": "สำเนา: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "carol@example.com"
+      }
+    }
+  },
+  "imagesHidden": {
+    "message": "รูปภาพจากภายนอกถูกซ่อนไว้"
+  },
+  "showImages": {
+    "message": "แสดงรูปภาพ"
+  },
+  "fieldFrom": {
+    "message": "จาก"
+  },
+  "fieldTo": {
+    "message": "ถึง"
+  },
+  "fieldSubject": {
+    "message": "เรื่อง"
+  },
+  "send": {
+    "message": "ส่ง"
+  },
+  "sending": {
+    "message": "กำลังส่ง…"
+  },
+  "discard": {
+    "message": "ทิ้ง"
+  },
+  "recipientsInvalid": {
+    "message": "ป้อนผู้รับเป็นที่อยู่อีเมลโดยคั่นด้วยเครื่องหมายจุลภาค"
+  },
+  "crossAccountNote": {
+    "message": "ส่งจากบัญชีอื่นที่ไม่ใช่บัญชีที่ได้รับข้อความ จึงเป็นการเริ่มการสนทนาใหม่"
+  },
+  "replyQuoteHeader": {
+    "message": "เมื่อ $DATE$ $NAME$ เขียนว่า:",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "12/19/2026, 10:30 AM"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Alice"
+      }
+    }
+  },
+  "accounts": {
+    "message": "บัญชี"
+  },
+  "accountsNone": {
+    "message": "ยังไม่มี"
+  },
+  "accountColour": {
+    "message": "สีของบัญชี"
+  },
+  "accountColourOf": {
+    "message": "สีของ $EMAIL$",
+    "placeholders": {
+      "email": {
+        "content": "$1",
+        "example": "alice@example.com"
+      }
+    }
+  },
+  "accountSignedOut": {
+    "message": "ออกจากระบบแล้ว เพิ่มบัญชีอีกครั้งเพื่อเชื่อมต่อใหม่"
+  },
+  "remove": {
+    "message": "นำออก"
+  },
+  "addProvider": {
+    "message": "เพิ่ม $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "googleClientId": {
+    "message": "รหัสไคลเอ็นต์ OAuth ของ Google"
+  },
+  "googleHelp": {
+    "message": "สร้างไคลเอ็นต์ OAuth ประเภท “Web application” ใน Google Cloud โดยเปิดใช้ Gmail API และใช้ URI การเปลี่ยนเส้นทางนี้:"
+  },
+  "microsoftClientId": {
+    "message": "รหัสแอปพลิเคชัน (ไคลเอ็นต์) ของ Microsoft"
+  },
+  "microsoftHelp": {
+    "message": "สำหรับ Outlook.com, Hotmail และ Microsoft 365 ลงทะเบียนแอปใน Microsoft Entra โดยใช้แพลตฟอร์ม “Single-page application” อนุญาตโทเค็นการเข้าถึงสำหรับโฟลว์โดยนัย และใช้ URI การเปลี่ยนเส้นทางนี้:"
+  },
+  "noAuthFlow": {
+    "message": "เบราว์เซอร์นี้ไม่มีโฟลว์การตรวจสอบสิทธิ์บนเว็บ จึงลงชื่อเข้าใช้ด้วย $PROVIDER$ ในเบราว์เซอร์นี้ไม่ได้",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "signInWith": {
+    "message": "ลงชื่อเข้าใช้ด้วย $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "waitingFor": {
+    "message": "กำลังรอ $PROVIDER$…",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "protonSignIn": {
+    "message": "ลงชื่อเข้าใช้ Proton"
+  },
+  "protonUsername": {
+    "message": "อีเมลหรือชื่อผู้ใช้"
+  },
+  "password": {
+    "message": "รหัสผ่าน"
+  },
+  "protonTotp": {
+    "message": "รหัสการยืนยันแบบสองขั้นตอน (หากเปิดใช้)"
+  },
+  "protonRemember": {
+    "message": "คงสถานะการลงชื่อเข้าใช้ไว้หลังจากรีสตาร์ตเบราว์เซอร์ (เก็บเซสชันและรหัสผ่านของคีย์ไว้ในอุปกรณ์นี้)"
+  },
+  "protonCaptcha": {
+    "message": "Proton ต้องการให้ผ่าน CAPTCHA ก่อน โปรดทำให้เสร็จในหน้าของ Proton แล้วลงชื่อเข้าใช้ที่นี่อีกครั้ง"
+  },
+  "protonCaptchaLink": {
+    "message": "เปิดหน้ายืนยันของ Proton"
+  },
+  "protonNote": {
+    "message": "Proton ไม่มี API สาธารณะ ส่วนขยายนี้จึงใช้ API เดียวกับเว็บแอปของ Proton และรหัสผ่านจะถูกประมวลผลภายในส่วนขยายนี้เท่านั้น"
+  },
+  "signingIn": {
+    "message": "กำลังลงชื่อเข้าใช้…"
+  },
+  "appearance": {
+    "message": "รูปลักษณ์"
+  },
+  "theme": {
+    "message": "ธีม"
+  },
+  "themeSystem": {
+    "message": "ตามระบบ"
+  },
+  "themeLight": {
+    "message": "สว่าง"
+  },
+  "themeDark": {
+    "message": "มืด"
+  },
+  "notifications": {
+    "message": "การแจ้งเตือน"
+  },
+  "notifyNewMail": {
+    "message": "แสดงการแจ้งเตือนเมื่อมีอีเมลใหม่เข้ามา"
+  },
+  "notificationNewMessages": {
+    "message": "ข้อความใหม่: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorAuthRequired": {
+    "message": "ลงชื่อเข้าใช้อีกครั้งเพื่อใช้บัญชีนี้ต่อ"
+  },
+  "errorAccountRemoved": {
+    "message": "บัญชีนี้ถูกนำออกแล้ว"
+  },
+  "errorClientIdMissing": {
+    "message": "โปรดระบุรหัสไคลเอ็นต์ของ $PROVIDER$ ในการตั้งค่าก่อน",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "errorSignInFailed": {
+    "message": "ลงชื่อเข้าใช้ด้วย $PROVIDER$ ไม่สำเร็จ: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      },
+      "reason": {
+        "content": "$2",
+        "example": "access_denied"
+      }
+    }
+  },
+  "errorNoToken": {
+    "message": "ไม่ได้รับโทเค็น"
+  },
+  "errorProtonSecurityKey": {
+    "message": "บัญชีนี้อนุญาตให้ใช้เฉพาะคีย์ความปลอดภัยเป็นปัจจัยที่สอง ซึ่ง Mailmingo ไม่รองรับ"
+  },
+  "errorProtonTotpNeeded": {
+    "message": "บัญชีนี้ใช้การยืนยันตัวตนแบบสองขั้นตอน โปรดป้อนรหัส 6 หลักแล้วลงชื่อเข้าใช้อีกครั้ง"
+  },
+  "errorProtonTwoPasswords": {
+    "message": "ไม่รองรับบัญชีที่ใช้รหัสผ่านกล่องจดหมายแยกต่างหาก"
+  },
+  "errorProtonWrongPassword": {
+    "message": "ปลดล็อกคีย์ของบัญชี Proton ไม่ได้ รหัสผ่านไม่ถูกต้องใช่ไหม?"
+  },
+  "errorProtonNoKey": {
+    "message": "บัญชี Proton นี้ไม่มีคีย์การเข้ารหัสที่ใช้งานได้"
+  },
+  "errorProtonNoAddress": {
+    "message": "บัญชี Proton นี้ไม่มีที่อยู่ที่ใช้งานอยู่"
+  }
+}

@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
+import { t } from "../shared/i18n";
 import { horizon } from "../shared/inbox";
 import type { AppState, MessageAction, MessageSummary } from "../shared/types";
 import { accountColor, displayName, formatTime, PROVIDER_NAMES } from "./format";
@@ -22,9 +23,9 @@ export function Inbox({ state, filter, onFilter, onOpen, onAct, onOpenSite, onSe
   if (!accounts.length) {
     return (
       <div class="empty">
-        <p>No mail accounts yet.</p>
+        <p>{t("noAccounts")}</p>
         <button type="button" class="primary" onClick={onSettings}>
-          Add an account
+          {t("addAccount")}
         </button>
       </div>
     );
@@ -42,7 +43,8 @@ export function Inbox({ state, filter, onFilter, onOpen, onAct, onOpenSite, onSe
       {accounts.length > 1 && (
         <div class="chips" role="tablist">
           <button type="button" role="tab" aria-selected={filter === "all"} class="chip" onClick={() => onFilter("all")}>
-            All{totalUnread ? <b>{totalUnread}</b> : null}
+            {t("filterAll")}
+            {totalUnread ? <b>{totalUnread}</b> : null}
           </button>
           {accounts.map((account) => (
             <button type="button" role="tab" key={account.id} aria-selected={filter === account.id} class="chip" title={`${account.email} (${account.provider})`} onClick={() => onFilter(account.id)}>
@@ -62,7 +64,7 @@ export function Inbox({ state, filter, onFilter, onOpen, onAct, onOpenSite, onSe
             </span>
             {account.needsLogin && (
               <button type="button" class="link" onClick={onSettings}>
-                Sign in
+                {t("signIn")}
               </button>
             )}
           </div>
@@ -71,7 +73,7 @@ export function Inbox({ state, filter, onFilter, onOpen, onAct, onOpenSite, onSe
 
       {messages.length === 0 ? (
         <div class="empty">
-          <p>The inbox is empty.</p>
+          <p>{t("inboxEmpty")}</p>
         </div>
       ) : (
         <ul class="list">
@@ -95,18 +97,18 @@ export function Inbox({ state, filter, onFilter, onOpen, onAct, onOpenSite, onSe
                 </span>
               </button>
               <span class="row-actions">
-                <IconButton name="external" label={`Open in ${siteName(message)}`} onClick={() => onOpenSite(message)} />
-                <IconButton name={message.unread ? "read" : "unread"} label={message.unread ? "Mark as read" : "Mark as unread"} onClick={() => onAct(message, message.unread ? "read" : "unread")} />
-                <IconButton name="star" filled={message.starred} label={message.starred ? "Remove star" : "Star"} onClick={() => onAct(message, message.starred ? "unstar" : "star")} />
-                <IconButton name="archive" label="Archive" onClick={() => onAct(message, "archive")} />
-                <IconButton name="trash" label="Move to trash" onClick={() => onAct(message, "trash")} />
+                <IconButton name="external" label={t("openIn", siteName(message))} onClick={() => onOpenSite(message)} />
+                <IconButton name={message.unread ? "read" : "unread"} label={t(message.unread ? "markRead" : "markUnread")} onClick={() => onAct(message, message.unread ? "read" : "unread")} />
+                <IconButton name="star" filled={message.starred} label={t(message.starred ? "unstar" : "star")} onClick={() => onAct(message, message.starred ? "unstar" : "star")} />
+                <IconButton name="archive" label={t("archive")} onClick={() => onAct(message, "archive")} />
+                <IconButton name="trash" label={t("trash")} onClick={() => onAct(message, "trash")} />
               </span>
             </li>
           ))}
           {hasMore && (
             <li class="more">
               <button type="button" disabled={loadingMore} onClick={onMore}>
-                {loadingMore ? "Loading…" : "Load more"}
+                {t(loadingMore ? "loading" : "loadMore")}
               </button>
             </li>
           )}

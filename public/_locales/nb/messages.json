@@ -1,0 +1,325 @@
+{
+  "extName": {
+    "message": "Mailmingo"
+  },
+  "extDescription": {
+    "message": "Én innboks for Gmail, Outlook og Proton Mail. Les, svar og send fra verktøylinjen eller sidepanelet."
+  },
+  "loading": {
+    "message": "Laster inn…"
+  },
+  "dismiss": {
+    "message": "Lukk"
+  },
+  "titleMessage": {
+    "message": "Melding"
+  },
+  "titleCompose": {
+    "message": "Ny melding"
+  },
+  "titleReply": {
+    "message": "Svar"
+  },
+  "titleSettings": {
+    "message": "Kontoer og innstillinger"
+  },
+  "backToInbox": {
+    "message": "Tilbake til innboksen"
+  },
+  "refresh": {
+    "message": "Oppdater"
+  },
+  "openSidePanel": {
+    "message": "Åpne i sidepanelet"
+  },
+  "noAccounts": {
+    "message": "Ingen e-postkontoer ennå."
+  },
+  "addAccount": {
+    "message": "Legg til en konto"
+  },
+  "filterAll": {
+    "message": "Alle"
+  },
+  "signIn": {
+    "message": "Logg på"
+  },
+  "inboxEmpty": {
+    "message": "Innboksen er tom."
+  },
+  "openIn": {
+    "message": "Åpne i $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "markRead": {
+    "message": "Merk som lest"
+  },
+  "markUnread": {
+    "message": "Merk som ulest"
+  },
+  "star": {
+    "message": "Merk med stjerne"
+  },
+  "unstar": {
+    "message": "Fjern stjerne"
+  },
+  "archive": {
+    "message": "Arkiver"
+  },
+  "trash": {
+    "message": "Flytt til papirkurven"
+  },
+  "loadMore": {
+    "message": "Last inn flere"
+  },
+  "noSubject": {
+    "message": "(uten emne)"
+  },
+  "unknownSender": {
+    "message": "(ukjent avsender)"
+  },
+  "metaTo": {
+    "message": "Til: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "alice@example.com, bob@example.com"
+      }
+    }
+  },
+  "metaCc": {
+    "message": "Kopi: $RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "carol@example.com"
+      }
+    }
+  },
+  "imagesHidden": {
+    "message": "Eksterne bilder er skjult."
+  },
+  "showImages": {
+    "message": "Vis bilder"
+  },
+  "fieldFrom": {
+    "message": "Fra"
+  },
+  "fieldTo": {
+    "message": "Til"
+  },
+  "fieldSubject": {
+    "message": "Emne"
+  },
+  "send": {
+    "message": "Send"
+  },
+  "sending": {
+    "message": "Sender…"
+  },
+  "discard": {
+    "message": "Forkast"
+  },
+  "recipientsInvalid": {
+    "message": "Skriv inn mottakerne som e-postadresser atskilt med komma."
+  },
+  "crossAccountNote": {
+    "message": "Sendes fra en annen konto enn den som mottok meldingen, så den starter en ny samtale."
+  },
+  "replyQuoteHeader": {
+    "message": "Den $DATE$ skrev $NAME$:",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "12/19/2026, 10:30 AM"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Alice"
+      }
+    }
+  },
+  "accounts": {
+    "message": "Kontoer"
+  },
+  "accountsNone": {
+    "message": "Ingen ennå."
+  },
+  "accountColour": {
+    "message": "Kontofarge"
+  },
+  "accountColourOf": {
+    "message": "Farge for $EMAIL$",
+    "placeholders": {
+      "email": {
+        "content": "$1",
+        "example": "alice@example.com"
+      }
+    }
+  },
+  "accountSignedOut": {
+    "message": "logget av, legg den til på nytt for å koble til igjen"
+  },
+  "remove": {
+    "message": "Fjern"
+  },
+  "addProvider": {
+    "message": "Legg til $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "googleClientId": {
+    "message": "Google OAuth-klient-ID"
+  },
+  "googleHelp": {
+    "message": "Opprett en OAuth-klient av typen “Web application” i Google Cloud med Gmail API aktivert og denne viderekoblings-URI-en:"
+  },
+  "microsoftClientId": {
+    "message": "Microsoft-program-ID (klient)"
+  },
+  "microsoftHelp": {
+    "message": "For Outlook.com, Hotmail og Microsoft 365. Registrer en app i Microsoft Entra med plattformen “Single-page application”, tilgangstokener tillatt for implisitt flyt og denne omdirigerings-URI-en:"
+  },
+  "noAuthFlow": {
+    "message": "Denne nettleseren har ingen flyt for nettautentisering, så pålogging med $PROVIDER$ er ikke tilgjengelig i den.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "signInWith": {
+    "message": "Logg på med $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "waitingFor": {
+    "message": "Venter på $PROVIDER$…",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "protonSignIn": {
+    "message": "Logg på Proton"
+  },
+  "protonUsername": {
+    "message": "E-postadresse eller brukernavn"
+  },
+  "password": {
+    "message": "Passord"
+  },
+  "protonTotp": {
+    "message": "Tofaktorkode (hvis aktivert)"
+  },
+  "protonRemember": {
+    "message": "Forbli pålogget etter at nettleseren startes på nytt (lagrer økten og nøkkelpassordet på denne enheten)"
+  },
+  "protonCaptcha": {
+    "message": "Proton krever at en CAPTCHA løses først. Løs den på Protons side, og logg deretter på her igjen."
+  },
+  "protonCaptchaLink": {
+    "message": "Åpne Protons bekreftelsesside"
+  },
+  "protonNote": {
+    "message": "Proton har ikke noe offentlig API: Her brukes det samme som Protons nettapp bruker, og passordet behandles bare inne i denne utvidelsen."
+  },
+  "signingIn": {
+    "message": "Logger på…"
+  },
+  "appearance": {
+    "message": "Utseende"
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "themeSystem": {
+    "message": "System"
+  },
+  "themeLight": {
+    "message": "Lyst"
+  },
+  "themeDark": {
+    "message": "Mørkt"
+  },
+  "notifications": {
+    "message": "Varsler"
+  },
+  "notifyNewMail": {
+    "message": "Vis et varsel når det kommer ny e-post"
+  },
+  "notificationNewMessages": {
+    "message": "Nye meldinger: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorAuthRequired": {
+    "message": "Logg på igjen for å fortsette å bruke denne kontoen."
+  },
+  "errorAccountRemoved": {
+    "message": "Denne kontoen er fjernet."
+  },
+  "errorClientIdMissing": {
+    "message": "Angi klient-ID-en din for $PROVIDER$ i Innstillinger først.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "errorSignInFailed": {
+    "message": "Pålogging med $PROVIDER$ mislyktes: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      },
+      "reason": {
+        "content": "$2",
+        "example": "access_denied"
+      }
+    }
+  },
+  "errorNoToken": {
+    "message": "ingen token mottatt"
+  },
+  "errorProtonSecurityKey": {
+    "message": "Denne kontoen tillater bare en sikkerhetsnøkkel som andre faktor, og det støtter ikke Mailmingo."
+  },
+  "errorProtonTotpNeeded": {
+    "message": "Denne kontoen bruker tofaktorautentisering: Skriv inn den 6-sifrede koden og logg på igjen."
+  },
+  "errorProtonTwoPasswords": {
+    "message": "Kontoer med eget passord for postkassen støttes ikke."
+  },
+  "errorProtonWrongPassword": {
+    "message": "Kunne ikke låse opp nøkkelen til Proton-kontoen: feil passord?"
+  },
+  "errorProtonNoKey": {
+    "message": "Denne Proton-kontoen har ingen brukbar krypteringsnøkkel."
+  },
+  "errorProtonNoAddress": {
+    "message": "Denne Proton-kontoen har ingen aktiv adresse."
+  }
+}

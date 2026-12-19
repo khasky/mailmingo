@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useState } from "preact/hooks";
 import { browser } from "wxt/browser";
+import { t } from "../shared/i18n";
 import { call } from "../shared/rpc";
 import type { AppState, MessageAction, MessageFull, MessageSummary } from "../shared/types";
 import { Compose, type Draft, loadDraft, replyDraft } from "./Compose";
@@ -14,7 +15,7 @@ import { applyTheme, storedTheme } from "./theme";
 
 type View = { name: "inbox" } | { name: "message"; summary: MessageSummary } | { name: "compose"; draft: Draft; stored: boolean } | { name: "settings" };
 
-const TITLES = { inbox: "Mailmingo", message: "Message", compose: "New message", settings: "Accounts and settings" };
+const TITLES = { inbox: "Mailmingo", message: t("titleMessage"), compose: t("titleCompose"), settings: t("titleSettings") };
 
 applyTheme(storedTheme());
 
@@ -107,7 +108,7 @@ export function App({ surface }: { surface: "popup" | "sidepanel" }) {
   };
   const hasSidePanel = surface === "popup" && Boolean(browser.sidePanel?.open || (browser as unknown as { sidebarAction?: unknown }).sidebarAction);
 
-  if (!state) return <div class="empty">{error || "Loading…"}</div>;
+  if (!state) return <div class="empty">{error || t("loading")}</div>;
 
   const firstAccount = state.accounts.find((account) => !account.needsLogin);
   // The list is the source of truth for flags, so the open message follows it.
@@ -116,15 +117,15 @@ export function App({ surface }: { surface: "popup" | "sidepanel" }) {
   return (
     <div class="app">
       <header>
-        {view.name === "inbox" ? <h1>{TITLES.inbox}</h1> : <IconButton name="back" label="Back to inbox" onClick={() => setView({ name: "inbox" })} />}
-        {view.name !== "inbox" && <h1>{view.name === "compose" && view.draft.inReplyTo ? "Reply" : TITLES[view.name]}</h1>}
+        {view.name === "inbox" ? <h1>{TITLES.inbox}</h1> : <IconButton name="back" label={t("backToInbox")} onClick={() => setView({ name: "inbox" })} />}
+        {view.name !== "inbox" && <h1>{view.name === "compose" && view.draft.inReplyTo ? t("titleReply") : TITLES[view.name]}</h1>}
         <span class="spacer" />
         {view.name === "inbox" && (
           <>
-            <IconButton name="compose" label="New message" disabled={!firstAccount} onClick={() => firstAccount && compose(filter !== "all" ? filter : firstAccount.id)} />
-            <IconButton name="refresh" label="Refresh" spinning={busy} disabled={busy} onClick={refresh} />
-            {hasSidePanel && <IconButton name="panel" label="Open in the side panel" onClick={openSidePanel} />}
-            <IconButton name="settings" label="Accounts and settings" onClick={() => setView({ name: "settings" })} />
+            <IconButton name="compose" label={t("titleCompose")} disabled={!firstAccount} onClick={() => firstAccount && compose(filter !== "all" ? filter : firstAccount.id)} />
+            <IconButton name="refresh" label={t("refresh")} spinning={busy} disabled={busy} onClick={refresh} />
+            {hasSidePanel && <IconButton name="panel" label={t("openSidePanel")} onClick={openSidePanel} />}
+            <IconButton name="settings" label={t("titleSettings")} onClick={() => setView({ name: "settings" })} />
           </>
         )}
       </header>
@@ -133,7 +134,7 @@ export function App({ surface }: { surface: "popup" | "sidepanel" }) {
         <div class="notice">
           <span>{error}</span>
           <button type="button" class="link" onClick={() => setError("")}>
-            Dismiss
+            {t("dismiss")}
           </button>
         </div>
       )}

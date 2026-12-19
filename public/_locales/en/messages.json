@@ -1,0 +1,406 @@
+{
+  "extName": {
+    "message": "Mailmingo",
+    "description": "Extension name shown in the browser's extension list and store. Not translated."
+  },
+  "extDescription": {
+    "message": "One inbox for Gmail, Outlook and Proton Mail. Read, reply and send from the toolbar or side panel.",
+    "description": "One-line extension description in the browser's extension list and store. 132 characters at most."
+  },
+  "loading": {
+    "message": "Loading…",
+    "description": "Shown while the inbox, a message or older mail is loading."
+  },
+  "dismiss": {
+    "message": "Dismiss",
+    "description": "Button that closes an error banner."
+  },
+  "titleMessage": {
+    "message": "Message",
+    "description": "Header of the view that shows one message; also the accessible name of the message body."
+  },
+  "titleCompose": {
+    "message": "New message",
+    "description": "Header of the compose view and tooltip of the button that opens it."
+  },
+  "titleReply": {
+    "message": "Reply",
+    "description": "Header of the compose view when answering a message, and tooltip of the reply button."
+  },
+  "titleSettings": {
+    "message": "Accounts and settings",
+    "description": "Header of the settings view and tooltip of the button that opens it."
+  },
+  "backToInbox": {
+    "message": "Back to inbox",
+    "description": "Tooltip of the back button in the header."
+  },
+  "refresh": {
+    "message": "Refresh",
+    "description": "Tooltip of the button that checks every account for new mail."
+  },
+  "openSidePanel": {
+    "message": "Open in the side panel",
+    "description": "Tooltip of the button that moves the inbox from the popup to the browser's side panel."
+  },
+  "noAccounts": {
+    "message": "No mail accounts yet.",
+    "description": "Shown in the inbox before any account is added."
+  },
+  "addAccount": {
+    "message": "Add an account",
+    "description": "Button under the empty-state text; opens the settings view."
+  },
+  "filterAll": {
+    "message": "All",
+    "description": "Tab that shows the messages of every account together."
+  },
+  "signIn": {
+    "message": "Sign in",
+    "description": "Button: in the inbox it opens settings for an account that was signed out; in the Proton form it submits the credentials."
+  },
+  "inboxEmpty": {
+    "message": "The inbox is empty.",
+    "description": "Shown when the selected accounts have no messages in the inbox."
+  },
+  "openIn": {
+    "message": "Open in $SITE$",
+    "description": "Tooltip of the button that opens the message on the mail provider's own website.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "markRead": {
+    "message": "Mark as read",
+    "description": "Tooltip of a message action."
+  },
+  "markUnread": {
+    "message": "Mark as unread",
+    "description": "Tooltip of a message action."
+  },
+  "star": {
+    "message": "Star",
+    "description": "Tooltip of the action that adds a star to a message. A verb."
+  },
+  "unstar": {
+    "message": "Remove star",
+    "description": "Tooltip of the action that removes the star from a message."
+  },
+  "archive": {
+    "message": "Archive",
+    "description": "Tooltip of the action that moves a message out of the inbox into the archive. A verb."
+  },
+  "trash": {
+    "message": "Move to trash",
+    "description": "Tooltip of a message action."
+  },
+  "loadMore": {
+    "message": "Load more",
+    "description": "Button at the end of the message list that loads older mail."
+  },
+  "noSubject": {
+    "message": "(no subject)",
+    "description": "Shown in place of the subject of a message that has none."
+  },
+  "unknownSender": {
+    "message": "(unknown sender)",
+    "description": "Shown in place of the sender when a message names none."
+  },
+  "metaTo": {
+    "message": "To: $RECIPIENTS$",
+    "description": "Recipient line under the subject of an open message.",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "alice@example.com, bob@example.com"
+      }
+    }
+  },
+  "metaCc": {
+    "message": "Cc: $RECIPIENTS$",
+    "description": "Carbon-copy line under the recipients of an open message.",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "carol@example.com"
+      }
+    }
+  },
+  "imagesHidden": {
+    "message": "Remote images are hidden.",
+    "description": "Notice above a message whose images are loaded from the internet and were blocked."
+  },
+  "showImages": {
+    "message": "Show images",
+    "description": "Button next to the hidden-images notice."
+  },
+  "fieldFrom": {
+    "message": "From",
+    "description": "Label of the account selector in the compose form."
+  },
+  "fieldTo": {
+    "message": "To",
+    "description": "Label of the recipients field in the compose form."
+  },
+  "fieldSubject": {
+    "message": "Subject",
+    "description": "Label of the subject field in the compose form."
+  },
+  "send": {
+    "message": "Send",
+    "description": "Button that sends the message."
+  },
+  "sending": {
+    "message": "Sending…",
+    "description": "Label of the send button while the message is being sent."
+  },
+  "discard": {
+    "message": "Discard",
+    "description": "Button that throws the draft away."
+  },
+  "recipientsInvalid": {
+    "message": "Enter the recipients as email addresses separated by commas.",
+    "description": "Error under the compose form."
+  },
+  "crossAccountNote": {
+    "message": "Sent from another account than the one that received the message, so it starts a new conversation.",
+    "description": "Note in the compose form when a reply is sent from a different account."
+  },
+  "replyQuoteHeader": {
+    "message": "On $DATE$, $NAME$ wrote:",
+    "description": "Line placed above the quoted original in a reply. It becomes part of the sent mail.",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "12/19/2026, 10:30 AM"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Alice"
+      }
+    }
+  },
+  "accounts": {
+    "message": "Accounts",
+    "description": "Heading of the account list in settings."
+  },
+  "accountsNone": {
+    "message": "None yet.",
+    "description": "Shown under the Accounts heading when no account is added."
+  },
+  "accountColour": {
+    "message": "Account colour",
+    "description": "Tooltip of the colour picker next to an account."
+  },
+  "accountColourOf": {
+    "message": "Colour of $EMAIL$",
+    "description": "Accessible name of the colour picker of one account.",
+    "placeholders": {
+      "email": {
+        "content": "$1",
+        "example": "alice@example.com"
+      }
+    }
+  },
+  "accountSignedOut": {
+    "message": "signed out, add it again to reconnect",
+    "description": "Status shown after the provider name of an account whose session ended. Lower case: it follows the provider name and a dot."
+  },
+  "remove": {
+    "message": "Remove",
+    "description": "Button that removes an account from the extension."
+  },
+  "addProvider": {
+    "message": "Add $PROVIDER$",
+    "description": "Heading of a settings section that connects an account of one mail provider.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "googleClientId": {
+    "message": "Google OAuth client ID",
+    "description": "Label of a settings field."
+  },
+  "googleHelp": {
+    "message": "Create a “Web application” OAuth client in Google Cloud with the Gmail API enabled and this redirect URI:",
+    "description": "Help text under the Google client ID field; the redirect address follows it. “Web application” is the name of an option in Google Cloud's English console."
+  },
+  "microsoftClientId": {
+    "message": "Microsoft application (client) ID",
+    "description": "Label of a settings field."
+  },
+  "microsoftHelp": {
+    "message": "For Outlook.com, Hotmail and Microsoft 365. Register an app in Microsoft Entra with a “Single-page application” platform, access tokens allowed for the implicit flow, and this redirect URI:",
+    "description": "Help text under the Microsoft client ID field; the redirect address follows it. “Single-page application” is the name of an option in Microsoft Entra."
+  },
+  "noAuthFlow": {
+    "message": "This browser has no web auth flow, so $PROVIDER$ sign-in is not available in it.",
+    "description": "Shown where a browser cannot open the provider's sign-in window.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "signInWith": {
+    "message": "Sign in with $PROVIDER$",
+    "description": "Button that opens the provider's sign-in window.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "waitingFor": {
+    "message": "Waiting for $PROVIDER$…",
+    "description": "Label of the sign-in button while the provider's sign-in window is open.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "protonSignIn": {
+    "message": "Sign in to Proton",
+    "description": "Button that opens the Proton sign-in form."
+  },
+  "protonUsername": {
+    "message": "Email or username",
+    "description": "Label of a field in the Proton sign-in form."
+  },
+  "password": {
+    "message": "Password",
+    "description": "Label of a field in the Proton sign-in form."
+  },
+  "protonTotp": {
+    "message": "Two-factor code (if enabled)",
+    "description": "Label of the optional one-time code field in the Proton sign-in form."
+  },
+  "protonRemember": {
+    "message": "Stay signed in after the browser restarts (keeps the session and key password on this device)",
+    "description": "Checkbox in the Proton sign-in form."
+  },
+  "protonCaptcha": {
+    "message": "Proton wants a CAPTCHA solved first. Complete it on Proton’s page, then sign in here again.",
+    "description": "Notice in the Proton sign-in form; a link to the verification page follows it."
+  },
+  "protonCaptchaLink": {
+    "message": "Open Proton’s verification page",
+    "description": "Link after the CAPTCHA notice."
+  },
+  "protonNote": {
+    "message": "Proton has no public API: this uses the one its web app uses, and the password is processed only inside this extension.",
+    "description": "Note under the Proton sign-in form."
+  },
+  "signingIn": {
+    "message": "Signing in…",
+    "description": "Label of the Proton sign-in button while it works."
+  },
+  "appearance": {
+    "message": "Appearance",
+    "description": "Heading of a settings section."
+  },
+  "theme": {
+    "message": "Theme",
+    "description": "Label of the colour theme selector."
+  },
+  "themeSystem": {
+    "message": "System",
+    "description": "Theme option: follow the operating system's light or dark setting."
+  },
+  "themeLight": {
+    "message": "Light",
+    "description": "Theme option."
+  },
+  "themeDark": {
+    "message": "Dark",
+    "description": "Theme option."
+  },
+  "notifications": {
+    "message": "Notifications",
+    "description": "Heading of a settings section."
+  },
+  "notifyNewMail": {
+    "message": "Show a notification when new mail arrives",
+    "description": "Checkbox in settings."
+  },
+  "notificationNewMessages": {
+    "message": "New messages: $COUNT$",
+    "description": "Title of the desktop notification when several messages arrive at once. Worded so that it needs no plural form.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorAuthRequired": {
+    "message": "Sign in again to keep using this account.",
+    "description": "Error shown for an account whose session ended."
+  },
+  "errorAccountRemoved": {
+    "message": "This account was removed.",
+    "description": "Error when an action targets an account that no longer exists."
+  },
+  "errorClientIdMissing": {
+    "message": "Set your $PROVIDER$ client ID in Settings first.",
+    "description": "Error when sign-in starts without a client ID.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "errorSignInFailed": {
+    "message": "$PROVIDER$ sign-in failed: $REASON$",
+    "description": "Error after a failed sign-in; the reason comes from the provider and may be in English.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      },
+      "reason": {
+        "content": "$2",
+        "example": "access_denied"
+      }
+    }
+  },
+  "errorNoToken": {
+    "message": "no token returned",
+    "description": "Reason used in the sign-in error when the provider gave none. Lower case: it follows a colon."
+  },
+  "errorProtonSecurityKey": {
+    "message": "This account only allows a security key as its second factor, which Mailmingo does not support.",
+    "description": "Proton sign-in error."
+  },
+  "errorProtonTotpNeeded": {
+    "message": "This account uses two-factor authentication: enter the 6-digit code and sign in again.",
+    "description": "Proton sign-in error."
+  },
+  "errorProtonTwoPasswords": {
+    "message": "Accounts with a separate mailbox password are not supported.",
+    "description": "Proton sign-in error for accounts in two-password mode."
+  },
+  "errorProtonWrongPassword": {
+    "message": "Could not unlock the Proton account key: wrong password?",
+    "description": "Proton sign-in error."
+  },
+  "errorProtonNoKey": {
+    "message": "This Proton account has no usable encryption key.",
+    "description": "Proton sign-in error."
+  },
+  "errorProtonNoAddress": {
+    "message": "This Proton account has no active address.",
+    "description": "Proton sign-in error."
+  }
+}

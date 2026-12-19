@@ -1,0 +1,325 @@
+{
+  "extName": {
+    "message": "Mailmingo"
+  },
+  "extDescription": {
+    "message": "一個收件匣，匯集 Gmail、Outlook 和 Proton Mail。在工具列或側邊面板中閱讀、回覆和傳送郵件。"
+  },
+  "loading": {
+    "message": "載入中…"
+  },
+  "dismiss": {
+    "message": "關閉"
+  },
+  "titleMessage": {
+    "message": "郵件"
+  },
+  "titleCompose": {
+    "message": "新郵件"
+  },
+  "titleReply": {
+    "message": "回覆"
+  },
+  "titleSettings": {
+    "message": "帳戶與設定"
+  },
+  "backToInbox": {
+    "message": "返回收件匣"
+  },
+  "refresh": {
+    "message": "重新整理"
+  },
+  "openSidePanel": {
+    "message": "在側邊面板中開啟"
+  },
+  "noAccounts": {
+    "message": "尚未新增任何郵件帳戶。"
+  },
+  "addAccount": {
+    "message": "新增帳戶"
+  },
+  "filterAll": {
+    "message": "全部"
+  },
+  "signIn": {
+    "message": "登入"
+  },
+  "inboxEmpty": {
+    "message": "收件匣是空的。"
+  },
+  "openIn": {
+    "message": "在 $SITE$ 中開啟",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "markRead": {
+    "message": "標示為已讀取"
+  },
+  "markUnread": {
+    "message": "標示為未讀取"
+  },
+  "star": {
+    "message": "加上星號"
+  },
+  "unstar": {
+    "message": "移除星號"
+  },
+  "archive": {
+    "message": "封存"
+  },
+  "trash": {
+    "message": "移至垃圾桶"
+  },
+  "loadMore": {
+    "message": "載入更多"
+  },
+  "noSubject": {
+    "message": "（無主旨）"
+  },
+  "unknownSender": {
+    "message": "（寄件者不明）"
+  },
+  "metaTo": {
+    "message": "收件者：$RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "alice@example.com, bob@example.com"
+      }
+    }
+  },
+  "metaCc": {
+    "message": "副本：$RECIPIENTS$",
+    "placeholders": {
+      "recipients": {
+        "content": "$1",
+        "example": "carol@example.com"
+      }
+    }
+  },
+  "imagesHidden": {
+    "message": "已隱藏遠端圖片。"
+  },
+  "showImages": {
+    "message": "顯示圖片"
+  },
+  "fieldFrom": {
+    "message": "寄件者"
+  },
+  "fieldTo": {
+    "message": "收件者"
+  },
+  "fieldSubject": {
+    "message": "主旨"
+  },
+  "send": {
+    "message": "傳送"
+  },
+  "sending": {
+    "message": "傳送中…"
+  },
+  "discard": {
+    "message": "捨棄"
+  },
+  "recipientsInvalid": {
+    "message": "請輸入收件者的電子郵件地址，並以逗號分隔。"
+  },
+  "crossAccountNote": {
+    "message": "寄件帳戶與收到這封郵件的帳戶不同，因此會開啟新的對話。"
+  },
+  "replyQuoteHeader": {
+    "message": "$NAME$ 於 $DATE$ 寫道：",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "12/19/2026, 10:30 AM"
+      },
+      "name": {
+        "content": "$2",
+        "example": "Alice"
+      }
+    }
+  },
+  "accounts": {
+    "message": "帳戶"
+  },
+  "accountsNone": {
+    "message": "尚無帳戶。"
+  },
+  "accountColour": {
+    "message": "帳戶顏色"
+  },
+  "accountColourOf": {
+    "message": "$EMAIL$ 的顏色",
+    "placeholders": {
+      "email": {
+        "content": "$1",
+        "example": "alice@example.com"
+      }
+    }
+  },
+  "accountSignedOut": {
+    "message": "已登出，重新新增即可恢復連線"
+  },
+  "remove": {
+    "message": "移除"
+  },
+  "addProvider": {
+    "message": "新增 $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "googleClientId": {
+    "message": "Google OAuth 用戶端 ID"
+  },
+  "googleHelp": {
+    "message": "在 Google Cloud 中啟用 Gmail API，建立“Web application”類型的 OAuth 用戶端，並使用下列重新導向 URI："
+  },
+  "microsoftClientId": {
+    "message": "Microsoft 應用程式 (用戶端) 識別碼"
+  },
+  "microsoftHelp": {
+    "message": "適用於 Outlook.com、Hotmail 和 Microsoft 365。請在 Microsoft Entra 中註冊應用程式，平台選擇“Single-page application”，允許隱含流程使用存取權杖，並使用下列重新導向 URI："
+  },
+  "noAuthFlow": {
+    "message": "這個瀏覽器不支援網頁驗證流程，因此無法在其中使用 $PROVIDER$ 登入。",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "signInWith": {
+    "message": "使用 $PROVIDER$ 登入",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "waitingFor": {
+    "message": "正在等待 $PROVIDER$…",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "protonSignIn": {
+    "message": "登入 Proton"
+  },
+  "protonUsername": {
+    "message": "電子郵件地址或使用者名稱"
+  },
+  "password": {
+    "message": "密碼"
+  },
+  "protonTotp": {
+    "message": "雙重驗證碼（如已啟用）"
+  },
+  "protonRemember": {
+    "message": "瀏覽器重新啟動後保持登入（工作階段和金鑰密碼會儲存在這部裝置上）"
+  },
+  "protonCaptcha": {
+    "message": "Proton 要求先完成 CAPTCHA 驗證。請在 Proton 的頁面上完成，然後回到這裡重新登入。"
+  },
+  "protonCaptchaLink": {
+    "message": "開啟 Proton 驗證頁面"
+  },
+  "protonNote": {
+    "message": "Proton 沒有公開 API：這裡使用的是其網頁應用程式所用的 API，密碼只會在這個擴充功能內處理。"
+  },
+  "signingIn": {
+    "message": "登入中…"
+  },
+  "appearance": {
+    "message": "外觀"
+  },
+  "theme": {
+    "message": "主題"
+  },
+  "themeSystem": {
+    "message": "系統預設"
+  },
+  "themeLight": {
+    "message": "淺色"
+  },
+  "themeDark": {
+    "message": "深色"
+  },
+  "notifications": {
+    "message": "通知"
+  },
+  "notifyNewMail": {
+    "message": "收到新郵件時顯示通知"
+  },
+  "notificationNewMessages": {
+    "message": "新郵件：$COUNT$ 封",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorAuthRequired": {
+    "message": "請重新登入，才能繼續使用這個帳戶。"
+  },
+  "errorAccountRemoved": {
+    "message": "這個帳戶已移除。"
+  },
+  "errorClientIdMissing": {
+    "message": "請先在設定中填入 $PROVIDER$ 用戶端 ID。",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "errorSignInFailed": {
+    "message": "$PROVIDER$ 登入失敗：$REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      },
+      "reason": {
+        "content": "$2",
+        "example": "access_denied"
+      }
+    }
+  },
+  "errorNoToken": {
+    "message": "未傳回權杖"
+  },
+  "errorProtonSecurityKey": {
+    "message": "這個帳戶只允許使用安全金鑰做為第二重驗證，而 Mailmingo 不支援安全金鑰。"
+  },
+  "errorProtonTotpNeeded": {
+    "message": "這個帳戶已啟用雙重驗證：請輸入 6 位數驗證碼後重新登入。"
+  },
+  "errorProtonTwoPasswords": {
+    "message": "不支援另外設定信箱密碼的帳戶。"
+  },
+  "errorProtonWrongPassword": {
+    "message": "無法解鎖 Proton 帳戶金鑰：密碼是否有誤？"
+  },
+  "errorProtonNoKey": {
+    "message": "這個 Proton 帳戶沒有可用的加密金鑰。"
+  },
+  "errorProtonNoAddress": {
+    "message": "這個 Proton 帳戶沒有有效的地址。"
+  }
+}
