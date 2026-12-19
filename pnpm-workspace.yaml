@@ -1,9 +1,23 @@
 packages:
   - .
 
+# Each entry lifts a transitive dependency past a published advisory, and goes
+# when the package that pulls it in raises its own range.
+overrides:
+  css-what: ^8.1.0 # GHSA-2xp8-p559-r942, GHSA-4x64-245j-54h4, GHSA-9j36-46c5-8qff (build tooling only)
+  katex: ^0.18.2 # GHSA-238p-pmpm-9mq7 (markdownlint math, docs lint only)
+
 allowBuilds:
   esbuild: true
   spawn-sync: false
+
+# A transitive dependency may only come from the registry, never from a git URL
+# or a tarball a package names for itself.
+blockExoticSubdeps: true
+
+# A dependency update can no longer relax the trust settings a package already
+# publishes with.
+trustPolicy: no-downgrade
 
 # Hold freshly published versions for 7 days before they are installable.
 minimumReleaseAge: 10080
