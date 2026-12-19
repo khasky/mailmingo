@@ -1,0 +1,29 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+
+import preact from "@preact/preset-vite";
+import { defineConfig } from "wxt";
+
+// Public half of a key pair generated for this prototype. It pins the Chromium
+// extension ID (eaknhkfmeheceiemlggiilgbocimjjmb), so the OAuth redirect URL
+// stays the same wherever the unpacked folder lives.
+const CHROMIUM_KEY =
+  "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAo43PQI3Hw7JB7h9uQNcT0eAdAC2Lwki0HJllHFX8LWdrqNEwej6vQhSIm+DNPGI6z6BJGaJhNn6SGpu2Y5SpaMaTQ9S/gg1fij4DTpcxwh9Bo2MzrLdhRvjt65HnjScCEqoH7wYDC8Q8BuuBGgVQ125gh0q4mED3ZfEzyrsXj+S/33/PRQnLGBJPTnUfVrQZgl5hRmGpzd8oHnqO/aqUVpD1GBnN5NPZzdp8S8MJAtRorrTw9al156vx005mUBkjDKQrU6/1jpSL/uQXNxdDeGciqWg3qcMij7eRJwac7qcHSWmxmMCYgHnOyGogJUVVXRtkgGZCc/wbaQgQrMal/wIDAQAB";
+
+const ICONS = { 16: "icons/icon-16.png", 32: "icons/icon-32.png", 48: "icons/icon-48.png", 128: "icons/icon-128.png" };
+
+// The smoke test points the providers at a local mock server.
+const extraHosts = (process.env.WXT_EXTRA_HOSTS ?? "").split(",").filter(Boolean);
+
+export default defineConfig({
+  srcDir: "src",
+  vite: () => ({ plugins: [preact() as never] }),
+  manifest: ({ browser }) => ({
+    name: "Mailmingo",
+    description: "One inbox for several mail accounts: Gmail, Outlook and Proton Mail, read and reply from the toolbar or side panel.",
+    permissions: ["storage", "alarms", "notifications", "identity"],
+    host_permissions: ["https://gmail.googleapis.com/*", "https://graph.microsoft.com/*", "https://login.microsoftonline.com/*", "https://mail.proton.me/api/*", ...extraHosts],
+    action: { default_title: "Mailmingo", default_icon: ICONS },
+    icons: ICONS,
+    ...(browser === "firefox" ? { browser_specific_settings: { gecko: { id: "mailmingo@khasky.github.io", strict_min_version: "128.0" } } } : { key: CHROMIUM_KEY }),
+  }),
+});

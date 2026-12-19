@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build output & WXT cache
+.output/
+.wxt/
+dist/
+coverage/
+
+# Environment / secrets
+.env*
+!.env*.example
+
+# Test artifacts
+.playwright/
+.playwright-mcp/
+test-results/
+playwright-report/
+
+# Logs & OS / editor noise
+*.log
+.DS_Store
+.vscode/
