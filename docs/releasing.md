@@ -37,4 +37,35 @@ A build bakes in `WXT_GOOGLE_CLIENT_ID` and `WXT_MICROSOFT_CLIENT_ID` when they 
 ## Not automated
 
 - Publishing the draft release.
-- Store submission: the extension is not in the browser stores yet.
+- Store submission: see below.
+
+## Store submission
+
+The listing text is in [store-listing-copy.md](store-listing-copy.md), its translations in [store-listing-translations.md](store-listing-translations.md), and the privacy policy the listings link to is [PRIVACY.md](../PRIVACY.md).
+
+| Store | Package | Notes |
+| --- | --- | --- |
+| Chrome Web Store | `mailmingo-<version>-chrome-store.zip` | From `pnpm zip:store` |
+| Microsoft Edge Add-ons | `mailmingo-<version>-edge-store.zip` | From `pnpm zip:store` |
+| Firefox Add-ons | `mailmingo-<version>-firefox.zip` and `-sources.zip` | From the release; the reviewer's build steps are in [amo-reviewer-build.md](amo-reviewer-build.md) |
+
+`pnpm zip:store` builds the Chromium packages without the manifest `key`. The Chrome Web Store and Edge Add-ons assign their own extension ID and refuse a package that carries a key, while every other build keeps it so that an unpacked copy has a stable ID. Run it on the released tag, with the two client ID variables set in `.env`.
+
+### OAuth redirect URIs
+
+Sign-in returns to `https://<extension id>.chromiumapp.org/` in Chromium browsers, and to the address `identity.getRedirectURL()` gives in Firefox. Each store assigns a different ID, so each one adds a redirect URI that has to be registered before sign-in works in the published extension:
+
+- in the Google Cloud OAuth client, under "Authorized redirect URIs";
+- in the Microsoft Entra app registration, under the single-page application platform.
+
+The settings page of the installed extension shows the exact address. The store assigns the ID when the first package is uploaded as a draft, so the URIs can be registered before the listing goes public.
+
+### Provider approval
+
+- **Google:** `gmail.modify` is a restricted scope. Until the OAuth app is verified by Google, which for a restricted scope includes a security assessment, the default client ID signs in only the test users listed on its consent screen. Everyone else can still use their own client ID in the settings.
+- **Microsoft:** the Graph permissions in use need no admin consent for personal accounts. Publisher verification removes the "unverified" label on the consent screen.
+- **Proton:** the extension uses the API of Proton's web app, which Proton does not offer to third parties. The listing and the settings page say so.
+
+### Not in the repository
+
+Screenshots and promotional images for the listings.
