@@ -56,6 +56,6 @@ What Google, Microsoft and Proton do with your account is covered by their own p
 
 ## Changes and contact
 
-A change to this policy is a change to this file, and its history is public in the repository. Questions go to the [issue tracker](https://github.com/khasky/mailmingo/issues).
+A change to this policy is a change to this file, and its history is public in the repository. Questions go to <hello@mailmingo.org> or to the [issue tracker](https://github.com/khasky/mailmingo/issues).
 
 Mailmingo is an independent project, not affiliated with Google, Microsoft or Proton.

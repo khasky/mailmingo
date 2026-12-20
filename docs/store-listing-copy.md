@@ -133,7 +133,9 @@ https://mailmingo.org/privacy
 
 ## Support Email
 
-The contact address of the publisher account in each store. It is not kept in this repository.
+```text
+hello@mailmingo.org
+```
 
 ## License
 
