@@ -57,7 +57,7 @@ Not published yet.
 
 - Gmail and Outlook sign in through the browser's web auth flow (`identity.launchWebAuthFlow`). Safari has none, so only Proton works there.
 - Firefox gives the extension a different redirect URI than Chromium browsers. The settings page shows it; add it to the Google OAuth client and to the Microsoft app registration next to the Chromium one.
-- The colours use the CSS `light-dark()` function: Chrome and Edge 123+, Firefox 128+, Safari 17.5+.
+- The colours use the CSS `light-dark()` function: Chrome and Edge 123+, Safari 17.5+. The Firefox package asks for Firefox 140 or later.
 
 ### From source
 

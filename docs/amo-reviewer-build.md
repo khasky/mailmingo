@@ -26,6 +26,15 @@ The build writes the extension to `.output/firefox-mv2/`. `pnpm zip:all` also pa
 
 The files are minified by Vite, which WXT runs. No other transformation is applied: there is no obfuscation, and no code is fetched at build time beyond the npm packages pinned in `pnpm-lock.yaml`.
 
+## Linter warnings
+
+`web-ext lint` on the built package reports no errors and two warnings:
+
+| Warning | Why it is there |
+| --- | --- |
+| `KEY_FIREFOX_ANDROID_UNSUPPORTED_BY_MIN_VERSION` | `data_collection_permissions` reaches Firefox for Android in a later version than desktop. The extension is a toolbar popup and a sidebar and is submitted for desktop only |
+| `UNSAFE_VAR_ASSIGNMENT` (innerHTML) | Inside Preact, the interface library. The extension's own code never assigns `innerHTML`: a message's HTML goes into a sandboxed frame |
+
 ## OAuth client IDs
 
 The submitted package carries default OAuth client IDs for Google and Microsoft, read at build time from the environment variables `WXT_GOOGLE_CLIENT_ID` and `WXT_MICROSOFT_CLIENT_ID`. They are public identifiers, not secrets, and are named in `.env.example`. A build without them differs from the submitted one only by those two strings, and works the same once a client ID is entered in the extension's settings.

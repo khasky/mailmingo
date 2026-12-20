@@ -35,7 +35,8 @@ export default defineConfig({
           browser_specific_settings: {
             gecko: {
               id: "mailmingo@khasky.github.io",
-              strict_min_version: "128.0",
+              // The first desktop version that reads data_collection_permissions.
+              strict_min_version: "140.0",
               // What leaves the device, and only to the mail provider of the account in use:
               // the sign-in to that provider, and the mail read and sent through it.
               data_collection_permissions: { required: ["authenticationInfo", "personalCommunications"] },
