@@ -9,7 +9,7 @@ A free, open source browser extension that puts your Gmail, Outlook and Proton M
 
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-green.svg)](LICENSE) [![Version](https://img.shields.io/github/v/release/khasky/mailmingo?sort=semver&color=blue&label=version)](https://github.com/khasky/mailmingo/releases/latest) [![GitHub issues](https://img.shields.io/github/issues/khasky/mailmingo)](https://github.com/khasky/mailmingo/issues) [![CI](https://github.com/khasky/mailmingo/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/khasky/mailmingo/actions/workflows/ci.yml) [![Security](https://github.com/khasky/mailmingo/actions/workflows/security.yml/badge.svg?branch=main)](https://github.com/khasky/mailmingo/actions/workflows/security.yml) [![Sponsor](https://img.shields.io/badge/sponsor-%E2%9D%A4-ea4aaa.svg?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/khasky) [![Emojery](https://api.emojery.app/badge/github/khasky/mailmingo.svg)](https://emojery.app/react?t=github/khasky/mailmingo)
 
-[Features](#features) · [Supported providers](#supported-providers) · [Install](#install) · [Connect your accounts](#connect-your-accounts) · [Build from source](#build-from-source-and-development) · [Contributing](#contributing) · [Security](#security) · [Support](#support) · [License](#license)
+[Website](https://mailmingo.org) · [Features](#features) · [Supported providers](#supported-providers) · [Install](#install) · [Connect your accounts](#connect-your-accounts) · [Build from source](#build-from-source-and-development) · [Contributing](#contributing) · [Security](#security) · [Support](#support) · [License](#license)
 
 </div>
 

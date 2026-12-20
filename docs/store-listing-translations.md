@@ -25,7 +25,7 @@ Mailmingo আপনার Gmail, Outlook ও Proton Mail অ্যাকাউ�
 
 Mailmingo-র নিজস্ব কোনো সার্ভার নেই: এক্সটেনশনটি সরাসরি আপনার মেইল প্রদানকারীর সঙ্গে যোগাযোগ করে। কোনো বিজ্ঞাপন নেই, কোনো ট্র্যাকার নেই, কোনো অ্যানালিটিক্স নেই।
 
-গোপনীয়তা নীতি: https://github.com/khasky/mailmingo/blob/main/PRIVACY.md
+গোপনীয়তা নীতি: https://mailmingo.org/privacy
 সোর্স কোড: https://github.com/khasky/mailmingo
 ```
 
@@ -54,7 +54,7 @@ Tilføj så mange konti, du vil. Hver konto får sin egen farve, og du kan se de
 
 Mailmingo har ingen egen server: udvidelsen taler direkte med din mailudbyder. Ingen reklamer, ingen trackere, ingen analyse.
 
-Privatlivspolitik: https://github.com/khasky/mailmingo/blob/main/PRIVACY.md
+Privatlivspolitik: https://mailmingo.org/privacy
 Kildekode: https://github.com/khasky/mailmingo
 ```
 
@@ -83,7 +83,7 @@ Fügen Sie beliebig viele Konten hinzu. Jedes erhält eine eigene Farbe, und Sie
 
 Mailmingo hat keinen eigenen Server: Die Erweiterung kommuniziert direkt mit Ihrem E-Mail-Anbieter. Keine Werbung, keine Tracker, keine Analysen.
 
-Datenschutzerklärung: https://github.com/khasky/mailmingo/blob/main/PRIVACY.md
+Datenschutzerklärung: https://mailmingo.org/privacy
 Quellcode: https://github.com/khasky/mailmingo
 ```
 
@@ -112,7 +112,7 @@ Open a message in place, mark it read or unread, star it, archive it or move it 
 
 Mailmingo has no server of its own: the extension talks to your mail provider directly. No ads, no trackers, no analytics.
 
-Privacy policy: https://github.com/khasky/mailmingo/blob/main/PRIVACY.md
+Privacy policy: https://mailmingo.org/privacy
 Source code: https://github.com/khasky/mailmingo
 ```
 
@@ -141,7 +141,7 @@ Abre un mensaje ahí mismo, márcalo como leído o no leído, destácalo, archí
 
 Mailmingo no tiene servidor propio: la extensión se comunica directamente con tu proveedor de correo. Sin anuncios, sin rastreadores, sin analíticas.
 
-Política de privacidad: https://github.com/khasky/mailmingo/blob/main/PRIVACY.md
+Política de privacidad: https://mailmingo.org/privacy
 Código fuente: https://github.com/khasky/mailmingo
 ```
 
@@ -170,7 +170,7 @@ Ava kiri kohapeal, märgi see loetuks või lugemata, lisa tärn, arhiveeri või 
 
 Mailmingol pole oma serverit: laiendus suhtleb otse sinu e-posti teenusepakkujaga. Ei mingeid reklaame, jälgijaid ega analüütikat.
 
-Privaatsuspoliitika: https://github.com/khasky/mailmingo/blob/main/PRIVACY.md
+Privaatsuspoliitika: https://mailmingo.org/privacy
 Lähtekood: https://github.com/khasky/mailmingo
 ```
 
@@ -199,7 +199,7 @@ Avaa viesti paikan päällä, merkitse se luetuksi tai lukemattomaksi, lisää t
 
 Mailmingolla ei ole omaa palvelinta: laajennus on suoraan yhteydessä sähköpostipalveluusi. Ei mainoksia, ei seurantaa, ei analytiikkaa.
 
-Tietosuojakäytäntö: https://github.com/khasky/mailmingo/blob/main/PRIVACY.md
+Tietosuojakäytäntö: https://mailmingo.org/privacy
 Lähdekoodi: https://github.com/khasky/mailmingo
 ```
 
@@ -228,7 +228,7 @@ Ouvrez un message sur place, marquez-le comme lu ou non lu, ajoutez-lui une éto
 
 Mailmingo n'a pas de serveur : l'extension communique directement avec votre fournisseur de messagerie. Pas de publicité, pas de traceurs, pas de mesure d'audience.
 
-Politique de confidentialité : https://github.com/khasky/mailmingo/blob/main/PRIVACY.md
+Politique de confidentialité : https://mailmingo.org/privacy
 Code source : https://github.com/khasky/mailmingo
 ```
 
@@ -257,7 +257,7 @@ Mailmingo आपके Gmail, Outlook और Proton Mail खातों को 
 
 Mailmingo का अपना कोई सर्वर नहीं है: एक्सटेंशन सीधे आपके मेल प्रदाता से बात करता है। कोई विज्ञापन नहीं, कोई ट्रैकर नहीं, कोई एनालिटिक्स नहीं।
 
-गोपनीयता नीति: https://github.com/khasky/mailmingo/blob/main/PRIVACY.md
+गोपनीयता नीति: https://mailmingo.org/privacy
 सोर्स कोड: https://github.com/khasky/mailmingo
 ```
 
@@ -286,7 +286,7 @@ Nyissa meg a levelet helyben, jelölje olvasottnak vagy olvasatlannak, csillagoz
 
 A Mailmingónak nincs saját szervere: a bővítmény közvetlenül az Ön levelezőszolgáltatójával kommunikál. Nincsenek hirdetések, nyomkövetők vagy analitika.
 
-Adatvédelmi szabályzat: https://github.com/khasky/mailmingo/blob/main/PRIVACY.md
+Adatvédelmi szabályzat: https://mailmingo.org/privacy
 Forráskód: https://github.com/khasky/mailmingo
 ```
 
@@ -315,7 +315,7 @@ Apri un messaggio sul posto, segnalo come letto o non letto, aggiungi una stella
 
 Mailmingo non ha un proprio server: l'estensione comunica direttamente con il tuo provider di posta. Niente pubblicità, niente tracker, niente analisi.
 
-Informativa sulla privacy: https://github.com/khasky/mailmingo/blob/main/PRIVACY.md
+Informativa sulla privacy: https://mailmingo.org/privacy
 Codice sorgente: https://github.com/khasky/mailmingo
 ```
 
@@ -344,7 +344,7 @@ Mailmingo は、Gmail、Outlook、Proton Mail のアカウントをひとつの�
 
 Mailmingo には独自のサーバーがありません。拡張機能はメールプロバイダーと直接通信します。広告、トラッカー、アナリティクスはありません。
 
-プライバシーポリシー: https://github.com/khasky/mailmingo/blob/main/PRIVACY.md
+プライバシーポリシー: https://mailmingo.org/privacy
 ソースコード: https://github.com/khasky/mailmingo
 ```
 
@@ -373,7 +373,7 @@ Mailmingo는 Gmail, Outlook, Proton Mail 계정을 하나의 받은편지함에 
 
 Mailmingo에는 자체 서버가 없습니다. 확장 프로그램이 메일 제공업체와 직접 통신합니다. 광고, 추적기, 분석 도구가 없습니다.
 
-개인정보처리방침: https://github.com/khasky/mailmingo/blob/main/PRIVACY.md
+개인정보처리방침: https://mailmingo.org/privacy
 소스 코드: https://github.com/khasky/mailmingo
 ```
 
@@ -402,7 +402,7 @@ Atidarykite laišką vietoje, pažymėkite jį kaip skaitytą arba neskaitytą, 
 
 „Mailmingo“ neturi savo serverio: plėtinys tiesiogiai bendrauja su jūsų pašto paslaugų teikėju. Jokių reklamų, jokių sekiklių, jokios analitikos.
 
-Privatumo politika: https://github.com/khasky/mailmingo/blob/main/PRIVACY.md
+Privatumo politika: https://mailmingo.org/privacy
 Išeities kodas: https://github.com/khasky/mailmingo
 ```
 
@@ -431,7 +431,7 @@ Buka mesej di situ juga, tandakan sebagai dibaca atau belum dibaca, bintangkan, 
 
 Mailmingo tidak mempunyai pelayan sendiri: sambungan ini berhubung terus dengan penyedia mel anda. Tiada iklan, tiada penjejak, tiada analitik.
 
-Dasar privasi: https://github.com/khasky/mailmingo/blob/main/PRIVACY.md
+Dasar privasi: https://mailmingo.org/privacy
 Kod sumber: https://github.com/khasky/mailmingo
 ```
 
@@ -460,7 +460,7 @@ Legg til så mange kontoer du vil. Hver konto får sin egen farge, og du kan se 
 
 Mailmingo har ingen egen server: utvidelsen snakker direkte med e-postleverandøren din. Ingen annonser, ingen sporere, ingen analyse.
 
-Personvernerklæring: https://github.com/khasky/mailmingo/blob/main/PRIVACY.md
+Personvernerklæring: https://mailmingo.org/privacy
 Kildekode: https://github.com/khasky/mailmingo
 ```
 
@@ -489,7 +489,7 @@ Open een bericht ter plekke, markeer het als gelezen of ongelezen, geef het een 
 
 Mailmingo heeft geen eigen server: de extensie communiceert rechtstreeks met je mailprovider. Geen advertenties, geen trackers, geen analytics.
 
-Privacybeleid: https://github.com/khasky/mailmingo/blob/main/PRIVACY.md
+Privacybeleid: https://mailmingo.org/privacy
 Broncode: https://github.com/khasky/mailmingo
 ```
 
@@ -518,7 +518,7 @@ Otwórz wiadomość na miejscu, oznacz ją jako przeczytaną lub nieprzeczytaną
 
 Mailmingo nie ma własnego serwera: rozszerzenie komunikuje się bezpośrednio z Twoim dostawcą poczty. Bez reklam, bez trackerów, bez analityki.
 
-Polityka prywatności: https://github.com/khasky/mailmingo/blob/main/PRIVACY.md
+Polityka prywatności: https://mailmingo.org/privacy
 Kod źródłowy: https://github.com/khasky/mailmingo
 ```
 
@@ -547,7 +547,7 @@ Abra uma mensagem ali mesmo, marque como lida ou não lida, marque com estrela, 
 
 O Mailmingo não tem servidor próprio: a extensão se comunica diretamente com o seu provedor de e-mail. Sem anúncios, sem rastreadores, sem análises.
 
-Política de privacidade: https://github.com/khasky/mailmingo/blob/main/PRIVACY.md
+Política de privacidade: https://mailmingo.org/privacy
 Código-fonte: https://github.com/khasky/mailmingo
 ```
 
@@ -576,7 +576,7 @@ Mailmingo показывает ваши аккаунты Gmail, Outlook и Proto
 
 У Mailmingo нет собственного сервера: расширение обращается напрямую к вашему почтовому провайдеру. Без рекламы, трекеров и аналитики.
 
-Политика конфиденциальности: https://github.com/khasky/mailmingo/blob/main/PRIVACY.md
+Политика конфиденциальности: https://mailmingo.org/privacy
 Исходный код: https://github.com/khasky/mailmingo
 ```
 
@@ -605,7 +605,7 @@ Lägg till så många konton du vill. Varje konto får sin egen färg, och du ka
 
 Mailmingo har ingen egen server: tillägget kommunicerar direkt med din e-postleverantör. Inga annonser, inga spårare, ingen analys.
 
-Integritetspolicy: https://github.com/khasky/mailmingo/blob/main/PRIVACY.md
+Integritetspolicy: https://mailmingo.org/privacy
 Källkod: https://github.com/khasky/mailmingo
 ```
 
@@ -634,7 +634,7 @@ Mailmingo แสดงบัญชี Gmail, Outlook และ Proton Mail ข�
 
 Mailmingo ไม่มีเซิร์ฟเวอร์ของตัวเอง ส่วนขยายสื่อสารกับผู้ให้บริการอีเมลของคุณโดยตรง ไม่มีโฆษณา ไม่มีตัวติดตาม ไม่มีการวิเคราะห์
 
-นโยบายความเป็นส่วนตัว: https://github.com/khasky/mailmingo/blob/main/PRIVACY.md
+นโยบายความเป็นส่วนตัว: https://mailmingo.org/privacy
 ซอร์สโค้ด: https://github.com/khasky/mailmingo
 ```
 
@@ -663,7 +663,7 @@ Mailmingo показує ваші облікові записи Gmail, Outlook �
 
 Mailmingo не має власного сервера: розширення звертається безпосередньо до вашого поштового провайдера. Без реклами, трекерів і аналітики.
 
-Політика конфіденційності: https://github.com/khasky/mailmingo/blob/main/PRIVACY.md
+Політика конфіденційності: https://mailmingo.org/privacy
 Вихідний код: https://github.com/khasky/mailmingo
 ```
 
@@ -692,7 +692,7 @@ Mở thư ngay tại chỗ, đánh dấu đã đọc hoặc chưa đọc, gắn 
 
 Mailmingo không có máy chủ riêng: tiện ích kết nối trực tiếp với nhà cung cấp thư của bạn. Không quảng cáo, không trình theo dõi, không phân tích.
 
-Chính sách quyền riêng tư: https://github.com/khasky/mailmingo/blob/main/PRIVACY.md
+Chính sách quyền riêng tư: https://mailmingo.org/privacy
 Mã nguồn: https://github.com/khasky/mailmingo
 ```
 
@@ -721,7 +721,7 @@ Mailmingo 将你的 Gmail、Outlook 和 Proton Mail 账号汇集到一个收件�
 
 Mailmingo 没有自己的服务器：扩展程序直接与你的邮件服务商通信。没有广告，没有跟踪器，没有统计分析。
 
-隐私政策： https://github.com/khasky/mailmingo/blob/main/PRIVACY.md
+隐私政策： https://mailmingo.org/privacy
 源代码： https://github.com/khasky/mailmingo
 ```
 
@@ -750,7 +750,7 @@ Mailmingo 將你的 Gmail、Outlook 和 Proton Mail 帳號匯集到一個收件�
 
 Mailmingo 沒有自己的伺服器：擴充功能直接與你的郵件服務供應商通訊。沒有廣告，沒有追蹤器，沒有統計分析。
 
-隱私權政策： https://github.com/khasky/mailmingo/blob/main/PRIVACY.md
+隱私權政策： https://mailmingo.org/privacy
 原始碼： https://github.com/khasky/mailmingo
 ```
 

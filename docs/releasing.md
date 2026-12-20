@@ -41,7 +41,7 @@ A build bakes in `WXT_GOOGLE_CLIENT_ID` and `WXT_MICROSOFT_CLIENT_ID` when they 
 
 ## Store submission
 
-The listing text is in [store-listing-copy.md](store-listing-copy.md), its translations in [store-listing-translations.md](store-listing-translations.md), and the privacy policy the listings link to is [PRIVACY.md](../PRIVACY.md).
+The listing text is in [store-listing-copy.md](store-listing-copy.md), its translations in [store-listing-translations.md](store-listing-translations.md), and the privacy policy the listings link to is <https://mailmingo.org/privacy>, which repeats [PRIVACY.md](../PRIVACY.md).
 
 | Store | Package | Notes |
 | --- | --- | --- |

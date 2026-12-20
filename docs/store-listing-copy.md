@@ -54,7 +54,8 @@ HOW SIGN-IN WORKS
 
 Mailmingo is an independent project. It is not affiliated with, endorsed by or sponsored by Google, Microsoft or Proton. Gmail, Outlook and Proton Mail are trademarks of their owners.
 
-Privacy policy: https://github.com/khasky/mailmingo/blob/main/PRIVACY.md
+Website: https://mailmingo.org
+Privacy policy: https://mailmingo.org/privacy
 Source code: https://github.com/khasky/mailmingo
 ```
 
@@ -115,7 +116,7 @@ The sign-in pages of Google and Microsoft need no host permission: they open in 
 ## Homepage URL
 
 ```text
-https://github.com/khasky/mailmingo
+https://mailmingo.org
 ```
 
 ## Support URL
@@ -127,7 +128,7 @@ https://github.com/khasky/mailmingo/issues
 ## Privacy policy URL
 
 ```text
-https://github.com/khasky/mailmingo/blob/main/PRIVACY.md
+https://mailmingo.org/privacy
 ```
 
 ## Support Email
@@ -160,7 +161,7 @@ Mailmingo does not sell or transfer your data, does not use it for advertising, 
 
 Mailmingo's use and transfer of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.
 
-Full policy: https://github.com/khasky/mailmingo/blob/main/PRIVACY.md
+Full policy: https://mailmingo.org/privacy
 ```
 
 ## Release notes
