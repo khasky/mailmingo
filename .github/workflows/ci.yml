@@ -65,6 +65,9 @@ jobs:
       - name: Typecheck
         run: pnpm compile
 
+      - name: Typecheck the live end-to-end suite
+        run: pnpm compile:e2e
+
       - name: Lint
         run: pnpm lint
 

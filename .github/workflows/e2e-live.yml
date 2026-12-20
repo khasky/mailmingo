@@ -1,0 +1,48 @@
+name: Live end-to-end
+
+# Drives the built extension against the real Gmail, Microsoft Graph and Proton
+# APIs on dedicated test accounts (e2e/README.md). It depends on services this
+# repository does not control, so it runs on a schedule and on demand, and is
+# not a required check of a pull request.
+on:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  # One mailbox per provider: two runs at once would read each other's messages.
+  group: e2e-live
+  cancel-in-progress: false
+
+jobs:
+  live:
+    name: Live mailboxes
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Setup Node and pnpm
+        uses: ./.github/actions/setup-node-pnpm
+
+      - name: Install Chromium
+        run: pnpm exec playwright install --with-deps chromium
+
+      # No report or trace is uploaded: both would hold the test mailboxes' content.
+      - name: Live end-to-end suite
+        run: pnpm test:e2e
+        env:
+          # A provider whose secrets are missing fails the run instead of being skipped.
+          E2E_REQUIRE_ALL: "1"
+          E2E_GOOGLE_CLIENT_ID: ${{ secrets.E2E_GOOGLE_CLIENT_ID }}
+          E2E_GOOGLE_CLIENT_SECRET: ${{ secrets.E2E_GOOGLE_CLIENT_SECRET }}
+          E2E_GOOGLE_REFRESH_TOKEN: ${{ secrets.E2E_GOOGLE_REFRESH_TOKEN }}
+          E2E_MICROSOFT_CLIENT_ID: ${{ secrets.E2E_MICROSOFT_CLIENT_ID }}
+          E2E_MICROSOFT_REFRESH_TOKEN: ${{ secrets.E2E_MICROSOFT_REFRESH_TOKEN }}
+          E2E_PROTON_USERNAME: ${{ secrets.E2E_PROTON_USERNAME }}
+          E2E_PROTON_PASSWORD: ${{ secrets.E2E_PROTON_PASSWORD }}
