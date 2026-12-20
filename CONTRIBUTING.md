@@ -15,10 +15,11 @@ Set up your local build first: [Build from source and development](README.md#bui
 
 ## Where a test belongs
 
-No test talks to a real mail provider: a real mailbox cannot be reset, and a provider's API answers differently from one day to the next. `test/mock-server.mjs` stands in for all of them, and it is the only fake there is.
+The pre-PR gates talk to no real mail provider: a real mailbox cannot be reset, and a provider's API answers differently from one day to the next. `test/mock-server.mjs` stands in for all of them, and it is the only fake there is. Whether the providers still answer the way the mock does is checked separately, by the live suite below.
 
 - **Unit tests (`src/**/*.test.ts`, Vitest)** cover the provider modules against the mock, and the logic that needs no browser: MIME building and parsing, the SRP math against published vectors, the merged-inbox horizon, link building.
 - **The end-to-end check (`scripts/smoke.mjs`, Playwright)** builds the extension against the mock, loads it into Chromium and drives the popup. Everything that depends on the extension platform belongs here: sign-in through `launchWebAuthFlow`, storage, the badge, notifications, drafts, paging, the theme.
+- **The live suite (`e2e/`, Playwright Test)** drives the same build against the real Gmail, Microsoft Graph and Proton APIs on test accounts: send, receive, read, flag, reply, trash. It runs on a schedule and on demand, not on a pull request; [e2e/README.md](./e2e/README.md) covers the accounts and the settings.
 
 A change to how a provider answers is made in the mock first, with the provider's real response as the reference, so the unit tests and the end-to-end check keep agreeing on it.
 
@@ -32,6 +33,7 @@ A change to how a provider answers is made in the mock first, with the provider'
 - `src/ui/`: the Preact app both the popup and the side panel render.
 - `src/entrypoints/`: WXT entrypoints: `background.ts`, `popup/`, `sidepanel/`.
 - `test/`: the mock server and the SRP test vectors. `scripts/smoke.mjs` is the end-to-end check.
+- `e2e/`: the live suite against the real providers.
 
 ### The fix → verify loop
 
@@ -65,6 +67,7 @@ PRs land as a **squash merge**, so `main` keeps a linear history where 1 PR is 1
 
 ```bash
 pnpm compile     # tsc --noEmit
+pnpm compile:e2e # the same for the live suite in e2e/
 pnpm lint        # biome check --error-on-warnings (format check + lint + import order; warnings fail too)
 pnpm lint:docs   # markdownlint over every tracked .md (biome does not read Markdown)
 pnpm test        # vitest run

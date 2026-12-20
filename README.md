@@ -182,9 +182,12 @@ pnpm build:safari      # → .output/safari-mv2
 pnpm test      # unit tests (Vitest)
 pnpm smoke     # end-to-end in Chromium (one-time: pnpm exec playwright install chromium)
 pnpm check     # the whole pre-PR gate
+pnpm test:e2e  # the live suite against real mailboxes (needs test accounts)
 ```
 
 `test/mock-server.mjs` stands in for Gmail, Microsoft Graph, the Google and Microsoft sign-in pages and Proton. Its Proton half is a real SRP server with real OpenPGP keys, so the tests run the actual sign-in, decryption and send-package code. `pnpm smoke` builds the extension against that mock, loads it into Chromium and drives the popup. Nothing in the test suite talks to a real mail provider.
+
+`pnpm test:e2e` drives the same build against the real Gmail, Microsoft Graph and Proton APIs on test accounts, to show that the providers still answer the way the mock does; see [e2e/README.md](./e2e/README.md).
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md#pre-pr-gates) for the full pre-PR gates.
 
