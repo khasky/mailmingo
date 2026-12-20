@@ -9,7 +9,7 @@ A free, open source browser extension that puts your Gmail, Outlook and Proton M
 
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-green.svg)](LICENSE) [![Version](https://img.shields.io/github/v/release/khasky/mailmingo?sort=semver&color=blue&label=version)](https://github.com/khasky/mailmingo/releases/latest) [![GitHub issues](https://img.shields.io/github/issues/khasky/mailmingo)](https://github.com/khasky/mailmingo/issues) [![CI](https://github.com/khasky/mailmingo/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/khasky/mailmingo/actions/workflows/ci.yml) [![Security](https://github.com/khasky/mailmingo/actions/workflows/security.yml/badge.svg?branch=main)](https://github.com/khasky/mailmingo/actions/workflows/security.yml) [![Sponsor](https://img.shields.io/badge/sponsor-%E2%9D%A4-ea4aaa.svg?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/khasky) [![Emojery](https://api.emojery.app/badge/github/khasky/mailmingo.svg)](https://emojery.app/react?t=github/khasky/mailmingo)
 
-[Website](https://mailmingo.org) · [Features](#features) · [Supported providers](#supported-providers) · [Install](#install) · [Connect your accounts](#connect-your-accounts) · [Build from source](#build-from-source-and-development) · [Contributing](#contributing) · [Security](#security) · [Support](#support) · [License](#license)
+[Website](https://mailmingo.org) · [Features](#features) · [Screenshots](#screenshots) · [Supported providers](#supported-providers) · [Install](#install) · [Connect your accounts](#connect-your-accounts) · [Build from source](#build-from-source-and-development) · [Contributing](#contributing) · [Security](#security) · [Support](#support) · [License](#license)
 
 </div>
 
@@ -27,6 +27,20 @@ A free, open source browser extension that puts your Gmail, Outlook and Proton M
 - **No server of its own.** The extension talks to the mail providers directly; nothing passes through a Mailmingo backend, because there is none.
 
 Mailmingo is at an early stage: it is not in the browser stores yet, and you connect Gmail and Outlook with an OAuth client of your own.
+
+## Screenshots
+
+The screenshots show demo accounts and messages, captured by `scripts/demo-shots.mjs`.
+
+| The merged inbox | Reading a message |
+| :-: | :-: |
+| <img src="assets/screenshots/inbox.png" alt="Inbox with messages from three accounts, each marked with its colour" width="330" /> | <img src="assets/screenshots/message.png" alt="An open message with remote images blocked" width="330" /> |
+| Every account in one list; the chips on top filter by account, a dot marks unread mail. | Click a row to read it in place. The buttons reply, open the message on the provider site, star, mark unread, archive and delete. |
+
+| Writing a message | Dark theme |
+| :-: | :-: |
+| <img src="assets/screenshots/compose.png" alt="New message form with the sending account selected" width="330" /> | <img src="assets/screenshots/inbox-dark.png" alt="The inbox in the dark theme" width="330" /> |
+| The pencil button opens a new message; choose the account to send from. | The theme follows the system or is set in the settings. |
 
 ## Supported providers
 
