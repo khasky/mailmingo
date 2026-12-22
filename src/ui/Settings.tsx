@@ -1,60 +1,32 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 import { useState } from "preact/hooks";
+import { DEFAULT_GOOGLE_CLIENT_ID, DEFAULT_MICROSOFT_CLIENT_ID } from "../shared/config";
 import { t } from "../shared/i18n";
 import { call } from "../shared/rpc";
 import type { AppState, Theme } from "../shared/types";
-import { accountColor, errorText, PROVIDER_NAMES } from "./format";
+import { accountColor, PROVIDER_NAMES } from "./format";
+import { useTask } from "./useTask";
 
-export function Settings({ state, onChanged }: { state: AppState; onChanged: () => void }) {
-  const [busy, setBusy] = useState("");
-  const [error, setError] = useState("");
-  const [clientId, setClientId] = useState(state.settings.googleClientId);
-  const [microsoftId, setMicrosoftId] = useState(state.settings.microsoftClientId);
-  const [protonOpen, setProtonOpen] = useState(false);
-  const [proton, setProton] = useState({ username: "", password: "", totp: "", remember: false });
-  const [verifyUrl, setVerifyUrl] = useState("");
+const GUIDE_URL = "https://github.com/khasky/mailmingo#connect-your-accounts";
 
-  /** Runs one account or settings change, then lets the app reload. */
-  const run = async (name: string, task: () => Promise<unknown>) => {
-    setBusy(name);
-    setError("");
-    try {
-      await task();
-      onChanged();
-      return true;
-    } catch (reason) {
-      setError(errorText(reason));
-      return false;
-    } finally {
-      setBusy("");
-    }
-  };
+interface Props {
+  state: AppState;
+  onChanged: () => void;
+  onAdd: () => void;
+  /** Shows the client ID fields at once. */
+  ownClientOpen: boolean;
+}
 
-  const addGmail = () =>
-    run("gmail", async () => {
-      if (clientId.trim() !== state.settings.googleClientId) await call("settings.set", { googleClientId: clientId.trim() });
-      await call("gmail.add");
-    });
+export function Settings({ state, onChanged, onAdd, ownClientOpen }: Props) {
+  const { busy, error, run } = useTask();
+  const { settings } = state;
+  // Decided once, so the section does not fold up while its fields are edited.
+  const [openAtFirst] = useState(ownClientOpen || Boolean(settings.googleClientId || settings.microsoftClientId));
 
-  const addOutlook = () =>
-    run("outlook", async () => {
-      if (microsoftId.trim() !== state.settings.microsoftClientId) await call("settings.set", { microsoftClientId: microsoftId.trim() });
-      await call("outlook.add");
-    });
-
-  const addProton = async (event: Event) => {
-    event.preventDefault();
-    let url = "";
-    const done = await run("proton", async () => {
-      const result = await call("proton.add", { username: proton.username.trim(), password: proton.password, remember: proton.remember, ...(proton.totp.trim() ? { totp: proton.totp.trim() } : {}) });
-      if ("verifyUrl" in result) url = result.verifyUrl;
-    });
-    setVerifyUrl(url);
-    if (done && !url) {
-      setProton({ username: "", password: "", totp: "", remember: false });
-      setProtonOpen(false);
-    }
+  /** Runs a change, then lets the app reload. */
+  const change = async (name: string, task: () => Promise<unknown>) => {
+    if (await run(name, task)) onChanged();
   };
 
   return (
@@ -62,12 +34,17 @@ export function Settings({ state, onChanged }: { state: AppState; onChanged: () 
       {error && <div class="notice">{error}</div>}
 
       <section>
-        <h3>{t("accounts")}</h3>
+        <div class="section-head">
+          <h3>{t("accounts")}</h3>
+          <button type="button" onClick={onAdd}>
+            + {t("addAccount")}
+          </button>
+        </div>
         {state.accounts.length === 0 && <p class="muted">{t("accountsNone")}</p>}
         <ul class="accounts">
           {state.accounts.map((account) => (
             <li key={account.id}>
-              <input type="color" class="swatch" title={t("accountColour")} aria-label={t("accountColourOf", account.email)} value={accountColor(state.accounts, account.id)} onChange={(event) => run("color", () => call("account.color", { id: account.id, color: event.currentTarget.value }))} />
+              <input type="color" class="swatch" title={t("accountColour")} aria-label={t("accountColourOf", account.email)} value={accountColor(state.accounts, account.id)} onChange={(event) => change("color", () => call("account.color", { id: account.id, color: event.currentTarget.value }))} />
               <span class="account-name">
                 {account.email}
                 <small>
@@ -75,7 +52,7 @@ export function Settings({ state, onChanged }: { state: AppState; onChanged: () 
                   {account.needsLogin ? ` · ${t("accountSignedOut")}` : ""}
                 </small>
               </span>
-              <button type="button" disabled={Boolean(busy)} onClick={() => run("remove", () => call("account.remove", { id: account.id }))}>
+              <button type="button" disabled={Boolean(busy)} onClick={() => change("remove", () => call("account.remove", { id: account.id }))}>
                 {t("remove")}
               </button>
             </li>
@@ -84,88 +61,10 @@ export function Settings({ state, onChanged }: { state: AppState; onChanged: () 
       </section>
 
       <section>
-        <h3>{t("addProvider", PROVIDER_NAMES.gmail)}</h3>
-        <label>
-          <span>{t("googleClientId")}</span>
-          <input type="text" value={clientId} placeholder="1234-abc.apps.googleusercontent.com" onInput={(event) => setClientId(event.currentTarget.value)} />
-        </label>
-        {state.redirectUrl ? (
-          <p class="muted">
-            {t("googleHelp")} <code>{state.redirectUrl}</code>
-          </p>
-        ) : (
-          <p class="muted">{t("noAuthFlow", "Google")}</p>
-        )}
-        <button type="button" class="primary" disabled={Boolean(busy) || !clientId.trim() || !state.redirectUrl} onClick={addGmail}>
-          {t(busy === "gmail" ? "waitingFor" : "signInWith", "Google")}
-        </button>
-      </section>
-
-      <section>
-        <h3>{t("addProvider", PROVIDER_NAMES.outlook)}</h3>
-        <label>
-          <span>{t("microsoftClientId")}</span>
-          <input type="text" value={microsoftId} placeholder="00000000-0000-0000-0000-000000000000" onInput={(event) => setMicrosoftId(event.currentTarget.value)} />
-        </label>
-        {state.redirectUrl ? (
-          <p class="muted">
-            {t("microsoftHelp")} <code>{state.redirectUrl}</code>
-          </p>
-        ) : (
-          <p class="muted">{t("noAuthFlow", "Microsoft")}</p>
-        )}
-        <button type="button" class="primary" disabled={Boolean(busy) || !microsoftId.trim() || !state.redirectUrl} onClick={addOutlook}>
-          {t(busy === "outlook" ? "waitingFor" : "signInWith", "Microsoft")}
-        </button>
-      </section>
-
-      <section>
-        <h3>{t("addProvider", PROVIDER_NAMES.proton)}</h3>
-        {!protonOpen ? (
-          <button type="button" class="primary" disabled={Boolean(busy)} onClick={() => setProtonOpen(true)}>
-            {t("protonSignIn")}
-          </button>
-        ) : (
-          <form onSubmit={addProton}>
-            <label>
-              <span>{t("protonUsername")}</span>
-              <input type="text" required autocomplete="username" value={proton.username} onInput={(event) => setProton({ ...proton, username: event.currentTarget.value })} />
-            </label>
-            <label>
-              <span>{t("password")}</span>
-              <input type="password" required autocomplete="current-password" value={proton.password} onInput={(event) => setProton({ ...proton, password: event.currentTarget.value })} />
-            </label>
-            <label>
-              <span>{t("protonTotp")}</span>
-              <input type="text" inputmode="numeric" autocomplete="one-time-code" value={proton.totp} onInput={(event) => setProton({ ...proton, totp: event.currentTarget.value })} />
-            </label>
-            <label class="check">
-              <input type="checkbox" checked={proton.remember} onChange={(event) => setProton({ ...proton, remember: event.currentTarget.checked })} />
-              <span>{t("protonRemember")}</span>
-            </label>
-            {verifyUrl && (
-              <div class="notice">
-                <span>
-                  {t("protonCaptcha")}{" "}
-                  <a href={verifyUrl} target="_blank" rel="noreferrer">
-                    {t("protonCaptchaLink")}
-                  </a>
-                </span>
-              </div>
-            )}
-            <p class="muted">{t("protonNote")}</p>
-            <button type="submit" class="primary" disabled={Boolean(busy)}>
-              {t(busy === "proton" ? "signingIn" : "signIn")}
-            </button>
-          </form>
-        )}
-      </section>
-
-      <section>
         <h3>{t("appearance")}</h3>
         <label>
           <span>{t("theme")}</span>
-          <select value={state.settings.theme} onChange={(event) => run("settings", () => call("settings.set", { theme: event.currentTarget.value as Theme }))}>
+          <select value={settings.theme} onChange={(event) => change("settings", () => call("settings.set", { theme: event.currentTarget.value as Theme }))}>
             <option value="system">{t("themeSystem")}</option>
             <option value="light">{t("themeLight")}</option>
             <option value="dark">{t("themeDark")}</option>
@@ -176,10 +75,40 @@ export function Settings({ state, onChanged }: { state: AppState; onChanged: () 
       <section>
         <h3>{t("notifications")}</h3>
         <label class="check">
-          <input type="checkbox" checked={state.settings.notifications} onChange={(event) => run("settings", () => call("settings.set", { notifications: event.currentTarget.checked }))} />
+          <input type="checkbox" checked={settings.notifications} onChange={(event) => change("settings", () => call("settings.set", { notifications: event.currentTarget.checked }))} />
           <span>{t("notifyNewMail")}</span>
         </label>
       </section>
+
+      {state.redirectUrl && (
+        <section>
+          <details open={openAtFirst}>
+            <summary>{t("ownClient")}</summary>
+            <div>
+              <p class="muted">{t("ownClientHelp")}</p>
+              <ClientIdField label={t("googleClientId")} saved={settings.googleClientId} placeholder={DEFAULT_GOOGLE_CLIENT_ID ? t("ownClientBuiltIn") : "1234-abc.apps.googleusercontent.com"} onSave={(googleClientId) => change("settings", () => call("settings.set", { googleClientId }))} />
+              <ClientIdField label={t("microsoftClientId")} saved={settings.microsoftClientId} placeholder={DEFAULT_MICROSOFT_CLIENT_ID ? t("ownClientBuiltIn") : "00000000-0000-0000-0000-000000000000"} onSave={(microsoftClientId) => change("settings", () => call("settings.set", { microsoftClientId }))} />
+              <p class="muted">
+                {t("ownClientRedirect")} <code>{state.redirectUrl}</code>
+              </p>
+              <a href={GUIDE_URL} target="_blank" rel="noreferrer">
+                {t("ownClientGuide")}
+              </a>
+            </div>
+          </details>
+        </section>
+      )}
     </div>
+  );
+}
+
+/** Keeps what is being typed when the app reloads its state, and saves it when the field is left. */
+function ClientIdField({ label, saved, placeholder, onSave }: { label: string; saved: string; placeholder: string; onSave: (value: string) => void }) {
+  const [value, setValue] = useState(saved);
+  return (
+    <label>
+      <span>{label}</span>
+      <input type="text" value={value} placeholder={placeholder} onInput={(event) => setValue(event.currentTarget.value)} onChange={() => onSave(value.trim())} />
+    </label>
   );
 }

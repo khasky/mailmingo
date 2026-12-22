@@ -21,7 +21,7 @@
     "message": "Ответить"
   },
   "titleSettings": {
-    "message": "Аккаунты и настройки"
+    "message": "Настройки"
   },
   "backToInbox": {
     "message": "Назад ко входящим"
@@ -168,38 +168,14 @@
   "remove": {
     "message": "Удалить"
   },
-  "addProvider": {
-    "message": "Добавить $PROVIDER$",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Gmail"
-      }
-    }
-  },
   "googleClientId": {
     "message": "Идентификатор клиента Google OAuth"
-  },
-  "googleHelp": {
-    "message": "Создайте в Google Cloud клиент OAuth типа “Web application” с включённым Gmail API и этим URI перенаправления:"
   },
   "microsoftClientId": {
     "message": "Идентификатор приложения (клиента) Microsoft"
   },
-  "microsoftHelp": {
-    "message": "Для Outlook.com, Hotmail и Microsoft 365. Зарегистрируйте приложение в Microsoft Entra с платформой “Single-page application”, разрешите токены доступа для неявного потока и укажите этот URI перенаправления:"
-  },
   "noAuthFlow": {
     "message": "В этом браузере нет веб-авторизации, поэтому вход через $PROVIDER$ в нём недоступен.",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Google"
-      }
-    }
-  },
-  "signInWith": {
-    "message": "Войти через $PROVIDER$",
     "placeholders": {
       "provider": {
         "content": "$1",
@@ -215,9 +191,6 @@
         "example": "Google"
       }
     }
-  },
-  "protonSignIn": {
-    "message": "Войти в Proton"
   },
   "protonUsername": {
     "message": "Адрес почты или имя пользователя"
@@ -378,5 +351,37 @@
   },
   "errorProtonServer": {
     "message": "Не удалось проверить сервер Proton, поэтому вход остановлен."
+  },
+  "backToSettings": {
+    "message": "Назад к настройкам"
+  },
+  "addOnPage": {
+    "message": "Вход на странице $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "addInExtension": {
+    "message": "Вход прямо в расширении"
+  },
+  "addAccountNote": {
+    "message": "Для Gmail и Outlook пароль вводится на странице Google или Microsoft, Mailmingo его не видит. Почта идёт напрямую от сервиса в ваш браузер."
+  },
+  "ownClient": {
+    "message": "Свой OAuth-клиент (для опытных)"
+  },
+  "ownClientHelp": {
+    "message": "Нужен, только если вы хотите входить через собственное приложение. Пустое поле означает встроенный клиент."
+  },
+  "ownClientBuiltIn": {
+    "message": "Встроенный"
+  },
+  "ownClientRedirect": {
+    "message": "URI перенаправления для обоих:"
+  },
+  "ownClientGuide": {
+    "message": "Как создать свой клиент"
   }
 }

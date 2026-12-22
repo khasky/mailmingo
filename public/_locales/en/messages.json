@@ -28,8 +28,8 @@
     "description": "Header of the compose view when answering a message, and tooltip of the reply button."
   },
   "titleSettings": {
-    "message": "Accounts and settings",
-    "description": "Header of the settings view and tooltip of the button that opens it."
+    "message": "Settings",
+    "description": "Title of the settings view and tooltip of its button."
   },
   "backToInbox": {
     "message": "Back to inbox",
@@ -213,45 +213,17 @@
     "message": "Remove",
     "description": "Button that removes an account from the extension."
   },
-  "addProvider": {
-    "message": "Add $PROVIDER$",
-    "description": "Heading of a settings section that connects an account of one mail provider.",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Gmail"
-      }
-    }
-  },
   "googleClientId": {
     "message": "Google OAuth client ID",
     "description": "Label of a settings field."
-  },
-  "googleHelp": {
-    "message": "Create a “Web application” OAuth client in Google Cloud with the Gmail API enabled and this redirect URI:",
-    "description": "Help text under the Google client ID field; the redirect address follows it. “Web application” is the name of an option in Google Cloud's English console."
   },
   "microsoftClientId": {
     "message": "Microsoft application (client) ID",
     "description": "Label of a settings field."
   },
-  "microsoftHelp": {
-    "message": "For Outlook.com, Hotmail and Microsoft 365. Register an app in Microsoft Entra with a “Single-page application” platform, access tokens allowed for the implicit flow, and this redirect URI:",
-    "description": "Help text under the Microsoft client ID field; the redirect address follows it. “Single-page application” is the name of an option in Microsoft Entra."
-  },
   "noAuthFlow": {
     "message": "This browser has no web auth flow, so $PROVIDER$ sign-in is not available in it.",
     "description": "Shown where a browser cannot open the provider's sign-in window.",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Google"
-      }
-    }
-  },
-  "signInWith": {
-    "message": "Sign in with $PROVIDER$",
-    "description": "Button that opens the provider's sign-in window.",
     "placeholders": {
       "provider": {
         "content": "$1",
@@ -268,10 +240,6 @@
         "example": "Google"
       }
     }
-  },
-  "protonSignIn": {
-    "message": "Sign in to Proton",
-    "description": "Button that opens the Proton sign-in form."
   },
   "protonUsername": {
     "message": "Email or username",
@@ -474,5 +442,47 @@
   "errorProtonServer": {
     "message": "Could not verify Proton's server, so the sign-in was stopped.",
     "description": "Proton sign-in error: the server did not prove its identity, or its sign-in data was invalid."
+  },
+  "backToSettings": {
+    "message": "Back to settings",
+    "description": "Tooltip of the back button."
+  },
+  "addOnPage": {
+    "message": "Sign in on $PROVIDER$’s page",
+    "description": "Under the name of a mail service: where the sign-in happens.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "addInExtension": {
+    "message": "Sign in inside the extension",
+    "description": "Under Proton Mail: the sign-in form is in the extension itself."
+  },
+  "addAccountNote": {
+    "message": "For Gmail and Outlook you enter the password on Google’s or Microsoft’s own page, and Mailmingo never sees it. Mail goes straight from the provider to your browser.",
+    "description": "Under the list of mail services to add."
+  },
+  "ownClient": {
+    "message": "Your own OAuth client (advanced)",
+    "description": "Heading of a folded section in the settings, for people who register an OAuth app themselves."
+  },
+  "ownClientHelp": {
+    "message": "Needed only to sign in through an app of your own. An empty field means the built-in client.",
+    "description": "Text at the top of that section."
+  },
+  "ownClientBuiltIn": {
+    "message": "Built-in",
+    "description": "Placeholder of an empty client ID field: the extension's own client is used."
+  },
+  "ownClientRedirect": {
+    "message": "Redirect URI for both:",
+    "description": "The redirect address follows it. “Both” are Google and Microsoft."
+  },
+  "ownClientGuide": {
+    "message": "How to create your own client",
+    "description": "Link to the guide."
   }
 }

@@ -21,7 +21,7 @@
     "message": "Responder"
   },
   "titleSettings": {
-    "message": "Contas e configurações"
+    "message": "Configurações"
   },
   "backToInbox": {
     "message": "Voltar para a caixa de entrada"
@@ -168,38 +168,14 @@
   "remove": {
     "message": "Remover"
   },
-  "addProvider": {
-    "message": "Adicionar $PROVIDER$",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Gmail"
-      }
-    }
-  },
   "googleClientId": {
     "message": "ID do cliente OAuth do Google"
-  },
-  "googleHelp": {
-    "message": "Crie um cliente OAuth do tipo “Web application” no Google Cloud com a Gmail API ativada e este URI de redirecionamento:"
   },
   "microsoftClientId": {
     "message": "ID do aplicativo (cliente) da Microsoft"
   },
-  "microsoftHelp": {
-    "message": "Para Outlook.com, Hotmail e Microsoft 365. Registre um aplicativo no Microsoft Entra com uma plataforma “Single-page application”, os tokens de acesso permitidos para o fluxo implícito e este URI de redirecionamento:"
-  },
   "noAuthFlow": {
     "message": "Este navegador não tem fluxo de autenticação na Web, por isso o login com $PROVIDER$ não está disponível nele.",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Google"
-      }
-    }
-  },
-  "signInWith": {
-    "message": "Entrar com $PROVIDER$",
     "placeholders": {
       "provider": {
         "content": "$1",
@@ -215,9 +191,6 @@
         "example": "Google"
       }
     }
-  },
-  "protonSignIn": {
-    "message": "Entrar no Proton"
   },
   "protonUsername": {
     "message": "E-mail ou nome de usuário"
@@ -378,5 +351,37 @@
   },
   "errorProtonServer": {
     "message": "Não foi possível verificar o servidor do Proton, então o login foi interrompido."
+  },
+  "backToSettings": {
+    "message": "Voltar para as configurações"
+  },
+  "addOnPage": {
+    "message": "Login na página de $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "addInExtension": {
+    "message": "Login direto na extensão"
+  },
+  "addAccountNote": {
+    "message": "Para Gmail e Outlook, você digita a senha na página do Google ou da Microsoft, e o Mailmingo nunca a vê. Os e-mails vão direto do provedor para o seu navegador."
+  },
+  "ownClient": {
+    "message": "Seu próprio cliente OAuth (avançado)"
+  },
+  "ownClientHelp": {
+    "message": "Necessário apenas para entrar com um aplicativo seu. Um campo vazio indica o cliente integrado."
+  },
+  "ownClientBuiltIn": {
+    "message": "Integrado"
+  },
+  "ownClientRedirect": {
+    "message": "URI de redirecionamento para ambos:"
+  },
+  "ownClientGuide": {
+    "message": "Como criar seu próprio cliente"
   }
 }

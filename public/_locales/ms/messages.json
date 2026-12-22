@@ -21,7 +21,7 @@
     "message": "Balas"
   },
   "titleSettings": {
-    "message": "Akaun dan tetapan"
+    "message": "Tetapan"
   },
   "backToInbox": {
     "message": "Kembali ke peti masuk"
@@ -168,38 +168,14 @@
   "remove": {
     "message": "Alih keluar"
   },
-  "addProvider": {
-    "message": "Tambah $PROVIDER$",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Gmail"
-      }
-    }
-  },
   "googleClientId": {
     "message": "ID klien OAuth Google"
-  },
-  "googleHelp": {
-    "message": "Cipta klien OAuth jenis “Web application” dalam Google Cloud dengan Gmail API didayakan dan URI ubah hala ini:"
   },
   "microsoftClientId": {
     "message": "ID aplikasi (klien) Microsoft"
   },
-  "microsoftHelp": {
-    "message": "Untuk Outlook.com, Hotmail dan Microsoft 365. Daftarkan aplikasi dalam Microsoft Entra dengan platform “Single-page application”, token akses dibenarkan untuk aliran tersirat dan URI ubah hala ini:"
-  },
   "noAuthFlow": {
     "message": "Pelayar ini tiada aliran pengesahan web, jadi log masuk $PROVIDER$ tidak tersedia padanya.",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Google"
-      }
-    }
-  },
-  "signInWith": {
-    "message": "Log masuk dengan $PROVIDER$",
     "placeholders": {
       "provider": {
         "content": "$1",
@@ -215,9 +191,6 @@
         "example": "Google"
       }
     }
-  },
-  "protonSignIn": {
-    "message": "Log masuk ke Proton"
   },
   "protonUsername": {
     "message": "E-mel atau nama pengguna"
@@ -378,5 +351,37 @@
   },
   "errorProtonServer": {
     "message": "Pelayan Proton tidak dapat disahkan, jadi log masuk dihentikan."
+  },
+  "backToSettings": {
+    "message": "Kembali ke tetapan"
+  },
+  "addOnPage": {
+    "message": "Log masuk di halaman $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "addInExtension": {
+    "message": "Log masuk terus dalam sambungan"
+  },
+  "addAccountNote": {
+    "message": "Untuk Gmail dan Outlook, anda memasukkan kata laluan di halaman Google atau Microsoft sendiri, dan Mailmingo tidak pernah melihatnya. E-mel dihantar terus daripada penyedia ke pelayar anda."
+  },
+  "ownClient": {
+    "message": "Klien OAuth anda sendiri (lanjutan)"
+  },
+  "ownClientHelp": {
+    "message": "Hanya diperlukan untuk log masuk melalui aplikasi anda sendiri. Medan kosong bermaksud klien terbina dalam."
+  },
+  "ownClientBuiltIn": {
+    "message": "Terbina dalam"
+  },
+  "ownClientRedirect": {
+    "message": "URI ubah hala untuk kedua-duanya:"
+  },
+  "ownClientGuide": {
+    "message": "Cara mencipta klien anda sendiri"
   }
 }

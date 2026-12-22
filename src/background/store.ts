@@ -19,7 +19,11 @@ export const getInbox = async (): Promise<CachedInbox> => ({ messages: [], unrea
 export const setInbox = (inbox: CachedInbox) => browser.storage.local.set({ inbox });
 
 export async function getSettings(): Promise<Settings> {
-  return { googleClientId: DEFAULT_GOOGLE_CLIENT_ID, microsoftClientId: DEFAULT_MICROSOFT_CLIENT_ID, notifications: true, theme: "system", ...(await read<Partial<Settings>>("local", "settings")) };
+  const settings: Settings = { googleClientId: "", microsoftClientId: "", notifications: true, theme: "system", ...(await read<Partial<Settings>>("local", "settings")) };
+  // Version 0.1.0 stored the built-in IDs with every settings change; they are not the user's own.
+  if (settings.googleClientId === DEFAULT_GOOGLE_CLIENT_ID) settings.googleClientId = "";
+  if (settings.microsoftClientId === DEFAULT_MICROSOFT_CLIENT_ID) settings.microsoftClientId = "";
+  return settings;
 }
 export const setSettings = (settings: Settings) => browser.storage.local.set({ settings });
 

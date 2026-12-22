@@ -21,7 +21,7 @@
     "message": "Vasta"
   },
   "titleSettings": {
-    "message": "Kontod ja seaded"
+    "message": "Seaded"
   },
   "backToInbox": {
     "message": "Tagasi sisendkausta"
@@ -168,38 +168,14 @@
   "remove": {
     "message": "Eemalda"
   },
-  "addProvider": {
-    "message": "Lisa teenuse $PROVIDER$ konto",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Gmail"
-      }
-    }
-  },
   "googleClientId": {
     "message": "Google OAuth kliendi ID"
-  },
-  "googleHelp": {
-    "message": "Loo Google Cloudis “Web application” tüüpi OAuth klient, millel on lubatud Gmail API ja see ümbersuunamise URI:"
   },
   "microsoftClientId": {
     "message": "Microsofti rakenduse (kliendi) ID"
   },
-  "microsoftHelp": {
-    "message": "Teenuste Outlook.com, Hotmail ja Microsoft 365 jaoks. Registreeri Microsoft Entras rakendus platvormiga “Single-page application”, luba kaudse voo jaoks pääsutõendid ja lisa see ümbersuunamise URI:"
-  },
   "noAuthFlow": {
     "message": "Sellel brauseril pole veebipõhist autentimisvoogu, seega ei saa selles teenusega $PROVIDER$ sisse logida.",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Google"
-      }
-    }
-  },
-  "signInWith": {
-    "message": "Logi sisse teenusega $PROVIDER$",
     "placeholders": {
       "provider": {
         "content": "$1",
@@ -215,9 +191,6 @@
         "example": "Google"
       }
     }
-  },
-  "protonSignIn": {
-    "message": "Logi Protonisse sisse"
   },
   "protonUsername": {
     "message": "Meiliaadress või kasutajanimi"
@@ -378,5 +351,37 @@
   },
   "errorProtonServer": {
     "message": "Protoni serverit ei õnnestunud kontrollida, seega sisselogimine peatati."
+  },
+  "backToSettings": {
+    "message": "Tagasi seadetesse"
+  },
+  "addOnPage": {
+    "message": "Sisselogimine teenuse $PROVIDER$ lehel",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "addInExtension": {
+    "message": "Sisselogimine otse laienduses"
+  },
+  "addAccountNote": {
+    "message": "Gmaili ja Outlooki parooli sisestad Google’i või Microsofti enda lehel ning Mailmingo ei näe seda kunagi. Kirjad liiguvad teenusepakkujalt otse sinu brauserisse."
+  },
+  "ownClient": {
+    "message": "Oma OAuthi klient (edasijõudnutele)"
+  },
+  "ownClientHelp": {
+    "message": "Vajalik ainult siis, kui soovid sisse logida oma rakenduse kaudu. Tühi väli tähendab sisseehitatud klienti."
+  },
+  "ownClientBuiltIn": {
+    "message": "Sisseehitatud"
+  },
+  "ownClientRedirect": {
+    "message": "Ümbersuunamise URI mõlema jaoks:"
+  },
+  "ownClientGuide": {
+    "message": "Kuidas luua oma klient"
   }
 }

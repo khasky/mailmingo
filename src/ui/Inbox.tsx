@@ -13,18 +13,18 @@ interface Props {
   onOpen: (message: MessageSummary) => void;
   onAct: (message: MessageSummary, action: MessageAction) => void;
   onOpenSite: (message: MessageSummary) => void;
-  onSettings: () => void;
+  onAdd: () => void;
   onMore: () => void;
   loadingMore: boolean;
 }
 
-export function Inbox({ state, filter, onFilter, onOpen, onAct, onOpenSite, onSettings, onMore, loadingMore }: Props) {
+export function Inbox({ state, filter, onFilter, onOpen, onAct, onOpenSite, onAdd, onMore, loadingMore }: Props) {
   const { accounts } = state;
   if (!accounts.length) {
     return (
       <div class="empty">
         <p>{t("noAccounts")}</p>
-        <button type="button" class="primary" onClick={onSettings}>
+        <button type="button" class="primary" onClick={onAdd}>
           {t("addAccount")}
         </button>
       </div>
@@ -63,7 +63,7 @@ export function Inbox({ state, filter, onFilter, onOpen, onAct, onOpenSite, onSe
               <b>{account.email}:</b> {state.errors[account.id]}
             </span>
             {account.needsLogin && (
-              <button type="button" class="link" onClick={onSettings}>
+              <button type="button" class="link" onClick={onAdd}>
                 {t("signIn")}
               </button>
             )}

@@ -21,7 +21,7 @@
     "message": "Svar"
   },
   "titleSettings": {
-    "message": "Konti og indstillinger"
+    "message": "Indstillinger"
   },
   "backToInbox": {
     "message": "Tilbage til indbakken"
@@ -168,38 +168,14 @@
   "remove": {
     "message": "Fjern"
   },
-  "addProvider": {
-    "message": "Tilføj $PROVIDER$",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Gmail"
-      }
-    }
-  },
   "googleClientId": {
     "message": "Google OAuth-klient-id"
-  },
-  "googleHelp": {
-    "message": "Opret en OAuth-klient af typen “Web application” i Google Cloud med Gmail API aktiveret og denne omdirigerings-URI:"
   },
   "microsoftClientId": {
     "message": "Microsoft-program-id (klient)"
   },
-  "microsoftHelp": {
-    "message": "Til Outlook.com, Hotmail og Microsoft 365. Registrer en app i Microsoft Entra med platformen “Single-page application”, adgangstokens tilladt for det implicitte flow og denne omdirigerings-URI:"
-  },
   "noAuthFlow": {
     "message": "Denne browser har intet webgodkendelsesflow, så login med $PROVIDER$ er ikke muligt i den.",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Google"
-      }
-    }
-  },
-  "signInWith": {
-    "message": "Log ind med $PROVIDER$",
     "placeholders": {
       "provider": {
         "content": "$1",
@@ -215,9 +191,6 @@
         "example": "Google"
       }
     }
-  },
-  "protonSignIn": {
-    "message": "Log ind på Proton"
   },
   "protonUsername": {
     "message": "Mailadresse eller brugernavn"
@@ -378,5 +351,37 @@
   },
   "errorProtonServer": {
     "message": "Protons server kunne ikke bekræftes, så login blev stoppet."
+  },
+  "backToSettings": {
+    "message": "Tilbage til indstillinger"
+  },
+  "addOnPage": {
+    "message": "Log ind på siden hos $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "addInExtension": {
+    "message": "Log ind direkte i udvidelsen"
+  },
+  "addAccountNote": {
+    "message": "Til Gmail og Outlook indtaster du adgangskoden på Googles eller Microsofts egen side, og Mailmingo ser den aldrig. Mails går direkte fra udbyderen til din browser."
+  },
+  "ownClient": {
+    "message": "Din egen OAuth-klient (avanceret)"
+  },
+  "ownClientHelp": {
+    "message": "Kun nødvendig, hvis du vil logge ind via din egen app. Et tomt felt betyder den indbyggede klient."
+  },
+  "ownClientBuiltIn": {
+    "message": "Indbygget"
+  },
+  "ownClientRedirect": {
+    "message": "Omdirigerings-URI til begge:"
+  },
+  "ownClientGuide": {
+    "message": "Sådan opretter du din egen klient"
   }
 }

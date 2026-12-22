@@ -5,6 +5,7 @@ import * as gmail from "../providers/gmail";
 import * as outlook from "../providers/outlook";
 import { createProtonApi, type ProtonApi } from "../providers/proton/client";
 import * as proton from "../providers/proton/mail";
+import { DEFAULT_GOOGLE_CLIENT_ID, DEFAULT_MICROSOFT_CLIENT_ID } from "../shared/config";
 import { AuthRequiredError } from "../shared/errors";
 // Everything the UI can ask for. All provider traffic goes through here, so
 // tokens are renewed in one place and the popup can close mid-request.
@@ -20,7 +21,7 @@ const MAX_PAGES_PER_CLICK = 5;
 
 async function clientId(provider: OAuthProvider): Promise<string> {
   const settings = await store.getSettings();
-  return provider === "google" ? settings.googleClientId : settings.microsoftClientId;
+  return provider === "google" ? settings.googleClientId || DEFAULT_GOOGLE_CLIENT_ID : settings.microsoftClientId || DEFAULT_MICROSOFT_CLIENT_ID;
 }
 
 /** The account's access token, renewed without a prompt when it is about to expire. */

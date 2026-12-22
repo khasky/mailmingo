@@ -21,7 +21,7 @@
     "message": "ตอบกลับ"
   },
   "titleSettings": {
-    "message": "บัญชีและการตั้งค่า"
+    "message": "การตั้งค่า"
   },
   "backToInbox": {
     "message": "กลับไปที่กล่องจดหมาย"
@@ -168,38 +168,14 @@
   "remove": {
     "message": "นำออก"
   },
-  "addProvider": {
-    "message": "เพิ่ม $PROVIDER$",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Gmail"
-      }
-    }
-  },
   "googleClientId": {
     "message": "รหัสไคลเอ็นต์ OAuth ของ Google"
-  },
-  "googleHelp": {
-    "message": "สร้างไคลเอ็นต์ OAuth ประเภท “Web application” ใน Google Cloud โดยเปิดใช้ Gmail API และใช้ URI การเปลี่ยนเส้นทางนี้:"
   },
   "microsoftClientId": {
     "message": "รหัสแอปพลิเคชัน (ไคลเอ็นต์) ของ Microsoft"
   },
-  "microsoftHelp": {
-    "message": "สำหรับ Outlook.com, Hotmail และ Microsoft 365 ลงทะเบียนแอปใน Microsoft Entra โดยใช้แพลตฟอร์ม “Single-page application” อนุญาตโทเค็นการเข้าถึงสำหรับโฟลว์โดยนัย และใช้ URI การเปลี่ยนเส้นทางนี้:"
-  },
   "noAuthFlow": {
     "message": "เบราว์เซอร์นี้ไม่มีโฟลว์การตรวจสอบสิทธิ์บนเว็บ จึงลงชื่อเข้าใช้ด้วย $PROVIDER$ ในเบราว์เซอร์นี้ไม่ได้",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Google"
-      }
-    }
-  },
-  "signInWith": {
-    "message": "ลงชื่อเข้าใช้ด้วย $PROVIDER$",
     "placeholders": {
       "provider": {
         "content": "$1",
@@ -215,9 +191,6 @@
         "example": "Google"
       }
     }
-  },
-  "protonSignIn": {
-    "message": "ลงชื่อเข้าใช้ Proton"
   },
   "protonUsername": {
     "message": "อีเมลหรือชื่อผู้ใช้"
@@ -378,5 +351,37 @@
   },
   "errorProtonServer": {
     "message": "ตรวจสอบเซิร์ฟเวอร์ของ Proton ไม่ได้ จึงหยุดการลงชื่อเข้าใช้"
+  },
+  "backToSettings": {
+    "message": "กลับไปที่การตั้งค่า"
+  },
+  "addOnPage": {
+    "message": "ลงชื่อเข้าใช้ในหน้าของ $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "addInExtension": {
+    "message": "ลงชื่อเข้าใช้ในส่วนขยายโดยตรง"
+  },
+  "addAccountNote": {
+    "message": "สำหรับ Gmail และ Outlook คุณจะป้อนรหัสผ่านในหน้าของ Google หรือ Microsoft เอง และ Mailmingo จะไม่เห็นรหัสผ่านนั้น อีเมลส่งตรงจากผู้ให้บริการมายังเบราว์เซอร์ของคุณ"
+  },
+  "ownClient": {
+    "message": "ไคลเอ็นต์ OAuth ของคุณเอง (ขั้นสูง)"
+  },
+  "ownClientHelp": {
+    "message": "จำเป็นเฉพาะเมื่อต้องการลงชื่อเข้าใช้ผ่านแอปของคุณเอง ช่องที่เว้นว่างหมายถึงไคลเอ็นต์ในตัว"
+  },
+  "ownClientBuiltIn": {
+    "message": "ในตัว"
+  },
+  "ownClientRedirect": {
+    "message": "URI การเปลี่ยนเส้นทางสำหรับทั้งสองรายการ:"
+  },
+  "ownClientGuide": {
+    "message": "วิธีสร้างไคลเอ็นต์ของคุณเอง"
   }
 }

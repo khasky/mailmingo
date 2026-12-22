@@ -21,7 +21,7 @@
     "message": "উত্তর দিন"
   },
   "titleSettings": {
-    "message": "অ্যাকাউন্ট ও সেটিংস"
+    "message": "সেটিংস"
   },
   "backToInbox": {
     "message": "ইনবক্সে ফিরে যান"
@@ -168,38 +168,14 @@
   "remove": {
     "message": "সরান"
   },
-  "addProvider": {
-    "message": "$PROVIDER$ যোগ করুন",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Gmail"
-      }
-    }
-  },
   "googleClientId": {
     "message": "Google OAuth ক্লায়েন্ট আইডি"
-  },
-  "googleHelp": {
-    "message": "Google Cloud-এ “Web application” ধরনের একটি OAuth ক্লায়েন্ট তৈরি করুন, Gmail API চালু করুন এবং এই রিডাইরেক্ট URI যোগ করুন:"
   },
   "microsoftClientId": {
     "message": "Microsoft অ্যাপ্লিকেশন (ক্লায়েন্ট) আইডি"
   },
-  "microsoftHelp": {
-    "message": "Outlook.com, Hotmail ও Microsoft 365-এর জন্য। Microsoft Entra-তে “Single-page application” প্ল্যাটফর্ম দিয়ে একটি অ্যাপ রেজিস্টার করুন, ইমপ্লিসিট ফ্লো-র জন্য অ্যাক্সেস টোকেনের অনুমতি দিন এবং এই রিডাইরেক্ট URI যোগ করুন:"
-  },
   "noAuthFlow": {
     "message": "এই ব্রাউজারে ওয়েব অথেন্টিকেশন ফ্লো নেই, তাই এতে $PROVIDER$ দিয়ে সাইন-ইন করা যাবে না।",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Google"
-      }
-    }
-  },
-  "signInWith": {
-    "message": "$PROVIDER$ দিয়ে সাইন-ইন করুন",
     "placeholders": {
       "provider": {
         "content": "$1",
@@ -215,9 +191,6 @@
         "example": "Google"
       }
     }
-  },
-  "protonSignIn": {
-    "message": "Proton-এ সাইন-ইন করুন"
   },
   "protonUsername": {
     "message": "ইমেল বা ইউজারনেম"
@@ -378,5 +351,37 @@
   },
   "errorProtonServer": {
     "message": "Proton-এর সার্ভার যাচাই করা যায়নি, তাই সাইন-ইন থামানো হয়েছে।"
+  },
+  "backToSettings": {
+    "message": "সেটিংসে ফিরে যান"
+  },
+  "addOnPage": {
+    "message": "$PROVIDER$-এর পৃষ্ঠায় সাইন-ইন করুন",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "addInExtension": {
+    "message": "এক্সটেনশনের ভেতরেই সাইন-ইন করুন"
+  },
+  "addAccountNote": {
+    "message": "Gmail ও Outlook-এর পাসওয়ার্ড আপনি Google বা Microsoft-এর নিজস্ব পৃষ্ঠায় লেখেন, Mailmingo তা কখনো দেখে না। মেইল সরাসরি পরিষেবা থেকে আপনার ব্রাউজারে আসে।"
+  },
+  "ownClient": {
+    "message": "আপনার নিজের OAuth ক্লায়েন্ট (উন্নত)"
+  },
+  "ownClientHelp": {
+    "message": "শুধু নিজের অ্যাপ দিয়ে সাইন-ইন করতে চাইলে দরকার। ঘর খালি থাকলে বিল্ট-ইন ক্লায়েন্ট ব্যবহৃত হয়।"
+  },
+  "ownClientBuiltIn": {
+    "message": "বিল্ট-ইন"
+  },
+  "ownClientRedirect": {
+    "message": "দুটির জন্যই রিডাইরেক্ট URI:"
+  },
+  "ownClientGuide": {
+    "message": "কীভাবে নিজের ক্লায়েন্ট তৈরি করবেন"
   }
 }

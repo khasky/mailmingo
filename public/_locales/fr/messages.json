@@ -21,7 +21,7 @@
     "message": "Répondre"
   },
   "titleSettings": {
-    "message": "Comptes et paramètres"
+    "message": "Paramètres"
   },
   "backToInbox": {
     "message": "Retour à la boîte de réception"
@@ -168,38 +168,14 @@
   "remove": {
     "message": "Supprimer"
   },
-  "addProvider": {
-    "message": "Ajouter $PROVIDER$",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Gmail"
-      }
-    }
-  },
   "googleClientId": {
     "message": "ID client OAuth Google"
-  },
-  "googleHelp": {
-    "message": "Créez un client OAuth de type “Web application” dans Google Cloud, avec la Gmail API activée et cet URI de redirection :"
   },
   "microsoftClientId": {
     "message": "ID d'application (client) Microsoft"
   },
-  "microsoftHelp": {
-    "message": "Pour Outlook.com, Hotmail et Microsoft 365. Inscrivez une application dans Microsoft Entra avec une plateforme “Single-page application”, les jetons d'accès autorisés pour le flux implicite et cet URI de redirection :"
-  },
   "noAuthFlow": {
     "message": "Ce navigateur ne propose pas de flux d'authentification web : la connexion avec $PROVIDER$ n'y est donc pas disponible.",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Google"
-      }
-    }
-  },
-  "signInWith": {
-    "message": "Se connecter avec $PROVIDER$",
     "placeholders": {
       "provider": {
         "content": "$1",
@@ -215,9 +191,6 @@
         "example": "Google"
       }
     }
-  },
-  "protonSignIn": {
-    "message": "Se connecter à Proton"
   },
   "protonUsername": {
     "message": "Adresse e-mail ou nom d'utilisateur"
@@ -378,5 +351,37 @@
   },
   "errorProtonServer": {
     "message": "Impossible de vérifier le serveur de Proton : la connexion a été interrompue."
+  },
+  "backToSettings": {
+    "message": "Retour aux paramètres"
+  },
+  "addOnPage": {
+    "message": "Connexion sur la page de $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "addInExtension": {
+    "message": "Connexion directement dans l'extension"
+  },
+  "addAccountNote": {
+    "message": "Pour Gmail et Outlook, vous saisissez le mot de passe sur la page de Google ou de Microsoft, et Mailmingo ne le voit jamais. Les messages vont directement du fournisseur à votre navigateur."
+  },
+  "ownClient": {
+    "message": "Votre propre client OAuth (avancé)"
+  },
+  "ownClientHelp": {
+    "message": "Nécessaire uniquement pour vous connecter avec votre propre application. Un champ vide correspond au client intégré."
+  },
+  "ownClientBuiltIn": {
+    "message": "Intégré"
+  },
+  "ownClientRedirect": {
+    "message": "URI de redirection pour les deux :"
+  },
+  "ownClientGuide": {
+    "message": "Comment créer votre propre client"
   }
 }

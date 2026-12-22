@@ -21,7 +21,7 @@
     "message": "Antworten"
   },
   "titleSettings": {
-    "message": "Konten und Einstellungen"
+    "message": "Einstellungen"
   },
   "backToInbox": {
     "message": "Zurück zum Posteingang"
@@ -168,38 +168,14 @@
   "remove": {
     "message": "Entfernen"
   },
-  "addProvider": {
-    "message": "$PROVIDER$ hinzufügen",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Gmail"
-      }
-    }
-  },
   "googleClientId": {
     "message": "Google-OAuth-Client-ID"
-  },
-  "googleHelp": {
-    "message": "Erstelle in Google Cloud einen OAuth-Client vom Typ “Web application” mit aktivierter Gmail API und dieser Weiterleitungs-URI:"
   },
   "microsoftClientId": {
     "message": "Microsoft-Anwendungs-ID (Client)"
   },
-  "microsoftHelp": {
-    "message": "Für Outlook.com, Hotmail und Microsoft 365. Registriere in Microsoft Entra eine App mit der Plattform “Single-page application”, erlaubten Zugriffstoken für den impliziten Flow und dieser Umleitungs-URI:"
-  },
   "noAuthFlow": {
     "message": "Dieser Browser unterstützt keinen Web-Auth-Flow, daher ist die Anmeldung bei $PROVIDER$ hier nicht möglich.",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Google"
-      }
-    }
-  },
-  "signInWith": {
-    "message": "Mit $PROVIDER$ anmelden",
     "placeholders": {
       "provider": {
         "content": "$1",
@@ -215,9 +191,6 @@
         "example": "Google"
       }
     }
-  },
-  "protonSignIn": {
-    "message": "Bei Proton anmelden"
   },
   "protonUsername": {
     "message": "E-Mail-Adresse oder Benutzername"
@@ -378,5 +351,37 @@
   },
   "errorProtonServer": {
     "message": "Der Server von Proton konnte nicht verifiziert werden, daher wurde die Anmeldung abgebrochen."
+  },
+  "backToSettings": {
+    "message": "Zurück zu den Einstellungen"
+  },
+  "addOnPage": {
+    "message": "Anmeldung auf der Seite von $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "addInExtension": {
+    "message": "Anmeldung direkt in der Erweiterung"
+  },
+  "addAccountNote": {
+    "message": "Bei Gmail und Outlook gibst du das Passwort auf der Seite von Google oder Microsoft ein, Mailmingo sieht es nie. E-Mails gelangen direkt vom Anbieter in deinen Browser."
+  },
+  "ownClient": {
+    "message": "Eigener OAuth-Client (für Fortgeschrittene)"
+  },
+  "ownClientHelp": {
+    "message": "Nur nötig, wenn du dich über eine eigene App anmelden möchtest. Ein leeres Feld bedeutet: integrierter Client."
+  },
+  "ownClientBuiltIn": {
+    "message": "Integriert"
+  },
+  "ownClientRedirect": {
+    "message": "Weiterleitungs-URI für beide:"
+  },
+  "ownClientGuide": {
+    "message": "So erstellst du einen eigenen Client"
   }
 }

@@ -197,7 +197,7 @@ Preact (UI) and OpenPGP.js (Proton Mail encryption), both unmodified from npm at
 
 HOW TO TEST
 1. Click the toolbar button, then "Add an account".
-2. Proton Mail is the quickest to test: "Sign in to Proton" with any Proton account. Gmail and Outlook use "Sign in with Google" / "Sign in with Microsoft", which opens the provider's own sign-in window through identity.launchWebAuthFlow.
+2. Proton Mail is the quickest to test: choose it and sign in with any Proton account. Gmail and Outlook open the provider's own sign-in window through identity.launchWebAuthFlow.
 3. The inbox lists the messages. Hover a row for the actions: open on the provider's site, mark read or unread, star, archive, trash. Click a row to read it; the pencil button writes a new message.
 
 MAIL CONTENT
@@ -213,7 +213,7 @@ data_collection_permissions declares authenticationInfo and personalCommunicatio
 ## Test Instructions (CWS, 500 characters)
 
 ```text
-No Mailmingo account exists. Click the toolbar icon, then "Add an account". Quickest path: "Sign in to Proton" with any Proton Mail account. For Gmail or Outlook use "Sign in with Google" or "Sign in with Microsoft"; the provider's own sign-in window opens. Then: hover a message for actions, click it to read, use the pencil button to write. The panel button moves the inbox to the side panel.
+No Mailmingo account exists. Click the toolbar icon, then "Add an account". Quickest path: choose Proton Mail and sign in with any Proton account. Choosing Gmail or Outlook opens the provider's own sign-in window. Then: hover a message for actions, click it to read, use the pencil button to write. The panel button moves the inbox to the side panel.
 ```
 
 ## Category and tags
@@ -298,7 +298,7 @@ No Mailmingo account exists and no test account is needed from us: use any Proto
 
 To test:
 1. Click the toolbar icon, then "Add an account".
-2. "Sign in to Proton" with a Proton account, or "Sign in with Microsoft" / "Sign in with Google", which opens the provider's own sign-in window (identity.launchWebAuthFlow).
+2. Choose Proton Mail and sign in with a Proton account, or choose Outlook or Gmail, which opens the provider's own sign-in window (identity.launchWebAuthFlow).
 3. The inbox lists the messages. Hover a row for the actions; click it to read; the pencil button writes a new message; the panel button moves the inbox to the side panel.
 
 Mail HTML is shown in a sandboxed iframe without script permission, under a Content-Security-Policy of default-src 'none'. No remote code is loaded.

@@ -21,7 +21,7 @@
     "message": "Vastaa"
   },
   "titleSettings": {
-    "message": "Tilit ja asetukset"
+    "message": "Asetukset"
   },
   "backToInbox": {
     "message": "Takaisin saapuneisiin"
@@ -168,38 +168,14 @@
   "remove": {
     "message": "Poista"
   },
-  "addProvider": {
-    "message": "Lisää $PROVIDER$",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Gmail"
-      }
-    }
-  },
   "googleClientId": {
     "message": "Googlen OAuth-asiakastunnus"
-  },
-  "googleHelp": {
-    "message": "Luo Google Cloudissa OAuth-asiakas, jonka tyyppi on “Web application” ja jossa Gmail API on käytössä, ja lisää tämä uudelleenohjaus-URI:"
   },
   "microsoftClientId": {
     "message": "Microsoftin sovelluksen (asiakkaan) tunnus"
   },
-  "microsoftHelp": {
-    "message": "Palveluille Outlook.com, Hotmail ja Microsoft 365. Rekisteröi Microsoft Entrassa sovellus, jonka alusta on “Single-page application”, salli käyttöoikeustietueet implisiittiselle työnkululle ja lisää tämä uudelleenohjaus-URI:"
-  },
   "noAuthFlow": {
     "message": "Tässä selaimessa ei ole verkkotodennusta, joten $PROVIDER$-kirjautuminen ei ole siinä käytettävissä.",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Google"
-      }
-    }
-  },
-  "signInWith": {
-    "message": "Kirjaudu palvelulla $PROVIDER$",
     "placeholders": {
       "provider": {
         "content": "$1",
@@ -215,9 +191,6 @@
         "example": "Google"
       }
     }
-  },
-  "protonSignIn": {
-    "message": "Kirjaudu Protoniin"
   },
   "protonUsername": {
     "message": "Sähköposti tai käyttäjätunnus"
@@ -378,5 +351,37 @@
   },
   "errorProtonServer": {
     "message": "Protonin palvelinta ei voitu varmentaa, joten kirjautuminen keskeytettiin."
+  },
+  "backToSettings": {
+    "message": "Takaisin asetuksiin"
+  },
+  "addOnPage": {
+    "message": "Kirjautuminen palvelun $PROVIDER$ sivulla",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "addInExtension": {
+    "message": "Kirjautuminen suoraan laajennuksessa"
+  },
+  "addAccountNote": {
+    "message": "Gmailin ja Outlookin salasana annetaan Googlen tai Microsoftin omalla sivulla, eikä Mailmingo näe sitä koskaan. Sähköposti kulkee suoraan palveluntarjoajalta selaimeesi."
+  },
+  "ownClient": {
+    "message": "Oma OAuth-asiakas (edistyneille)"
+  },
+  "ownClientHelp": {
+    "message": "Tarvitaan vain, jos haluat kirjautua oman sovelluksesi kautta. Tyhjä kenttä tarkoittaa sisäänrakennettua asiakasta."
+  },
+  "ownClientBuiltIn": {
+    "message": "Sisäänrakennettu"
+  },
+  "ownClientRedirect": {
+    "message": "Uudelleenohjauksen URI molemmille:"
+  },
+  "ownClientGuide": {
+    "message": "Näin luot oman asiakkaan"
   }
 }

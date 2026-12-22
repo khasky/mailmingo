@@ -21,7 +21,7 @@
     "message": "Atsakyti"
   },
   "titleSettings": {
-    "message": "Paskyros ir nustatymai"
+    "message": "Nustatymai"
   },
   "backToInbox": {
     "message": "Atgal į gautuosius"
@@ -168,38 +168,14 @@
   "remove": {
     "message": "Pašalinti"
   },
-  "addProvider": {
-    "message": "Pridėti $PROVIDER$ paskyrą",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Gmail"
-      }
-    }
-  },
   "googleClientId": {
     "message": "Google OAuth kliento ID"
-  },
-  "googleHelp": {
-    "message": "Google Cloud sukurkite “Web application” tipo OAuth klientą su įjungta Gmail API ir šiuo peradresavimo URI:"
   },
   "microsoftClientId": {
     "message": "Microsoft programos (kliento) ID"
   },
-  "microsoftHelp": {
-    "message": "Skirta Outlook.com, Hotmail ir Microsoft 365. Užregistruokite programą Microsoft Entra su platforma “Single-page application”, leiskite prieigos raktus numanomam srautui ir nurodykite šį peradresavimo URI:"
-  },
   "noAuthFlow": {
     "message": "Ši naršyklė nepalaiko žiniatinklio autentifikavimo, todėl prisijungti per $PROVIDER$ joje negalima.",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Google"
-      }
-    }
-  },
-  "signInWith": {
-    "message": "Prisijungti per $PROVIDER$",
     "placeholders": {
       "provider": {
         "content": "$1",
@@ -215,9 +191,6 @@
         "example": "Google"
       }
     }
-  },
-  "protonSignIn": {
-    "message": "Prisijungti prie Proton"
   },
   "protonUsername": {
     "message": "El. paštas arba naudotojo vardas"
@@ -378,5 +351,37 @@
   },
   "errorProtonServer": {
     "message": "Nepavyko patikrinti Proton serverio, todėl prisijungimas sustabdytas."
+  },
+  "backToSettings": {
+    "message": "Atgal į nustatymus"
+  },
+  "addOnPage": {
+    "message": "Prisijungimas $PROVIDER$ puslapyje",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "addInExtension": {
+    "message": "Prisijungimas pačiame plėtinyje"
+  },
+  "addAccountNote": {
+    "message": "„Gmail“ ir „Outlook“ slaptažodį įvedate „Google“ arba „Microsoft“ puslapyje, o „Mailmingo“ jo niekada nemato. Laiškai keliauja tiesiai iš paslaugos teikėjo į jūsų naršyklę."
+  },
+  "ownClient": {
+    "message": "Jūsų OAuth klientas (pažengusiems)"
+  },
+  "ownClientHelp": {
+    "message": "Reikia tik norint prisijungti per savo programą. Tuščias laukas reiškia integruotą klientą."
+  },
+  "ownClientBuiltIn": {
+    "message": "Integruotas"
+  },
+  "ownClientRedirect": {
+    "message": "Peradresavimo URI abiem:"
+  },
+  "ownClientGuide": {
+    "message": "Kaip sukurti savo klientą"
   }
 }

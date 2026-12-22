@@ -104,19 +104,19 @@ Build it and load it as an unpacked add-on: see [Build from source and developme
 
 ## Connect your accounts
 
-Accounts are added in the extension's settings (the sliders icon). What each permission in the manifest is for is in [docs/permissions.md](docs/permissions.md).
+Press "Add an account" in the empty inbox or in the settings (the sliders icon) and choose the mail service. What each permission in the manifest is for is in [docs/permissions.md](docs/permissions.md).
 
 ### Gmail
 
-The store and release builds come with a default client ID, already filled in in the settings: press "Sign in with Google". Until Google verifies the Mailmingo app, that client signs in only the test users on its list. Everyone else, and any build from source, needs an OAuth client of their own:
+The store and release builds come with a built-in client ID: choose Gmail and sign in on Google's page. Until Google verifies the Mailmingo app, that client signs in only the test users on its list. Everyone else, and any build from source, needs an OAuth client of their own:
 
 1. In [Google Cloud Console](https://console.cloud.google.com/) create a project and enable the Gmail API.
 2. Configure the OAuth consent screen and add your Google accounts as test users.
-3. Create an OAuth client of type "Web application". As "Authorized redirect URI" enter the URL the extension shows in its settings. It depends on where the extension came from:
+3. Create an OAuth client of type "Web application". As "Authorized redirect URI" enter the URL the extension shows in its settings, under "Your own OAuth client". It depends on where the extension came from:
    - Chrome Web Store: `https://bilhmihhmbbbdhdobidgbhijijnppgbn.chromiumapp.org/`
    - Edge Add-ons: `https://ecgneonmbalokiohhggeffbibmfmjmnm.chromiumapp.org/`
    - an unpacked Chromium build: `https://eaknhkfmeheceiemlggiilgbocimjjmb.chromiumapp.org/`, because its manifest pins the extension ID
-4. Paste the client ID into the extension's settings and press "Sign in with Google". To bake it into a build instead, copy `.env.example` to `.env` and set `WXT_GOOGLE_CLIENT_ID`.
+4. Paste the client ID into the same section of the settings, then add the Gmail account. An empty field means the built-in client. To bake it into a build instead, copy `.env.example` to `.env` and set `WXT_GOOGLE_CLIENT_ID`.
 
 The extension asks for the `gmail.modify` scope: read, label, trash and send.
 
@@ -124,11 +124,11 @@ Google's flow for browser-only clients issues no refresh token. An access token 
 
 ### Outlook
 
-Works for Outlook.com, Hotmail, Live and Microsoft 365 mailboxes. The store and release builds come with a default client ID: press "Sign in with Microsoft". To use an app registration of your own, or in a build from source:
+Works for Outlook.com, Hotmail, Live and Microsoft 365 mailboxes. The store and release builds come with a built-in client ID: choose Outlook and sign in on Microsoft's page. To use an app registration of your own, or in a build from source:
 
 1. In the [Microsoft Entra admin center](https://entra.microsoft.com), register an app that accepts personal and work accounts.
-2. Add a "Single-page application" platform with the redirect URI shown in the extension's settings, and allow access tokens for the implicit flow.
-3. Paste the application (client) ID into the extension's settings, or set `WXT_MICROSOFT_CLIENT_ID` in `.env` before building.
+2. Add a "Single-page application" platform with the redirect URI shown in the extension's settings, under "Your own OAuth client", and allow access tokens for the implicit flow.
+3. Paste the application (client) ID into the same section, or set `WXT_MICROSOFT_CLIENT_ID` in `.env` before building.
 
 The extension asks for `User.Read`, `Mail.ReadWrite` and `Mail.Send`. As with Gmail, there is no refresh token: the hourly token is renewed silently while you stay signed in to that Microsoft account in the browser. A reply keeps the subject of the message it answers.
 

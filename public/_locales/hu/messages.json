@@ -21,7 +21,7 @@
     "message": "Válasz"
   },
   "titleSettings": {
-    "message": "Fiókok és beállítások"
+    "message": "Beállítások"
   },
   "backToInbox": {
     "message": "Vissza a beérkező levelekhez"
@@ -168,38 +168,14 @@
   "remove": {
     "message": "Eltávolítás"
   },
-  "addProvider": {
-    "message": "$PROVIDER$ hozzáadása",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Gmail"
-      }
-    }
-  },
   "googleClientId": {
     "message": "Google OAuth ügyfél-azonosító"
-  },
-  "googleHelp": {
-    "message": "Hozzon létre egy “Web application” típusú OAuth-ügyfelet a Google Cloudban, engedélyezett Gmail API-val és ezzel az átirányítási URI-val:"
   },
   "microsoftClientId": {
     "message": "Microsoft-alkalmazás (ügyfél) azonosítója"
   },
-  "microsoftHelp": {
-    "message": "Outlook.com, Hotmail és Microsoft 365 esetén. Regisztráljon egy alkalmazást a Microsoft Entrában “Single-page application” platformmal, az implicit folyamathoz engedélyezett hozzáférési jogkivonatokkal és ezzel az átirányítási URI-val:"
-  },
   "noAuthFlow": {
     "message": "Ez a böngésző nem támogatja a webes hitelesítési folyamatot, ezért itt nem érhető el $PROVIDER$-bejelentkezés.",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Google"
-      }
-    }
-  },
-  "signInWith": {
-    "message": "Bejelentkezés $PROVIDER$-fiókkal",
     "placeholders": {
       "provider": {
         "content": "$1",
@@ -215,9 +191,6 @@
         "example": "Google"
       }
     }
-  },
-  "protonSignIn": {
-    "message": "Bejelentkezés a Protonba"
   },
   "protonUsername": {
     "message": "E-mail-cím vagy felhasználónév"
@@ -378,5 +351,37 @@
   },
   "errorProtonServer": {
     "message": "A Proton kiszolgálóját nem sikerült ellenőrizni, ezért a bejelentkezés leállt."
+  },
+  "backToSettings": {
+    "message": "Vissza a beállításokhoz"
+  },
+  "addOnPage": {
+    "message": "Bejelentkezés a $PROVIDER$ oldalán",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "addInExtension": {
+    "message": "Bejelentkezés közvetlenül a bővítményben"
+  },
+  "addAccountNote": {
+    "message": "A Gmail és az Outlook jelszavát a Google vagy a Microsoft saját oldalán adja meg, a Mailmingo sosem látja. A levelek közvetlenül a szolgáltatótól érkeznek a böngészőjébe."
+  },
+  "ownClient": {
+    "message": "Saját OAuth-ügyfél (haladóknak)"
+  },
+  "ownClientHelp": {
+    "message": "Csak akkor kell, ha saját alkalmazással szeretne bejelentkezni. Az üres mező a beépített ügyfelet jelenti."
+  },
+  "ownClientBuiltIn": {
+    "message": "Beépített"
+  },
+  "ownClientRedirect": {
+    "message": "Átirányítási URI mindkettőhöz:"
+  },
+  "ownClientGuide": {
+    "message": "Saját ügyfél létrehozása"
   }
 }

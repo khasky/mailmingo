@@ -5,6 +5,7 @@ import { browser } from "wxt/browser";
 import { t } from "../shared/i18n";
 import { call } from "../shared/rpc";
 import type { AppState, MessageAction, MessageFull, MessageSummary } from "../shared/types";
+import { AddAccount } from "./AddAccount";
 import { Compose, type Draft, loadDraft, replyDraft } from "./Compose";
 import { errorText, PROVIDER_NAMES, webUrl } from "./format";
 import { Inbox } from "./Inbox";
@@ -13,9 +14,9 @@ import { Reader } from "./Reader";
 import { Settings } from "./Settings";
 import { applyTheme, storedTheme } from "./theme";
 
-type View = { name: "inbox" } | { name: "message"; summary: MessageSummary } | { name: "compose"; draft: Draft; stored: boolean } | { name: "settings" };
+type View = { name: "inbox" } | { name: "message"; summary: MessageSummary } | { name: "compose"; draft: Draft; stored: boolean } | { name: "settings"; ownClient?: boolean } | { name: "add"; from: { name: "inbox" } | { name: "settings" } };
 
-const TITLES = { inbox: "Mailmingo", message: t("titleMessage"), compose: t("titleCompose"), settings: t("titleSettings") };
+const TITLES = { inbox: "Mailmingo", message: t("titleMessage"), compose: t("titleCompose"), settings: t("titleSettings"), add: t("addAccount") };
 
 applyTheme(storedTheme());
 
@@ -110,6 +111,7 @@ export function App({ surface }: { surface: "popup" | "sidepanel" }) {
 
   if (!state) return <div class="empty">{error || t("loading")}</div>;
 
+  const backTo = view.name === "add" ? view.from : ({ name: "inbox" } as const);
   const firstAccount = state.accounts.find((account) => !account.needsLogin);
   // The list is the source of truth for flags, so the open message follows it.
   const opened = view.name === "message" ? (state.messages.find((message) => message.accountId === view.summary.accountId && message.id === view.summary.id) ?? view.summary) : undefined;
@@ -117,7 +119,7 @@ export function App({ surface }: { surface: "popup" | "sidepanel" }) {
   return (
     <div class="app">
       <header>
-        {view.name === "inbox" ? <h1>{TITLES.inbox}</h1> : <IconButton name="back" label={t("backToInbox")} onClick={() => setView({ name: "inbox" })} />}
+        {view.name === "inbox" ? <h1>{TITLES.inbox}</h1> : <IconButton name="back" label={t(backTo.name === "settings" ? "backToSettings" : "backToInbox")} onClick={() => setView(backTo)} />}
         {view.name !== "inbox" && <h1>{view.name === "compose" && view.draft.inReplyTo ? t("titleReply") : TITLES[view.name]}</h1>}
         <span class="spacer" />
         {view.name === "inbox" && (
@@ -140,7 +142,7 @@ export function App({ surface }: { surface: "popup" | "sidepanel" }) {
       )}
 
       <main>
-        {view.name === "inbox" && <Inbox state={state} filter={filter} onFilter={setFilter} onOpen={(summary) => setView({ name: "message", summary })} onAct={act} onOpenSite={openSite} onMore={more} loadingMore={loadingMore} onSettings={() => setView({ name: "settings" })} />}
+        {view.name === "inbox" && <Inbox state={state} filter={filter} onFilter={setFilter} onOpen={(summary) => setView({ name: "message", summary })} onAct={act} onOpenSite={openSite} onMore={more} loadingMore={loadingMore} onAdd={() => setView({ name: "add", from: { name: "inbox" } })} />}
         {opened && (
           <Reader
             summary={opened}
@@ -153,7 +155,17 @@ export function App({ surface }: { surface: "popup" | "sidepanel" }) {
           />
         )}
         {view.name === "compose" && <Compose accounts={state.accounts} initial={view.draft} stored={view.stored} onDone={() => setView({ name: "inbox" })} />}
-        {view.name === "settings" && <Settings state={state} onChanged={refresh} />}
+        {view.name === "settings" && <Settings state={state} onChanged={refresh} onAdd={() => setView({ name: "add", from: { name: "settings" } })} ownClientOpen={Boolean(view.ownClient)} />}
+        {view.name === "add" && (
+          <AddAccount
+            state={state}
+            onAdded={() => {
+              setView(view.from);
+              void refresh();
+            }}
+            onOwnClient={() => setView({ name: "settings", ownClient: true })}
+          />
+        )}
       </main>
     </div>
   );

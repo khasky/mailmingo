@@ -21,7 +21,7 @@
     "message": "回覆"
   },
   "titleSettings": {
-    "message": "帳戶與設定"
+    "message": "設定"
   },
   "backToInbox": {
     "message": "返回收件匣"
@@ -168,38 +168,14 @@
   "remove": {
     "message": "移除"
   },
-  "addProvider": {
-    "message": "新增 $PROVIDER$",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Gmail"
-      }
-    }
-  },
   "googleClientId": {
     "message": "Google OAuth 用戶端 ID"
-  },
-  "googleHelp": {
-    "message": "在 Google Cloud 中啟用 Gmail API，建立“Web application”類型的 OAuth 用戶端，並使用下列重新導向 URI："
   },
   "microsoftClientId": {
     "message": "Microsoft 應用程式 (用戶端) 識別碼"
   },
-  "microsoftHelp": {
-    "message": "適用於 Outlook.com、Hotmail 和 Microsoft 365。請在 Microsoft Entra 中註冊應用程式，平台選擇“Single-page application”，允許隱含流程使用存取權杖，並使用下列重新導向 URI："
-  },
   "noAuthFlow": {
     "message": "這個瀏覽器不支援網頁驗證流程，因此無法在其中使用 $PROVIDER$ 登入。",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Google"
-      }
-    }
-  },
-  "signInWith": {
-    "message": "使用 $PROVIDER$ 登入",
     "placeholders": {
       "provider": {
         "content": "$1",
@@ -215,9 +191,6 @@
         "example": "Google"
       }
     }
-  },
-  "protonSignIn": {
-    "message": "登入 Proton"
   },
   "protonUsername": {
     "message": "電子郵件地址或使用者名稱"
@@ -378,5 +351,37 @@
   },
   "errorProtonServer": {
     "message": "無法驗證 Proton 的伺服器，因此已停止登入。"
+  },
+  "backToSettings": {
+    "message": "返回設定"
+  },
+  "addOnPage": {
+    "message": "在 $PROVIDER$ 的頁面上登入",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "addInExtension": {
+    "message": "直接在擴充功能內登入"
+  },
+  "addAccountNote": {
+    "message": "Gmail 和 Outlook 的密碼是在 Google 或 Microsoft 自己的頁面上輸入，Mailmingo 不會看到。郵件會從服務供應商直接傳到您的瀏覽器。"
+  },
+  "ownClient": {
+    "message": "您自己的 OAuth 用戶端（進階）"
+  },
+  "ownClientHelp": {
+    "message": "只有要透過自己的應用程式登入時才需要。留空表示使用內建用戶端。"
+  },
+  "ownClientBuiltIn": {
+    "message": "內建"
+  },
+  "ownClientRedirect": {
+    "message": "兩者共用的重新導向 URI："
+  },
+  "ownClientGuide": {
+    "message": "如何建立自己的用戶端"
   }
 }

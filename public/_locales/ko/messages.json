@@ -21,7 +21,7 @@
     "message": "답장"
   },
   "titleSettings": {
-    "message": "계정 및 설정"
+    "message": "설정"
   },
   "backToInbox": {
     "message": "받은편지함으로 돌아가기"
@@ -168,38 +168,14 @@
   "remove": {
     "message": "삭제"
   },
-  "addProvider": {
-    "message": "$PROVIDER$ 추가",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Gmail"
-      }
-    }
-  },
   "googleClientId": {
     "message": "Google OAuth 클라이언트 ID"
-  },
-  "googleHelp": {
-    "message": "Google Cloud에서 Gmail API를 사용 설정하고 “Web application” 유형의 OAuth 클라이언트를 만든 다음 아래 리디렉션 URI를 등록하세요:"
   },
   "microsoftClientId": {
     "message": "Microsoft 애플리케이션(클라이언트) ID"
   },
-  "microsoftHelp": {
-    "message": "Outlook.com, Hotmail, Microsoft 365용입니다. Microsoft Entra에서 “Single-page application” 플랫폼으로 앱을 등록하고, 암시적 흐름에 액세스 토큰을 허용한 다음 아래 리디렉션 URI를 등록하세요:"
-  },
   "noAuthFlow": {
     "message": "이 브라우저는 웹 인증 흐름을 지원하지 않아 $PROVIDER$ 로그인을 사용할 수 없습니다.",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Google"
-      }
-    }
-  },
-  "signInWith": {
-    "message": "$PROVIDER$ 계정으로 로그인",
     "placeholders": {
       "provider": {
         "content": "$1",
@@ -215,9 +191,6 @@
         "example": "Google"
       }
     }
-  },
-  "protonSignIn": {
-    "message": "Proton에 로그인"
   },
   "protonUsername": {
     "message": "이메일 또는 사용자 이름"
@@ -378,5 +351,37 @@
   },
   "errorProtonServer": {
     "message": "Proton 서버를 확인할 수 없어 로그인을 중단했습니다."
+  },
+  "backToSettings": {
+    "message": "설정으로 돌아가기"
+  },
+  "addOnPage": {
+    "message": "$PROVIDER$ 페이지에서 로그인",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "addInExtension": {
+    "message": "확장 프로그램 안에서 로그인"
+  },
+  "addAccountNote": {
+    "message": "Gmail과 Outlook의 비밀번호는 Google 또는 Microsoft 페이지에서 입력하며, Mailmingo는 이를 볼 수 없습니다. 메일은 제공업체에서 브라우저로 바로 전달됩니다."
+  },
+  "ownClient": {
+    "message": "나만의 OAuth 클라이언트(고급)"
+  },
+  "ownClientHelp": {
+    "message": "직접 만든 앱으로 로그인할 때만 필요합니다. 비워 두면 기본 제공 클라이언트를 사용합니다."
+  },
+  "ownClientBuiltIn": {
+    "message": "기본 제공"
+  },
+  "ownClientRedirect": {
+    "message": "공통 리디렉션 URI:"
+  },
+  "ownClientGuide": {
+    "message": "나만의 클라이언트를 만드는 방법"
   }
 }

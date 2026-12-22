@@ -21,7 +21,7 @@
     "message": "Trả lời"
   },
   "titleSettings": {
-    "message": "Tài khoản và cài đặt"
+    "message": "Cài đặt"
   },
   "backToInbox": {
     "message": "Quay lại hộp thư đến"
@@ -168,38 +168,14 @@
   "remove": {
     "message": "Xóa"
   },
-  "addProvider": {
-    "message": "Thêm $PROVIDER$",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Gmail"
-      }
-    }
-  },
   "googleClientId": {
     "message": "Mã ứng dụng khách OAuth của Google"
-  },
-  "googleHelp": {
-    "message": "Tạo một ứng dụng khách OAuth loại “Web application” trong Google Cloud, bật Gmail API và dùng URI chuyển hướng này:"
   },
   "microsoftClientId": {
     "message": "Mã ứng dụng (khách) của Microsoft"
   },
-  "microsoftHelp": {
-    "message": "Dành cho Outlook.com, Hotmail và Microsoft 365. Đăng ký một ứng dụng trong Microsoft Entra với nền tảng “Single-page application”, cho phép mã truy cập cho luồng ngầm định và dùng URI chuyển hướng này:"
-  },
   "noAuthFlow": {
     "message": "Trình duyệt này không có luồng xác thực web, nên không thể đăng nhập bằng $PROVIDER$ trong trình duyệt này.",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Google"
-      }
-    }
-  },
-  "signInWith": {
-    "message": "Đăng nhập bằng $PROVIDER$",
     "placeholders": {
       "provider": {
         "content": "$1",
@@ -215,9 +191,6 @@
         "example": "Google"
       }
     }
-  },
-  "protonSignIn": {
-    "message": "Đăng nhập vào Proton"
   },
   "protonUsername": {
     "message": "Email hoặc tên người dùng"
@@ -378,5 +351,37 @@
   },
   "errorProtonServer": {
     "message": "Không thể xác minh máy chủ của Proton nên đã dừng đăng nhập."
+  },
+  "backToSettings": {
+    "message": "Quay lại phần cài đặt"
+  },
+  "addOnPage": {
+    "message": "Đăng nhập trên trang của $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "addInExtension": {
+    "message": "Đăng nhập ngay trong tiện ích"
+  },
+  "addAccountNote": {
+    "message": "Với Gmail và Outlook, bạn nhập mật khẩu trên trang của chính Google hoặc Microsoft, và Mailmingo không bao giờ thấy mật khẩu đó. Thư đi thẳng từ nhà cung cấp đến trình duyệt của bạn."
+  },
+  "ownClient": {
+    "message": "Ứng dụng khách OAuth của riêng bạn (nâng cao)"
+  },
+  "ownClientHelp": {
+    "message": "Chỉ cần khi bạn muốn đăng nhập qua ứng dụng của riêng mình. Để trống nghĩa là dùng ứng dụng khách tích hợp sẵn."
+  },
+  "ownClientBuiltIn": {
+    "message": "Tích hợp sẵn"
+  },
+  "ownClientRedirect": {
+    "message": "URI chuyển hướng cho cả hai:"
+  },
+  "ownClientGuide": {
+    "message": "Cách tạo ứng dụng khách của riêng bạn"
   }
 }

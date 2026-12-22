@@ -28,7 +28,17 @@ const base = `http://127.0.0.1:${server.port}`;
 
 execFileSync(process.execPath, ["node_modules/wxt/bin/wxt.mjs", "build", "-b", "chrome", "--mode", "smoke"], {
   stdio: "ignore",
-  env: { ...process.env, WXT_GMAIL_API: `${base}/gmail`, WXT_GOOGLE_AUTH_URL: `${base}/oauth/auth`, WXT_MICROSOFT_AUTH_URL: `${base}/oauth/microsoft`, WXT_GRAPH_API: `${base}/graph`, WXT_PROTON_API: `${base}/proton`, WXT_EXTRA_HOSTS: "http://127.0.0.1/*" },
+  env: {
+    ...process.env,
+    WXT_GMAIL_API: `${base}/gmail`,
+    WXT_GOOGLE_AUTH_URL: `${base}/oauth/auth`,
+    WXT_MICROSOFT_AUTH_URL: `${base}/oauth/microsoft`,
+    WXT_GRAPH_API: `${base}/graph`,
+    WXT_PROTON_API: `${base}/proton`,
+    WXT_EXTRA_HOSTS: "http://127.0.0.1/*",
+    WXT_GOOGLE_CLIENT_ID: "built-in-id",
+    WXT_MICROSOFT_CLIENT_ID: "built-in-id",
+  },
 });
 const extension = resolve(".output/chrome-mv3-smoke");
 
@@ -49,19 +59,22 @@ try {
   const shot = async (name) => shotsDir && (await page.screenshot({ path: join(shotsDir, `${name}.png`) }));
   const rows = page.locator(".row");
   const back = page.getByRole("button", { name: "Back to inbox" });
+  const provider = (name) => page.locator(".provider", { hasText: name });
 
   await page.getByText("No mail accounts yet.").waitFor();
   check(true, "the popup opens with no accounts");
 
   // --- Add Gmail through the web auth flow ---
   await page.getByRole("button", { name: "Add an account" }).click();
-  await page.getByLabel("Google OAuth client ID").fill("smoke-client-id");
-  await page.getByRole("button", { name: "Sign in with Google" }).click();
-  await page.locator(".accounts li", { hasText: GMAIL_EMAIL }).waitFor();
+  await provider("Gmail").click();
+  await rows.first().waitFor();
   check(true, "Gmail account added through launchWebAuthFlow");
 
   // --- Add Proton: a wrong password first, then the right one ---
-  await page.getByRole("button", { name: "Sign in to Proton" }).click();
+  await page.getByRole("button", { name: "Settings", exact: true }).click();
+  await page.locator(".accounts li", { hasText: GMAIL_EMAIL }).waitFor();
+  await page.getByRole("button", { name: "Add an account" }).click();
+  await provider("Proton Mail").click();
   await page.getByLabel("Email or username").fill(PROTON_EMAIL);
   await page.getByLabel("Password", { exact: true }).fill("not the password");
   await page.getByRole("button", { name: "Sign in", exact: true }).click();
@@ -174,14 +187,21 @@ try {
   check((await page.getByRole("button", { name: "Open in the side panel" }).count()) === 0, "the side panel page renders the inbox");
 
   // --- Removing an account signs it out ---
-  await page.getByRole("button", { name: "Accounts and settings" }).click();
+  await page.getByRole("button", { name: "Settings", exact: true }).click();
   await page.locator(".accounts li", { hasText: PROTON_EMAIL }).getByRole("button", { name: "Remove" }).click();
   await page.locator(".accounts li", { hasText: PROTON_EMAIL }).waitFor({ state: "detached" });
   check(mock.state.protonSessions.size === 0, "removing the Proton account ends its session on the server");
 
   // --- Outlook: sign in, read, star, reply ---
-  await page.getByLabel("Microsoft application (client) ID").fill("smoke-microsoft-id");
-  await page.getByRole("button", { name: "Sign in with Microsoft" }).click();
+  const ownId = page.getByLabel("Microsoft application (client) ID");
+  check(!(await ownId.isVisible()), "the client ID fields are folded away");
+  await page.getByText("Your own OAuth client (advanced)").click();
+  check((await ownId.inputValue()) === "" && (await ownId.getAttribute("placeholder")) === "Built-in", "an empty client ID field stands for the built-in client");
+  await ownId.fill("smoke-microsoft-id");
+  await ownId.blur();
+  await page.waitForFunction(async () => (await chrome.storage.local.get("settings")).settings?.microsoftClientId === "smoke-microsoft-id");
+  await page.getByRole("button", { name: "Add an account" }).click();
+  await provider("Outlook").click();
   await page.locator(".accounts li", { hasText: OUTLOOK_EMAIL }).waitFor();
   check(true, "Outlook account added through launchWebAuthFlow");
   await back.click();
@@ -225,7 +245,7 @@ try {
   await page.getByRole("button", { name: "Discard" }).click();
 
   // --- An account's colour can be changed, and the unread dot is not an account colour ---
-  await page.getByRole("button", { name: "Accounts and settings" }).click();
+  await page.getByRole("button", { name: "Settings", exact: true }).click();
   await page.getByLabel(`Colour of ${GMAIL_EMAIL}`).fill("#ff0080");
   await back.click();
   const gmailRow = rows
@@ -300,13 +320,13 @@ try {
   await page.emulateMedia({ colorScheme: "light" });
   const systemLight = await background();
   check((await themeAttribute()) === "" && systemDark !== systemLight, "the theme follows the system by default");
-  await page.getByRole("button", { name: "Accounts and settings" }).click();
+  await page.getByRole("button", { name: "Settings", exact: true }).click();
   await page.getByLabel("Theme").selectOption("dark");
   await page.waitForFunction(() => document.documentElement.dataset.theme === "dark");
   check((await background()) === systemDark, "choosing Dark overrides a light system");
   await page.reload();
   check((await themeAttribute()) === "dark" && (await background()) === systemDark, "the chosen theme is applied when the popup opens again");
-  await page.getByRole("button", { name: "Accounts and settings" }).click();
+  await page.getByRole("button", { name: "Settings", exact: true }).click();
   await page.getByLabel("Theme").selectOption("light");
   await page.waitForFunction(() => document.documentElement.dataset.theme === "light");
   await page.emulateMedia({ colorScheme: "dark" });

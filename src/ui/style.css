@@ -519,6 +519,102 @@ textarea {
   color: var(--muted);
 }
 
+.section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+}
+
+.settings a {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.settings details {
+  width: 100%;
+}
+
+.settings summary {
+  cursor: pointer;
+  color: var(--muted);
+}
+
+.settings details > div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+/* The mail services to choose from */
+.providers {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.provider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 12px;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.provider:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+
+.provider svg {
+  flex: none;
+  color: var(--muted);
+}
+
+.provider[aria-expanded="true"] svg {
+  transform: rotate(90deg);
+}
+
+.provider-letter {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 700;
+}
+
+.gmail .provider-letter {
+  background: #dc2626;
+}
+
+.outlook .provider-letter {
+  background: #2563eb;
+}
+
+.proton .provider-letter {
+  background: #7c3aed;
+}
+
+.provider-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.provider-text b {
+  font-size: 14px;
+}
+
+.provider-text small {
+  color: var(--muted);
+}
+
 /* "Load more", under the last message */
 .more {
   list-style: none;

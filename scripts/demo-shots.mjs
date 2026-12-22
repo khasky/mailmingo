@@ -153,16 +153,18 @@ try {
   const rows = page.locator(".row");
   const back = page.getByRole("button", { name: "Back to inbox" });
 
-  await page.getByRole("button", { name: "Add an account" }).click();
-  if (await page.getByLabel("Google OAuth client ID").count()) await page.getByLabel("Google OAuth client ID").fill("demo-client-id");
-  await page.getByRole("button", { name: "Sign in with Google" }).click();
+  const add = async (name) => {
+    await page.getByRole("button", { name: "Add an account" }).click();
+    await page.locator(".provider", { hasText: name }).click();
+  };
+  await page.getByRole("button", { name: "Settings", exact: true }).click();
+  await add("Gmail");
   await page.locator(".accounts li", { hasText: SHOWN[GMAIL_EMAIL] }).waitFor();
 
-  if (await page.getByLabel("Microsoft application (client) ID").count()) await page.getByLabel("Microsoft application (client) ID").fill("demo-client-id");
-  await page.getByRole("button", { name: "Sign in with Microsoft" }).click();
+  await add("Outlook");
   await page.locator(".accounts li", { hasText: SHOWN[OUTLOOK_EMAIL] }).waitFor();
 
-  await page.getByRole("button", { name: "Sign in to Proton" }).click();
+  await add("Proton Mail");
   await page.getByLabel("Email or username").fill(SHOWN[PROTON_EMAIL]);
   await page.getByLabel("Password", { exact: true }).fill(PROTON_PASSWORD);
   await page.getByRole("button", { name: "Sign in", exact: true }).click();

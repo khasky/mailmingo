@@ -21,7 +21,7 @@
     "message": "返信"
   },
   "titleSettings": {
-    "message": "アカウントと設定"
+    "message": "設定"
   },
   "backToInbox": {
     "message": "受信トレイに戻る"
@@ -168,38 +168,14 @@
   "remove": {
     "message": "削除"
   },
-  "addProvider": {
-    "message": "$PROVIDER$ を追加",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Gmail"
-      }
-    }
-  },
   "googleClientId": {
     "message": "Google OAuth クライアント ID"
-  },
-  "googleHelp": {
-    "message": "Google Cloud で Gmail API を有効にして “Web application” タイプの OAuth クライアントを作成し、次のリダイレクト URI を設定してください:"
   },
   "microsoftClientId": {
     "message": "Microsoft アプリケーション (クライアント) ID"
   },
-  "microsoftHelp": {
-    "message": "Outlook.com、Hotmail、Microsoft 365 用です。Microsoft Entra でアプリを登録し、プラットフォームに “Single-page application” を選び、暗黙的フローのアクセス トークンを許可して、次のリダイレクト URI を設定してください:"
-  },
   "noAuthFlow": {
     "message": "このブラウザはウェブ認証フローに対応していないため、$PROVIDER$ でのログインは利用できません。",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Google"
-      }
-    }
-  },
-  "signInWith": {
-    "message": "$PROVIDER$ でログイン",
     "placeholders": {
       "provider": {
         "content": "$1",
@@ -215,9 +191,6 @@
         "example": "Google"
       }
     }
-  },
-  "protonSignIn": {
-    "message": "Proton にログイン"
   },
   "protonUsername": {
     "message": "メールアドレスまたはユーザー名"
@@ -378,5 +351,37 @@
   },
   "errorProtonServer": {
     "message": "Proton のサーバーを検証できなかったため、ログインを中止しました。"
+  },
+  "backToSettings": {
+    "message": "設定に戻る"
+  },
+  "addOnPage": {
+    "message": "$PROVIDER$ のページでログイン",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "addInExtension": {
+    "message": "拡張機能の中でログイン"
+  },
+  "addAccountNote": {
+    "message": "Gmail と Outlook のパスワードは Google または Microsoft のページで入力するため、Mailmingo が目にすることはありません。メールはプロバイダーからブラウザーへ直接届きます。"
+  },
+  "ownClient": {
+    "message": "独自の OAuth クライアント（上級者向け）"
+  },
+  "ownClientHelp": {
+    "message": "自分のアプリでログインする場合にのみ必要です。空欄の場合は内蔵のクライアントを使用します。"
+  },
+  "ownClientBuiltIn": {
+    "message": "内蔵"
+  },
+  "ownClientRedirect": {
+    "message": "両方に共通のリダイレクト URI:"
+  },
+  "ownClientGuide": {
+    "message": "独自のクライアントを作成する方法"
   }
 }

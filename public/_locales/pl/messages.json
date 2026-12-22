@@ -21,7 +21,7 @@
     "message": "Odpowiedz"
   },
   "titleSettings": {
-    "message": "Konta i ustawienia"
+    "message": "Ustawienia"
   },
   "backToInbox": {
     "message": "Wróć do odebranych"
@@ -168,38 +168,14 @@
   "remove": {
     "message": "Usuń"
   },
-  "addProvider": {
-    "message": "Dodaj konto $PROVIDER$",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Gmail"
-      }
-    }
-  },
   "googleClientId": {
     "message": "Identyfikator klienta Google OAuth"
-  },
-  "googleHelp": {
-    "message": "Utwórz w Google Cloud klienta OAuth typu “Web application” z włączonym Gmail API i tym identyfikatorem URI przekierowania:"
   },
   "microsoftClientId": {
     "message": "Identyfikator aplikacji (klienta) Microsoft"
   },
-  "microsoftHelp": {
-    "message": "Dla Outlook.com, Hotmail i Microsoft 365. Zarejestruj aplikację w Microsoft Entra z platformą “Single-page application”, zezwól na tokeny dostępu dla przepływu niejawnego i podaj ten identyfikator URI przekierowania:"
-  },
   "noAuthFlow": {
     "message": "Ta przeglądarka nie obsługuje uwierzytelniania w oknie przeglądarki, więc logowanie przez $PROVIDER$ nie jest w niej dostępne.",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Google"
-      }
-    }
-  },
-  "signInWith": {
-    "message": "Zaloguj się przez $PROVIDER$",
     "placeholders": {
       "provider": {
         "content": "$1",
@@ -215,9 +191,6 @@
         "example": "Google"
       }
     }
-  },
-  "protonSignIn": {
-    "message": "Zaloguj się w Proton"
   },
   "protonUsername": {
     "message": "Adres e-mail lub nazwa użytkownika"
@@ -378,5 +351,37 @@
   },
   "errorProtonServer": {
     "message": "Nie udało się zweryfikować serwera Proton, dlatego logowanie zostało przerwane."
+  },
+  "backToSettings": {
+    "message": "Wróć do ustawień"
+  },
+  "addOnPage": {
+    "message": "Logowanie na stronie $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "addInExtension": {
+    "message": "Logowanie bezpośrednio w rozszerzeniu"
+  },
+  "addAccountNote": {
+    "message": "W przypadku Gmaila i Outlooka hasło wpisujesz na stronie Google lub Microsoft, a Mailmingo nigdy go nie widzi. Poczta trafia bezpośrednio od dostawcy do Twojej przeglądarki."
+  },
+  "ownClient": {
+    "message": "Własny klient OAuth (zaawansowane)"
+  },
+  "ownClientHelp": {
+    "message": "Potrzebny tylko do logowania przez własną aplikację. Puste pole oznacza klienta wbudowanego."
+  },
+  "ownClientBuiltIn": {
+    "message": "Wbudowany"
+  },
+  "ownClientRedirect": {
+    "message": "Identyfikator URI przekierowania dla obu:"
+  },
+  "ownClientGuide": {
+    "message": "Jak utworzyć własnego klienta"
   }
 }

@@ -6,6 +6,7 @@ const PATHS = {
   panel: "M3 4h18v16H3zM15 4v16",
   settings: "M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M16 4v4M10 10v4M18 16v4",
   back: "M19 12H5M12 19l-7-7 7-7",
+  next: "M9 6l6 6-6 6",
   star: "M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z",
   archive: "M3 4h18v4H3zM5 8v12h14V8M10 12h4",
   trash: "M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14",

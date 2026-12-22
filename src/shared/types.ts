@@ -58,6 +58,7 @@ export type MessageAction = "read" | "unread" | "star" | "unstar" | "archive" | 
 export type Theme = "system" | "light" | "dark";
 
 export interface Settings {
+  /** The user's own OAuth client IDs; empty means the built-in ones. */
   googleClientId: string;
   microsoftClientId: string;
   notifications: boolean;
@@ -85,7 +86,7 @@ export interface InboxState {
 
 export interface AppState extends InboxState {
   settings: Settings;
-  /** The redirect URL to register for the Google OAuth client. */
+  /** The redirect URL to register for an OAuth client; empty where the browser has no web auth flow. */
   redirectUrl: string;
 }
 

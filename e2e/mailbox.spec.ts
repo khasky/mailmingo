@@ -22,7 +22,7 @@ const providers: Provider[] = [
     name: "Gmail",
     missing: google.missing,
     signIn: async (page) => {
-      await page.getByRole("button", { name: "Sign in with Google" }).click();
+      await page.locator(".provider", { hasText: "Gmail" }).click();
       return undefined;
     },
   },
@@ -30,7 +30,7 @@ const providers: Provider[] = [
     name: "Outlook",
     missing: microsoft.missing,
     signIn: async (page) => {
-      await page.getByRole("button", { name: "Sign in with Microsoft" }).click();
+      await page.locator(".provider", { hasText: "Outlook" }).click();
       return undefined;
     },
   },
@@ -38,7 +38,7 @@ const providers: Provider[] = [
     name: "Proton",
     missing: proton.missing,
     signIn: async (page) => {
-      await page.getByRole("button", { name: "Sign in to Proton" }).click();
+      await page.locator(".provider", { hasText: "Proton Mail" }).click();
       await page.getByLabel("Email or username").fill(proton.username);
       await page.getByLabel("Password", { exact: true }).fill(proton.password);
       await page.getByRole("button", { name: "Sign in", exact: true }).click();
@@ -125,6 +125,8 @@ for (const provider of providers) {
     });
 
     test("signs in and loads the inbox", async () => {
+      // An account added from the settings shows up there, with its address.
+      await page.getByRole("button", { name: "Settings", exact: true }).click();
       await page.getByRole("button", { name: "Add an account" }).click();
       blocked = (await provider.signIn(page)) ?? "";
       test.skip(Boolean(blocked), blocked);

@@ -13,7 +13,7 @@ export default async function globalSetup(): Promise<() => Promise<void>> {
     env: {
       WXT_GOOGLE_AUTH_URL: `${broker.url}/google`,
       WXT_MICROSOFT_AUTH_URL: `${broker.url}/microsoft`,
-      // The broker never reads the client ID; a built-in one hides the client ID fields.
+      // The broker never reads the client ID, but the extension asks for one without a built-in one.
       WXT_GOOGLE_CLIENT_ID: "e2e",
       WXT_MICROSOFT_CLIENT_ID: "e2e",
       ...process.env,

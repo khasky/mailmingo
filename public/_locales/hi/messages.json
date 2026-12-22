@@ -21,7 +21,7 @@
     "message": "जवाब दें"
   },
   "titleSettings": {
-    "message": "खाते और सेटिंग"
+    "message": "सेटिंग"
   },
   "backToInbox": {
     "message": "इनबॉक्स पर वापस जाएं"
@@ -168,38 +168,14 @@
   "remove": {
     "message": "हटाएं"
   },
-  "addProvider": {
-    "message": "$PROVIDER$ जोड़ें",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Gmail"
-      }
-    }
-  },
   "googleClientId": {
     "message": "Google OAuth क्लाइंट आईडी"
-  },
-  "googleHelp": {
-    "message": "Google Cloud में “Web application” प्रकार का OAuth क्लाइंट बनाएं, Gmail API चालू करें और यह रीडायरेक्ट URI जोड़ें:"
   },
   "microsoftClientId": {
     "message": "Microsoft ऐप्लिकेशन (क्लाइंट) आईडी"
   },
-  "microsoftHelp": {
-    "message": "Outlook.com, Hotmail और Microsoft 365 के लिए। Microsoft Entra में “Single-page application” प्लैटफ़ॉर्म वाला ऐप रजिस्टर करें, इंप्लिसिट फ़्लो के लिए ऐक्सेस टोकन की अनुमति दें और यह रीडायरेक्ट URI जोड़ें:"
-  },
   "noAuthFlow": {
     "message": "इस ब्राउज़र में वेब ऑथेंटिकेशन फ़्लो नहीं है, इसलिए इसमें $PROVIDER$ से साइन इन उपलब्ध नहीं है।",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Google"
-      }
-    }
-  },
-  "signInWith": {
-    "message": "$PROVIDER$ से साइन इन करें",
     "placeholders": {
       "provider": {
         "content": "$1",
@@ -215,9 +191,6 @@
         "example": "Google"
       }
     }
-  },
-  "protonSignIn": {
-    "message": "Proton में साइन इन करें"
   },
   "protonUsername": {
     "message": "ईमेल या उपयोगकर्ता नाम"
@@ -378,5 +351,37 @@
   },
   "errorProtonServer": {
     "message": "Proton के सर्वर की पुष्टि नहीं हो सकी, इसलिए साइन इन रोक दिया गया।"
+  },
+  "backToSettings": {
+    "message": "सेटिंग पर वापस जाएं"
+  },
+  "addOnPage": {
+    "message": "$PROVIDER$ के पेज पर साइन इन करें",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "addInExtension": {
+    "message": "एक्सटेंशन के अंदर ही साइन इन करें"
+  },
+  "addAccountNote": {
+    "message": "Gmail और Outlook का पासवर्ड आप Google या Microsoft के अपने पेज पर डालते हैं, Mailmingo उसे कभी नहीं देखता। मेल सेवा से सीधे आपके ब्राउज़र में आता है।"
+  },
+  "ownClient": {
+    "message": "आपका अपना OAuth क्लाइंट (एडवांस)"
+  },
+  "ownClientHelp": {
+    "message": "सिर्फ़ अपने ऐप से साइन इन करने के लिए ज़रूरी है। फ़ील्ड खाली हो, तो बिल्ट-इन क्लाइंट इस्तेमाल होता है।"
+  },
+  "ownClientBuiltIn": {
+    "message": "बिल्ट-इन"
+  },
+  "ownClientRedirect": {
+    "message": "दोनों के लिए रीडायरेक्ट URI:"
+  },
+  "ownClientGuide": {
+    "message": "अपना क्लाइंट कैसे बनाएं"
   }
 }

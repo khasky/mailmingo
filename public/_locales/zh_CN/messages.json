@@ -21,7 +21,7 @@
     "message": "回复"
   },
   "titleSettings": {
-    "message": "账号和设置"
+    "message": "设置"
   },
   "backToInbox": {
     "message": "返回收件箱"
@@ -168,38 +168,14 @@
   "remove": {
     "message": "移除"
   },
-  "addProvider": {
-    "message": "添加 $PROVIDER$",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Gmail"
-      }
-    }
-  },
   "googleClientId": {
     "message": "Google OAuth 客户端 ID"
-  },
-  "googleHelp": {
-    "message": "在 Google Cloud 中启用 Gmail API，创建“Web application”类型的 OAuth 客户端，并使用以下重定向 URI："
   },
   "microsoftClientId": {
     "message": "Microsoft 应用程序(客户端) ID"
   },
-  "microsoftHelp": {
-    "message": "适用于 Outlook.com、Hotmail 和 Microsoft 365。在 Microsoft Entra 中注册应用，平台选择“Single-page application”，允许隐式流使用访问令牌，并使用以下重定向 URI："
-  },
   "noAuthFlow": {
     "message": "此浏览器不支持网页身份验证流程，因此无法在其中使用 $PROVIDER$ 登录。",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Google"
-      }
-    }
-  },
-  "signInWith": {
-    "message": "使用 $PROVIDER$ 登录",
     "placeholders": {
       "provider": {
         "content": "$1",
@@ -215,9 +191,6 @@
         "example": "Google"
       }
     }
-  },
-  "protonSignIn": {
-    "message": "登录 Proton"
   },
   "protonUsername": {
     "message": "邮箱地址或用户名"
@@ -378,5 +351,37 @@
   },
   "errorProtonServer": {
     "message": "无法验证 Proton 的服务器，因此已停止登录。"
+  },
+  "backToSettings": {
+    "message": "返回设置"
+  },
+  "addOnPage": {
+    "message": "在 $PROVIDER$ 的页面上登录",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "addInExtension": {
+    "message": "直接在扩展程序内登录"
+  },
+  "addAccountNote": {
+    "message": "Gmail 和 Outlook 的密码在 Google 或 Microsoft 自己的页面上输入，Mailmingo 不会看到。邮件从服务商直接传到您的浏览器。"
+  },
+  "ownClient": {
+    "message": "您自己的 OAuth 客户端（高级）"
+  },
+  "ownClientHelp": {
+    "message": "仅在需要通过自己的应用登录时使用。留空表示使用内置客户端。"
+  },
+  "ownClientBuiltIn": {
+    "message": "内置"
+  },
+  "ownClientRedirect": {
+    "message": "两者共用的重定向 URI："
+  },
+  "ownClientGuide": {
+    "message": "如何创建自己的客户端"
   }
 }

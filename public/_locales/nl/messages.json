@@ -21,7 +21,7 @@
     "message": "Beantwoorden"
   },
   "titleSettings": {
-    "message": "Accounts en instellingen"
+    "message": "Instellingen"
   },
   "backToInbox": {
     "message": "Terug naar Postvak IN"
@@ -168,38 +168,14 @@
   "remove": {
     "message": "Verwijderen"
   },
-  "addProvider": {
-    "message": "$PROVIDER$ toevoegen",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Gmail"
-      }
-    }
-  },
   "googleClientId": {
     "message": "Google OAuth-client-ID"
-  },
-  "googleHelp": {
-    "message": "Maak in Google Cloud een OAuth-client van het type “Web application” met de Gmail API ingeschakeld en deze omleidings-URI:"
   },
   "microsoftClientId": {
     "message": "Microsoft-toepassings-ID (client)"
   },
-  "microsoftHelp": {
-    "message": "Voor Outlook.com, Hotmail en Microsoft 365. Registreer in Microsoft Entra een app met het platform “Single-page application”, toegangstokens toegestaan voor de impliciete stroom en deze omleidings-URI:"
-  },
   "noAuthFlow": {
     "message": "Deze browser heeft geen webauthenticatiestroom, dus inloggen bij $PROVIDER$ is hier niet mogelijk.",
-    "placeholders": {
-      "provider": {
-        "content": "$1",
-        "example": "Google"
-      }
-    }
-  },
-  "signInWith": {
-    "message": "Inloggen met $PROVIDER$",
     "placeholders": {
       "provider": {
         "content": "$1",
@@ -215,9 +191,6 @@
         "example": "Google"
       }
     }
-  },
-  "protonSignIn": {
-    "message": "Inloggen bij Proton"
   },
   "protonUsername": {
     "message": "E-mailadres of gebruikersnaam"
@@ -378,5 +351,37 @@
   },
   "errorProtonServer": {
     "message": "Kan de server van Proton niet verifiëren, dus het inloggen is gestopt."
+  },
+  "backToSettings": {
+    "message": "Terug naar instellingen"
+  },
+  "addOnPage": {
+    "message": "Inloggen op de pagina van $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "addInExtension": {
+    "message": "Inloggen in de extensie zelf"
+  },
+  "addAccountNote": {
+    "message": "Voor Gmail en Outlook voer je het wachtwoord in op de pagina van Google of Microsoft en Mailmingo ziet het nooit. E-mail gaat rechtstreeks van de provider naar je browser."
+  },
+  "ownClient": {
+    "message": "Je eigen OAuth-client (geavanceerd)"
+  },
+  "ownClientHelp": {
+    "message": "Alleen nodig om in te loggen via een eigen app. Een leeg veld betekent de ingebouwde client."
+  },
+  "ownClientBuiltIn": {
+    "message": "Ingebouwd"
+  },
+  "ownClientRedirect": {
+    "message": "Omleidings-URI voor beide:"
+  },
+  "ownClientGuide": {
+    "message": "Zo maak je een eigen client"
   }
 }
