@@ -38,7 +38,8 @@ export function Reader({ summary, accountEmail, siteName, onOpenSite, onBack, on
   const [images, setImages] = useState(false);
   useEffect(() => {
     call("message.get", { accountId: summary.accountId, id: summary.id }).then(setMessage, (reason) => setError(errorText(reason)));
-    if (summary.unread) onAct(summary, "read");
+    // Also for a message that is read already: earlier ones in its conversation may not be.
+    onAct(summary, "read");
   }, [summary.accountId, summary.id]);
 
   return (

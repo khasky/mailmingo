@@ -53,6 +53,18 @@ describe("outlook", () => {
     expect(await outlook.listInbox(api, "acc")).toEqual({ messages: [] });
   });
 
+  it("marks earlier messages of the conversation read, and no newer one", async () => {
+    const opened = mock.state.outlook[0] as (typeof mock.state.outlook)[number];
+    const date = Date.parse(opened.receivedDateTime);
+    opened.conversationId = "it's+oc1=";
+    const add = (id: string, offset: number, conversationId = opened.conversationId) => mock.state.outlook.push({ ...opened, id, conversationId, receivedDateTime: new Date(date + offset).toISOString() });
+    for (let i = 1; i <= 5; i++) add(`earlier${i}`, -1000 * i);
+    add("newer", 1000);
+    add("other", -1000, "oc9");
+    expect(await outlook.readEarlier(api, { id: "o1=", threadId: opened.conversationId, date })).toHaveLength(5);
+    expect(mock.state.outlook.filter((message) => !message.isRead).map((message) => message.id)).toEqual(["o1=", "newer", "other"]);
+  });
+
   it("sends a new message and answers through the original", async () => {
     await outlook.send(api, { to: [{ name: "Bob", email: "bob@example.com" }], cc: [], subject: "Hi", text: "Hello" });
     expect(mock.state.outlookSent[0]).toEqual({ message: { subject: "Hi", toRecipients: [{ emailAddress: { address: "bob@example.com", name: "Bob" } }], ccRecipients: [], body: { contentType: "Text", content: "Hello" } } });

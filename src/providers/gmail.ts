@@ -4,7 +4,7 @@
 import { GMAIL_API, INBOX_PAGE_SIZE } from "../shared/config";
 import { AuthRequiredError, fetchFrom, replyError } from "../shared/errors";
 import { base64ToBytes, buildRfc822, decodeEntities, decodeMimeWords, decodeText, parseAddressList, toBase64Url, utf8 } from "../shared/mime";
-import type { Address, InboxPage, MessageAction, MessageFull, MessageSummary, OutgoingMessage } from "../shared/types";
+import type { Address, InboxPage, MessageAction, MessageFull, MessageSummary, OutgoingMessage, ThreadPosition } from "../shared/types";
 
 export type GmailApi = <T = any>(path: string, method?: string, body?: unknown) => Promise<T>;
 
@@ -128,6 +128,14 @@ const LABEL_CHANGES: Record<Exclude<MessageAction, "trash">, { addLabelIds?: str
 export async function act(api: GmailApi, id: string, action: MessageAction): Promise<void> {
   if (action === "trash") await api(`/messages/${id}/trash`, "POST");
   else await api(`/messages/${id}/modify`, "POST", LABEL_CHANGES[action]);
+}
+
+/** Marks the unread messages before this one in its conversation as read and returns their ids. Newer ones stay unread. */
+export async function readEarlier(api: GmailApi, { id, threadId, date }: ThreadPosition): Promise<string[]> {
+  const { messages = [] } = await api<{ messages?: ApiMessage[] }>(`/threads/${threadId}?format=metadata&metadataHeaders=Subject`);
+  const ids = messages.filter(({ labelIds = [], ...message }) => message.id !== id && Number(message.internalDate) <= date && labelIds.includes("UNREAD") && !labelIds.includes("TRASH") && !labelIds.includes("SPAM")).map((message) => message.id);
+  if (ids.length) await api("/messages/batchModify", "POST", { ids, ...LABEL_CHANGES.read });
+  return ids;
 }
 
 export async function send(api: GmailApi, from: string, message: OutgoingMessage): Promise<void> {

@@ -110,13 +110,17 @@ try {
   await site.close();
   await page.bringToFront();
 
-  // --- Read an encrypted Proton message; opening it marks it read ---
+  // --- Read an encrypted Proton message; opening it marks it read, with the earlier mail of its conversation ---
+  const earlier = { ...mock.state.proton[0], ID: "p0", LabelIDs: ["6"], Time: mock.state.proton[0].Time - 60 };
+  mock.state.proton.push(earlier);
   await page.locator(".row", { hasText: "Welcome aboard" }).locator(".row-main").click();
   await page.frameLocator("iframe.body").getByText("Hello from").waitFor();
   check(true, "a Proton message is decrypted and shown");
   await shot("message");
   for (let i = 0; i < 50 && mock.state.proton[0].Unread; i++) await page.waitForTimeout(100);
   check(mock.state.proton[0].Unread === 0, "opening it marks it read on the server");
+  for (let i = 0; i < 50 && earlier.Unread; i++) await page.waitForTimeout(100);
+  check(earlier.Unread === 0, "and the earlier message of its conversation too");
 
   // --- Reply from Proton ---
   await page.getByRole("button", { name: "Reply" }).click();

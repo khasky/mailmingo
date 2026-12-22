@@ -105,6 +105,17 @@ describe("proton mail", () => {
     expect((await proton.listInbox(api, "acc")).messages.map((entry) => entry.id)).toEqual(["p1"]);
   });
 
+  it("marks earlier messages of the conversation read, and no newer or trashed one", async () => {
+    const opened = mock.state.proton[0] as (typeof mock.state.proton)[number];
+    const add = (ID: string, offset: number, LabelIDs = ["0"], ConversationID = "c1") => mock.state.proton.push({ ...opened, ID, ConversationID, LabelIDs, Time: opened.Time + offset });
+    add("earlier", -10);
+    add("newer", 10);
+    add("trashed", -10, ["3"]);
+    add("other", -10, ["0"], "c9");
+    expect(await proton.readEarlier(api, { id: "p1", threadId: "c1", date: opened.Time * 1000 })).toEqual(["earlier"]);
+    expect(mock.state.proton.filter((message) => message.Unread).map((message) => message.ID)).toEqual(["p1", "newer", "trashed", "other"]);
+  });
+
   it("sends to a Proton address and an outside address", async () => {
     const text = "Привет! See the attached plan.";
     await proton.send(api, secret, { to: [{ name: "Friend", email: PROTON_FRIEND }], cc: [{ name: "", email: "out@example.com" }], subject: "Plan", text, inReplyTo: { id: "p1" } });

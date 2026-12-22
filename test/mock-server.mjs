@@ -293,6 +293,8 @@ export async function createMock() {
       state.protonDrafts.push(draft);
       return ok({ Message: { ID: draft.ID } });
     }
+    const conversation = /^\/mail\/v4\/conversations\/([^/]+)$/.exec(path);
+    if (method === "GET" && conversation) return ok({ Conversation: { ID: conversation[1] }, Messages: state.proton.filter((message) => message.ConversationID === conversation[1]) });
     const one = /^\/mail\/v4\/messages\/([^/]+)$/.exec(path);
     if (method === "GET" && one) {
       const message = state.proton.find((entry) => entry.ID === one[1]);
@@ -319,6 +321,12 @@ export async function createMock() {
       const sorted = inbox().sort((a, b) => Number(b.internalDate) - Number(a.internalDate));
       return { status: 200, body: { messages: sorted.slice(start, end).map(({ id, threadId }) => ({ id, threadId })), ...(end < sorted.length ? { nextPageToken: String(end) } : {}) } };
     }
+    const thread = /^\/threads\/([^/]+)$/.exec(path);
+    if (method === "GET" && thread) return { status: 200, body: { id: thread[1], messages: state.gmail.filter((message) => message.threadId === thread[1]) } };
+    if (method === "POST" && path === "/messages/batchModify") {
+      for (const message of state.gmail.filter((entry) => body.ids.includes(entry.id))) message.labelIds = message.labelIds.filter((label) => !(body.removeLabelIds ?? []).includes(label));
+      return { status: 204 };
+    }
     if (method === "POST" && path === "/messages/send") {
       state.gmailSent.push({ raw: Buffer.from(body.raw, "base64url").toString(), threadId: body.threadId });
       return { status: 200, body: { id: "sent1" } };
@@ -344,7 +352,10 @@ export async function createMock() {
     if (path === "/me/mailFolders/inbox/messages") {
       const start = Number(query.get("$skip") ?? 0);
       const end = start + Number(query.get("$top") ?? 10);
-      const sorted = inbox().sort((a, b) => Date.parse(b.receivedDateTime) - Date.parse(a.receivedDateTime));
+      const conversation = /^conversationId eq '(.*)'$/.exec(query.get("$filter") ?? "")?.[1]?.replaceAll("''", "'");
+      const sorted = inbox()
+        .filter((message) => conversation === undefined || message.conversationId === conversation)
+        .sort((a, b) => Date.parse(b.receivedDateTime) - Date.parse(a.receivedDateTime));
       return { status: 200, body: { value: sorted.slice(start, end), ...(end < sorted.length ? { "@odata.nextLink": `https://graph.example/next?$skip=${end}` } : {}) } };
     }
     if (method === "POST" && path === "/me/sendMail") {

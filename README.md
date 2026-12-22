@@ -19,7 +19,7 @@ A free, open source browser extension that puts your Gmail, Outlook and Proton M
 - **Any number of accounts** of each provider, side by side.
 - **Read in place.** Mail HTML runs in a sandboxed frame with scripts off, and remote images stay blocked until you allow them.
 - **Write and reply** in plain text, from any of your accounts. A draft survives the popup closing.
-- **Message actions:** mark read or unread, star, archive, move to trash, open on the provider's site.
+- **Message actions:** mark read or unread, star, archive, move to trash, open on the provider's site. Reading a message also marks the earlier ones in its conversation as read.
 - **Unread count** on the toolbar icon and a notification for new mail, checked every minute.
 - **20 messages at a time:** "Load more" under the last message fetches the next page.
 - **Toolbar popup or side panel**, light, dark or system theme.

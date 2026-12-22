@@ -3,7 +3,7 @@
 // Outlook.com, Hotmail and Microsoft 365 mailboxes through Microsoft Graph.
 import { GRAPH_API, INBOX_PAGE_SIZE } from "../shared/config";
 import { AuthRequiredError, fetchFrom, replyError } from "../shared/errors";
-import type { Address, InboxPage, MessageAction, MessageFull, MessageSummary, OutgoingMessage } from "../shared/types";
+import type { Address, InboxPage, MessageAction, MessageFull, MessageSummary, OutgoingMessage, ThreadPosition } from "../shared/types";
 
 export type OutlookApi = <T = any>(path: string, method?: string, body?: unknown) => Promise<T>;
 
@@ -113,6 +113,18 @@ const CHANGES: Record<Exclude<MessageAction, "archive" | "trash">, object> = {
 export async function act(api: OutlookApi, id: string, action: MessageAction): Promise<void> {
   if (action === "archive" || action === "trash") await api(`${messagePath(id)}/move`, "POST", { destinationId: action === "archive" ? "archive" : "deleteditems" });
   else await api(messagePath(id), "PATCH", CHANGES[action]);
+}
+
+/** Graph accepts four requests at a time per mailbox. */
+const PARALLEL_REQUESTS = 4;
+
+/** Marks the unread messages before this one in its conversation as read and returns their ids. Newer ones stay unread. */
+export async function readEarlier(api: OutlookApi, { id, threadId, date }: ThreadPosition): Promise<string[]> {
+  const filter = encodeURIComponent(`conversationId eq '${threadId.replaceAll("'", "''")}'`);
+  const { value } = await api<{ value: ApiMessage[] }>(`/me/mailFolders/inbox/messages?$filter=${filter}&$select=id,receivedDateTime,isRead&$top=100`);
+  const ids = value.filter((message) => message.id !== id && !message.isRead && Date.parse(message.receivedDateTime) <= date).map((message) => message.id);
+  for (let i = 0; i < ids.length; i += PARALLEL_REQUESTS) await Promise.all(ids.slice(i, i + PARALLEL_REQUESTS).map((earlier) => act(api, earlier, "read")));
+  return ids;
 }
 
 export async function send(api: OutlookApi, message: OutgoingMessage): Promise<void> {

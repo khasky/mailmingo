@@ -34,6 +34,9 @@ export interface MessageSummary {
   webUrl?: string;
 }
 
+/** Where a message stands in its conversation. */
+export type ThreadPosition = Required<Pick<MessageSummary, "id" | "threadId" | "date">>;
+
 export interface MessageFull extends MessageSummary {
   cc: Address[];
   replyTo: Address[];

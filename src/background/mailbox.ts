@@ -12,7 +12,7 @@ import { AuthRequiredError } from "../shared/errors";
 import { t } from "../shared/i18n";
 import { horizon, mergedCount } from "../shared/inbox";
 import type { Handlers } from "../shared/rpc";
-import type { Account, InboxPage, InboxState, MessageAction, MessageSummary } from "../shared/types";
+import type { Account, InboxPage, InboxState, MessageAction, MessageSummary, ThreadPosition } from "../shared/types";
 import { authorize, type OAuthProvider, type OAuthSecret, redirectUrl } from "./oauth";
 import * as store from "./store";
 
@@ -170,12 +170,18 @@ async function saveAccount(account: Account): Promise<void> {
   await store.setAccounts(accounts);
 }
 
+async function readEarlier(account: Account, position: ThreadPosition): Promise<string[]> {
+  if (account.provider === "gmail") return gmail.readEarlier(gmailApi(account), position);
+  if (account.provider === "outlook") return outlook.readEarlier(outlookApi(account), position);
+  return proton.readEarlier((await protonSession(account)).api, position);
+}
+
 /** Mirrors an action in the cached inbox, so the list is right before the next refresh. */
-async function applyToCache(accountId: string, id: string, action: MessageAction): Promise<void> {
+async function applyToCache(accountId: string, id: string, action: MessageAction): Promise<MessageSummary | undefined> {
   const inbox = await store.getInbox();
   const index = inbox.messages.findIndex((message) => message.accountId === accountId && message.id === id);
   const message = inbox.messages[index];
-  if (!message) return;
+  if (!message) return undefined;
   const wasUnread = message.unread;
   if (action === "read") message.unread = false;
   else if (action === "unread") message.unread = true;
@@ -186,6 +192,7 @@ async function applyToCache(accountId: string, id: string, action: MessageAction
   inbox.unread[accountId] = Math.max(0, (inbox.unread[accountId] ?? 0) + stillUnread - (wasUnread ? 1 : 0));
   await store.setInbox(inbox);
   await updateBadge(inbox.unread);
+  return message;
 }
 
 export const handlers: Handlers = {
@@ -301,7 +308,11 @@ export const handlers: Handlers = {
     if (account.provider === "gmail") await gmail.act(gmailApi(account), id, action);
     else if (account.provider === "outlook") await outlook.act(outlookApi(account), id, action);
     else await proton.act((await protonSession(account)).api, id, action);
-    await applyToCache(accountId, id, action);
+    const message = await applyToCache(accountId, id, action);
+    // The provider's site shows a conversation as unread while any message in it is.
+    if (action === "read" && message?.threadId) {
+      for (const earlier of await readEarlier(account, { id, threadId: message.threadId, date: message.date })) await applyToCache(accountId, earlier, "read");
+    }
     return null;
   },
 

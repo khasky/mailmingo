@@ -6,11 +6,11 @@ import { INBOX_PAGE_SIZE } from "../../shared/config";
 // sending. Mail bodies are end-to-end encrypted, so all OpenPGP work happens here.
 import { t } from "../../shared/i18n";
 import { base64ToBytes, bytesToBase64, makeSnippet } from "../../shared/mime";
-import type { Address, InboxPage, MessageAction, MessageFull, MessageSummary, OutgoingMessage, ProtonLogin } from "../../shared/types";
+import type { Address, InboxPage, MessageAction, MessageFull, MessageSummary, OutgoingMessage, ProtonLogin, ThreadPosition } from "../../shared/types";
 import { anonymousApi, createProtonApi, HUMAN_VERIFICATION, type ProtonApi, ProtonError, type ProtonSession } from "./client";
 import { computeKeyPassword, srpProofs } from "./srp";
 
-const LABEL = { inbox: "0", trash: "3", archive: "6", starred: "10" };
+const LABEL = { inbox: "0", trash: "3", spam: "4", archive: "6", starred: "10" };
 const PACKAGE = { internal: 1, cleartext: 4 };
 const RECIPIENT_INTERNAL = 1;
 const TWO_PASSWORD_MODE = 2;
@@ -275,6 +275,14 @@ export async function act(api: ProtonApi, id: string, action: MessageAction): Pr
       await api("PUT", "/mail/v4/messages/label", { LabelID: LABEL.trash, IDs });
       break;
   }
+}
+
+/** Marks the unread messages before this one in its conversation as read and returns their ids. Newer ones stay unread. */
+export async function readEarlier(api: ProtonApi, { id, threadId, date }: ThreadPosition): Promise<string[]> {
+  const { Messages } = await api("GET", `/mail/v4/conversations/${threadId}`);
+  const IDs = (Messages as ApiMessage[]).filter((message) => message.ID !== id && message.Unread === 1 && message.Time * 1000 <= date && !message.LabelIDs.includes(LABEL.trash) && !message.LabelIDs.includes(LABEL.spam)).map((message) => message.ID);
+  if (IDs.length) await api("PUT", "/mail/v4/messages/read", { IDs });
+  return IDs;
 }
 
 /** A recipient and, for a Proton address, the key its copy is encrypted to. */

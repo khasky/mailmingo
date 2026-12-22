@@ -51,6 +51,19 @@ describe("gmail", () => {
     expect(await gmail.listInbox(api, "acc")).toEqual({ messages: [] });
   });
 
+  it("marks earlier messages of the conversation read, and no newer or trashed one", async () => {
+    const opened = mock.state.gmail[0] as (typeof mock.state.gmail)[number];
+    const date = Number(opened.internalDate);
+    const add = (id: string, offset: number, labelIds: string[], threadId = "t1") => mock.state.gmail.push({ ...opened, id, threadId, labelIds, internalDate: String(date + offset) });
+    add("earlier", -1000, ["INBOX", "UNREAD"]);
+    add("archived", -2000, ["UNREAD"]);
+    add("newer", 1000, ["INBOX", "UNREAD"]);
+    add("trashed", -1000, ["TRASH", "UNREAD"]);
+    add("other", -1000, ["INBOX", "UNREAD"], "t9");
+    expect(await gmail.readEarlier(api, { id: "g1", threadId: "t1", date })).toEqual(["earlier", "archived"]);
+    expect(mock.state.gmail.filter((message) => message.labelIds.includes("UNREAD")).map((message) => message.id)).toEqual(["g1", "newer", "trashed", "other"]);
+  });
+
   it("sends a threaded reply", async () => {
     await gmail.send(api, GMAIL_EMAIL, { to: [{ name: "Алиса", email: "alice@example.com" }], cc: [], subject: "Re: Quarterly report", text: "Спасибо!", inReplyTo: { id: "g1", threadId: "t1", messageId: "<g1@example.com>" } });
     const [sent] = mock.state.gmailSent;
