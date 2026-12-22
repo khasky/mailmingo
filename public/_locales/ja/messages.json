@@ -321,5 +321,62 @@
   },
   "errorProtonNoAddress": {
     "message": "この Proton アカウントには有効なアドレスがありません。"
+  },
+  "errorSignInCancelled": {
+    "message": "$PROVIDER$ へのログインがキャンセルされました。",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorSignInPage": {
+    "message": "$PROVIDER$ のログインページを読み込めませんでした。接続を確認して、もう一度お試しください。",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorNetwork": {
+    "message": "$PROVIDER$ に接続できませんでした。インターネット接続を確認してください。",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorTooManyRequests": {
+    "message": "$PROVIDER$ へのリクエストが多すぎます。数分後にもう一度お試しください。",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorUnavailable": {
+    "message": "$PROVIDER$ は一時的に利用できません。しばらくしてからもう一度お試しください。",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorProvider": {
+    "message": "$PROVIDER$ がエラーを返しました: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      },
+      "reason": {
+        "content": "$2"
+      }
+    }
+  },
+  "errorProtonCredentials": {
+    "message": "メールアドレス、パスワード、または 2 要素認証コードが Proton に受け付けられませんでした。"
+  },
+  "errorProtonServer": {
+    "message": "Proton のサーバーを検証できなかったため、ログインを中止しました。"
   }
 }

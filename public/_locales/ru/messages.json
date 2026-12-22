@@ -321,5 +321,62 @@
   },
   "errorProtonNoAddress": {
     "message": "В этом аккаунте Proton нет активного адреса."
+  },
+  "errorSignInCancelled": {
+    "message": "Вход через $PROVIDER$ отменён.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorSignInPage": {
+    "message": "Страница входа $PROVIDER$ не загрузилась. Проверьте соединение и попробуйте снова.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorNetwork": {
+    "message": "Не удалось связаться с $PROVIDER$. Проверьте подключение к интернету.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorTooManyRequests": {
+    "message": "Слишком много запросов к $PROVIDER$. Попробуйте снова через несколько минут.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorUnavailable": {
+    "message": "Сервис $PROVIDER$ временно недоступен. Попробуйте позже.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorProvider": {
+    "message": "Сервис $PROVIDER$ сообщил об ошибке: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      },
+      "reason": {
+        "content": "$2"
+      }
+    }
+  },
+  "errorProtonCredentials": {
+    "message": "Proton не принял адрес почты, пароль или код двухфакторной аутентификации."
+  },
+  "errorProtonServer": {
+    "message": "Не удалось проверить сервер Proton, поэтому вход остановлен."
   }
 }

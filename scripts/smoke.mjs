@@ -65,8 +65,8 @@ try {
   await page.getByLabel("Email or username").fill(PROTON_EMAIL);
   await page.getByLabel("Password", { exact: true }).fill("not the password");
   await page.getByRole("button", { name: "Sign in", exact: true }).click();
-  await page.locator(".notice", { hasText: "Incorrect login credentials" }).waitFor();
-  check(true, "a wrong Proton password shows the server's error");
+  await page.locator(".notice", { hasText: "Proton did not accept the email, password or two-factor code." }).waitFor();
+  check(true, "a wrong Proton password shows an error");
   mock.state.captcha = "required";
   await page.getByLabel("Password", { exact: true }).fill(PROTON_PASSWORD);
   await page.getByRole("button", { name: "Sign in", exact: true }).click();

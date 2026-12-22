@@ -321,5 +321,62 @@
   },
   "errorProtonNoAddress": {
     "message": "Akaun Proton ini tiada alamat aktif."
+  },
+  "errorSignInCancelled": {
+    "message": "Log masuk $PROVIDER$ telah dibatalkan.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorSignInPage": {
+    "message": "Halaman log masuk $PROVIDER$ tidak dimuatkan. Semak sambungan anda dan cuba lagi.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorNetwork": {
+    "message": "Tidak dapat menghubungi $PROVIDER$. Semak sambungan Internet anda.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorTooManyRequests": {
+    "message": "$PROVIDER$ menerima terlalu banyak permintaan. Cuba lagi dalam beberapa minit.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorUnavailable": {
+    "message": "$PROVIDER$ tidak tersedia buat sementara waktu. Cuba lagi kemudian.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorProvider": {
+    "message": "$PROVIDER$ melaporkan ralat: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      },
+      "reason": {
+        "content": "$2"
+      }
+    }
+  },
+  "errorProtonCredentials": {
+    "message": "Proton tidak menerima e-mel, kata laluan atau kod dua faktor itu."
+  },
+  "errorProtonServer": {
+    "message": "Pelayan Proton tidak dapat disahkan, jadi log masuk dihentikan."
   }
 }

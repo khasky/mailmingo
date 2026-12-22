@@ -321,5 +321,62 @@
   },
   "errorProtonNoAddress": {
     "message": "Ši Proton paskyra neturi aktyvaus adreso."
+  },
+  "errorSignInCancelled": {
+    "message": "Prisijungimas per $PROVIDER$ atšauktas.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorSignInPage": {
+    "message": "$PROVIDER$ prisijungimo puslapis neįkeltas. Patikrinkite ryšį ir bandykite dar kartą.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorNetwork": {
+    "message": "Nepavyko susisiekti su $PROVIDER$. Patikrinkite interneto ryšį.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorTooManyRequests": {
+    "message": "$PROVIDER$ gavo per daug užklausų. Bandykite dar kartą po kelių minučių.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorUnavailable": {
+    "message": "$PROVIDER$ laikinai nepasiekiama. Bandykite vėliau.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorProvider": {
+    "message": "$PROVIDER$ pranešė apie klaidą: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      },
+      "reason": {
+        "content": "$2"
+      }
+    }
+  },
+  "errorProtonCredentials": {
+    "message": "Proton nepriėmė el. pašto adreso, slaptažodžio arba dviejų veiksnių kodo."
+  },
+  "errorProtonServer": {
+    "message": "Nepavyko patikrinti Proton serverio, todėl prisijungimas sustabdytas."
   }
 }

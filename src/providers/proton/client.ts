@@ -3,7 +3,8 @@
 // HTTP layer of Proton's private API, the one its own web client talks to.
 // There is no public API: paths and payloads follow the open-source clients.
 import { PROTON_API } from "../../shared/config";
-import { AuthRequiredError } from "../../shared/errors";
+import { AuthRequiredError, fetchFrom, replyError } from "../../shared/errors";
+import { t } from "../../shared/i18n";
 
 export interface ProtonSession {
   uid: string;
@@ -27,6 +28,9 @@ export class ProtonError extends Error {
 /** Proton wants a CAPTCHA solved before it answers. */
 export const HUMAN_VERIFICATION = 9001;
 
+/** A wrong email, password or two-factor code. */
+const WRONG_CREDENTIALS = 8002;
+
 export type ProtonApi = <T = any>(method: string, path: string, body?: unknown, headers?: Record<string, string>) => Promise<T>;
 
 async function request<T>(session: ProtonSession | undefined, method: string, path: string, body?: unknown, auth = true, extraHeaders?: Record<string, string>): Promise<T> {
@@ -39,11 +43,12 @@ async function request<T>(session: ProtonSession | undefined, method: string, pa
   // Cookies stay out: a signed-in mail.proton.me tab must not leak into this session.
   const init: RequestInit = { method, headers, credentials: "omit" };
   if (body !== undefined) init.body = JSON.stringify(body);
-  const response = await fetch(PROTON_API + path, init);
+  const response = await fetchFrom("Proton Mail", PROTON_API + path, init);
   const data = (await response.json().catch(() => null)) as { Code?: number; Error?: string; Details?: Record<string, unknown> } | null;
   // 1001 is the multi-status reply of batch calls such as "mark as read".
   if (response.ok && (data?.Code === 1000 || data?.Code === 1001)) return data as T;
-  throw new ProtonError(data?.Error ?? `Proton API error ${response.status}`, data?.Code ?? 0, response.status, data?.Details);
+  const message = data?.Code === WRONG_CREDENTIALS ? t("errorProtonCredentials") : replyError("Proton Mail", response.status, data?.Error);
+  throw new ProtonError(message, data?.Code ?? 0, response.status, data?.Details);
 }
 
 /** Calls that need no session: the first steps of signing in. */

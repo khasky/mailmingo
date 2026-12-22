@@ -321,5 +321,62 @@
   },
   "errorProtonNoAddress": {
     "message": "Questo account Proton non ha alcun indirizzo attivo."
+  },
+  "errorSignInCancelled": {
+    "message": "Accesso con $PROVIDER$ annullato.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorSignInPage": {
+    "message": "La pagina di accesso di $PROVIDER$ non si è caricata. Controlla la connessione e riprova.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorNetwork": {
+    "message": "Impossibile raggiungere $PROVIDER$. Controlla la connessione a Internet.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorTooManyRequests": {
+    "message": "$PROVIDER$ ha ricevuto troppe richieste. Riprova tra qualche minuto.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorUnavailable": {
+    "message": "$PROVIDER$ non è al momento disponibile. Riprova più tardi.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorProvider": {
+    "message": "$PROVIDER$ ha segnalato un errore: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      },
+      "reason": {
+        "content": "$2"
+      }
+    }
+  },
+  "errorProtonCredentials": {
+    "message": "Proton non ha accettato l'email, la password o il codice a due fattori."
+  },
+  "errorProtonServer": {
+    "message": "Impossibile verificare il server di Proton: l'accesso è stato interrotto."
   }
 }

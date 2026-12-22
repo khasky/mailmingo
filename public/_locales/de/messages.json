@@ -321,5 +321,62 @@
   },
   "errorProtonNoAddress": {
     "message": "Dieses Proton-Konto hat keine aktive Adresse."
+  },
+  "errorSignInCancelled": {
+    "message": "Die Anmeldung bei $PROVIDER$ wurde abgebrochen.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorSignInPage": {
+    "message": "Die Anmeldeseite von $PROVIDER$ wurde nicht geladen. Prüfe deine Verbindung und versuche es erneut.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorNetwork": {
+    "message": "$PROVIDER$ ist nicht erreichbar. Prüfe deine Internetverbindung.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorTooManyRequests": {
+    "message": "$PROVIDER$ hat zu viele Anfragen erhalten. Versuche es in ein paar Minuten erneut.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorUnavailable": {
+    "message": "$PROVIDER$ ist vorübergehend nicht verfügbar. Versuche es später erneut.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorProvider": {
+    "message": "$PROVIDER$ hat einen Fehler gemeldet: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      },
+      "reason": {
+        "content": "$2"
+      }
+    }
+  },
+  "errorProtonCredentials": {
+    "message": "Proton hat die E-Mail-Adresse, das Passwort oder den Zwei-Faktor-Code nicht akzeptiert."
+  },
+  "errorProtonServer": {
+    "message": "Der Server von Proton konnte nicht verifiziert werden, daher wurde die Anmeldung abgebrochen."
   }
 }

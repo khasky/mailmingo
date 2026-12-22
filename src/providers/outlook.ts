@@ -2,7 +2,7 @@
 
 // Outlook.com, Hotmail and Microsoft 365 mailboxes through Microsoft Graph.
 import { GRAPH_API, INBOX_PAGE_SIZE } from "../shared/config";
-import { AuthRequiredError } from "../shared/errors";
+import { AuthRequiredError, fetchFrom, replyError } from "../shared/errors";
 import type { Address, InboxPage, MessageAction, MessageFull, MessageSummary, OutgoingMessage } from "../shared/types";
 
 export type OutlookApi = <T = any>(path: string, method?: string, body?: unknown) => Promise<T>;
@@ -19,11 +19,11 @@ export function createOutlookApi(getToken: () => Promise<string>): OutlookApi {
       },
     };
     if (body !== undefined) init.body = JSON.stringify(body);
-    const response = await fetch(GRAPH_API + path, init);
+    const response = await fetchFrom("Outlook", GRAPH_API + path, init);
     if (response.status === 401) throw new AuthRequiredError();
     // Sending and moving answer with an empty body.
     const data = await response.json().catch(() => null);
-    if (!response.ok) throw new Error(data?.error?.message ?? `Microsoft Graph error ${response.status}`);
+    if (!response.ok) throw new Error(replyError("Outlook", response.status, data?.error?.message));
     return data;
   };
 }

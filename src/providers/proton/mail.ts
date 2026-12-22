@@ -102,7 +102,9 @@ export class HumanVerificationError extends Error {
  */
 export async function login({ username, password, totp }: Omit<ProtonLogin, "remember">, verification?: HumanVerification): Promise<{ secret: ProtonSecret; email: string }> {
   const info = await anonymousApi("POST", "/core/v4/auth/info", { Username: username });
-  const proofs = await srpProofs(password, info);
+  const proofs = await srpProofs(password, info).catch((cause: unknown) => {
+    throw new Error(t("errorProtonServer"), { cause });
+  });
   const auth = await anonymousApi(
     "POST",
     "/core/v4/auth",
@@ -114,7 +116,7 @@ export async function login({ username, password, totp }: Omit<ProtonLogin, "rem
     const methods = Array.isArray(details.HumanVerificationMethods) ? details.HumanVerificationMethods.map(String) : ["captcha"];
     throw new HumanVerificationError({ token: details.HumanVerificationToken, methods });
   });
-  if (auth.ServerProof !== proofs.expectedServerProof) throw new Error("Proton's server failed to prove it knows the password: sign-in aborted.");
+  if (auth.ServerProof !== proofs.expectedServerProof) throw new Error(t("errorProtonServer"));
 
   const session: ProtonSession = { uid: auth.UID, accessToken: auth.AccessToken, refreshToken: auth.RefreshToken };
   const api = createProtonApi(session, async () => {});
@@ -194,7 +196,7 @@ async function unlockAll(secret: ProtonSecret): Promise<Unlocked> {
     }
     if (keys.length) addresses.push({ id: address.id, email: address.email, name: address.name, keys });
   }
-  if (!addresses.length) throw new Error("Could not unlock any Proton address key.");
+  if (!addresses.length) throw new Error(t("errorProtonNoKey"));
   return { addresses, all: addresses.flatMap((address) => address.keys) };
 }
 
@@ -315,7 +317,7 @@ export async function send(api: ProtonApi, secret: ProtonSecret, message: Outgoi
   const keys = await unlock(secret);
   const sender = keys.addresses[0];
   const senderKey = sender?.keys[0];
-  if (!sender || !senderKey) throw new Error("No Proton address to send from.");
+  if (!sender || !senderKey) throw new Error(t("errorProtonNoAddress"));
 
   // 1. Save a draft, encrypted to ourselves.
   const draftBody = await openpgp.encrypt({ message: await openpgp.createMessage({ text: message.text }), encryptionKeys: senderKey.toPublic(), signingKeys: senderKey });

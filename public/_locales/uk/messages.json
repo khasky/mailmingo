@@ -321,5 +321,62 @@
   },
   "errorProtonNoAddress": {
     "message": "У цьому обліковому записі Proton немає активної адреси."
+  },
+  "errorSignInCancelled": {
+    "message": "Вхід через $PROVIDER$ скасовано.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorSignInPage": {
+    "message": "Сторінка входу $PROVIDER$ не завантажилася. Перевірте з'єднання та спробуйте знову.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorNetwork": {
+    "message": "Не вдалося зв'язатися з $PROVIDER$. Перевірте підключення до інтернету.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorTooManyRequests": {
+    "message": "Забагато запитів до $PROVIDER$. Спробуйте знову за кілька хвилин.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorUnavailable": {
+    "message": "Сервіс $PROVIDER$ тимчасово недоступний. Спробуйте пізніше.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorProvider": {
+    "message": "Сервіс $PROVIDER$ повідомив про помилку: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      },
+      "reason": {
+        "content": "$2"
+      }
+    }
+  },
+  "errorProtonCredentials": {
+    "message": "Proton не прийняв адресу пошти, пароль або код двоетапної перевірки."
+  },
+  "errorProtonServer": {
+    "message": "Не вдалося перевірити сервер Proton, тому вхід зупинено."
   }
 }

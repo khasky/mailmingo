@@ -33,7 +33,7 @@ describe("proton sign-in", () => {
 
   it("is refused with a wrong password", async () => {
     const sessions = mock.state.protonSessions.size;
-    await expect(proton.login({ username: PROTON_EMAIL, password: "wrong password" })).rejects.toThrow(/Incorrect login credentials/);
+    await expect(proton.login({ username: PROTON_EMAIL, password: "wrong password" })).rejects.toThrow("Proton did not accept the email, password or two-factor code.");
     expect(mock.state.protonSessions.size).toBe(sessions);
   });
 });

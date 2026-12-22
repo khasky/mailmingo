@@ -321,5 +321,62 @@
   },
   "errorProtonNoAddress": {
     "message": "이 Proton 계정에는 활성 주소가 없습니다."
+  },
+  "errorSignInCancelled": {
+    "message": "$PROVIDER$ 로그인이 취소되었습니다.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorSignInPage": {
+    "message": "$PROVIDER$ 로그인 페이지를 불러오지 못했습니다. 연결을 확인하고 다시 시도하세요.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorNetwork": {
+    "message": "$PROVIDER$에 연결하지 못했습니다. 인터넷 연결을 확인하세요.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorTooManyRequests": {
+    "message": "$PROVIDER$에 요청이 너무 많습니다. 몇 분 후에 다시 시도하세요.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorUnavailable": {
+    "message": "$PROVIDER$을(를) 일시적으로 사용할 수 없습니다. 나중에 다시 시도하세요.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorProvider": {
+    "message": "$PROVIDER$에서 오류를 보고했습니다: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      },
+      "reason": {
+        "content": "$2"
+      }
+    }
+  },
+  "errorProtonCredentials": {
+    "message": "Proton에서 이메일, 비밀번호 또는 2단계 인증 코드를 승인하지 않았습니다."
+  },
+  "errorProtonServer": {
+    "message": "Proton 서버를 확인할 수 없어 로그인을 중단했습니다."
   }
 }

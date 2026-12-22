@@ -321,5 +321,62 @@
   },
   "errorProtonNoAddress": {
     "message": "Ce compte Proton n'a aucune adresse active."
+  },
+  "errorSignInCancelled": {
+    "message": "La connexion avec $PROVIDER$ a été annulée.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorSignInPage": {
+    "message": "La page de connexion de $PROVIDER$ ne s'est pas chargée. Vérifiez votre connexion et réessayez.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorNetwork": {
+    "message": "Impossible de joindre $PROVIDER$. Vérifiez votre connexion Internet.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorTooManyRequests": {
+    "message": "$PROVIDER$ a reçu trop de requêtes. Réessayez dans quelques minutes.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorUnavailable": {
+    "message": "$PROVIDER$ est temporairement indisponible. Réessayez plus tard.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorProvider": {
+    "message": "$PROVIDER$ a signalé une erreur : $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      },
+      "reason": {
+        "content": "$2"
+      }
+    }
+  },
+  "errorProtonCredentials": {
+    "message": "Proton n'a pas accepté l'adresse e-mail, le mot de passe ou le code à deux facteurs."
+  },
+  "errorProtonServer": {
+    "message": "Impossible de vérifier le serveur de Proton : la connexion a été interrompue."
   }
 }

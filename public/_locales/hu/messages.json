@@ -321,5 +321,62 @@
   },
   "errorProtonNoAddress": {
     "message": "Ennek a Proton-fióknak nincs aktív címe."
+  },
+  "errorSignInCancelled": {
+    "message": "A $PROVIDER$-bejelentkezés megszakítva.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorSignInPage": {
+    "message": "A $PROVIDER$ bejelentkezési oldala nem töltődött be. Ellenőrizze a kapcsolatot, és próbálja újra.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorNetwork": {
+    "message": "A $PROVIDER$ nem érhető el. Ellenőrizze az internetkapcsolatot.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorTooManyRequests": {
+    "message": "A $PROVIDER$ túl sok kérést kapott. Próbálja újra néhány perc múlva.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorUnavailable": {
+    "message": "A $PROVIDER$ átmenetileg nem érhető el. Próbálja újra később.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorProvider": {
+    "message": "A $PROVIDER$ hibát jelzett: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      },
+      "reason": {
+        "content": "$2"
+      }
+    }
+  },
+  "errorProtonCredentials": {
+    "message": "A Proton nem fogadta el az e-mail-címet, a jelszót vagy a kétlépcsős hitelesítés kódját."
+  },
+  "errorProtonServer": {
+    "message": "A Proton kiszolgálóját nem sikerült ellenőrizni, ezért a bejelentkezés leállt."
   }
 }

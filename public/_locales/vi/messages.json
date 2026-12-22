@@ -321,5 +321,62 @@
   },
   "errorProtonNoAddress": {
     "message": "Tài khoản Proton này không có địa chỉ nào đang hoạt động."
+  },
+  "errorSignInCancelled": {
+    "message": "Đã hủy đăng nhập bằng $PROVIDER$.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorSignInPage": {
+    "message": "Trang đăng nhập của $PROVIDER$ không tải được. Hãy kiểm tra kết nối rồi thử lại.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorNetwork": {
+    "message": "Không thể kết nối với $PROVIDER$. Hãy kiểm tra kết nối Internet.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorTooManyRequests": {
+    "message": "$PROVIDER$ nhận được quá nhiều yêu cầu. Hãy thử lại sau vài phút.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorUnavailable": {
+    "message": "$PROVIDER$ tạm thời không khả dụng. Hãy thử lại sau.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorProvider": {
+    "message": "$PROVIDER$ báo lỗi: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      },
+      "reason": {
+        "content": "$2"
+      }
+    }
+  },
+  "errorProtonCredentials": {
+    "message": "Proton không chấp nhận email, mật khẩu hoặc mã xác thực hai yếu tố."
+  },
+  "errorProtonServer": {
+    "message": "Không thể xác minh máy chủ của Proton nên đã dừng đăng nhập."
   }
 }

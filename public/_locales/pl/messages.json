@@ -321,5 +321,62 @@
   },
   "errorProtonNoAddress": {
     "message": "To konto Proton nie ma aktywnego adresu."
+  },
+  "errorSignInCancelled": {
+    "message": "Logowanie przez $PROVIDER$ zostało anulowane.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorSignInPage": {
+    "message": "Strona logowania $PROVIDER$ nie została wczytana. Sprawdź połączenie i spróbuj ponownie.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorNetwork": {
+    "message": "Nie udało się połączyć z $PROVIDER$. Sprawdź połączenie z internetem.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorTooManyRequests": {
+    "message": "Do $PROVIDER$ wysłano zbyt wiele żądań. Spróbuj ponownie za kilka minut.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorUnavailable": {
+    "message": "Usługa $PROVIDER$ jest chwilowo niedostępna. Spróbuj ponownie później.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorProvider": {
+    "message": "Usługa $PROVIDER$ zgłosiła błąd: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      },
+      "reason": {
+        "content": "$2"
+      }
+    }
+  },
+  "errorProtonCredentials": {
+    "message": "Proton nie przyjął adresu e-mail, hasła lub kodu weryfikacji dwuetapowej."
+  },
+  "errorProtonServer": {
+    "message": "Nie udało się zweryfikować serwera Proton, dlatego logowanie zostało przerwane."
   }
 }

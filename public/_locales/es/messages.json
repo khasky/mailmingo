@@ -321,5 +321,62 @@
   },
   "errorProtonNoAddress": {
     "message": "Esta cuenta de Proton no tiene ninguna dirección activa."
+  },
+  "errorSignInCancelled": {
+    "message": "Se ha cancelado el inicio de sesión con $PROVIDER$.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorSignInPage": {
+    "message": "No se ha cargado la página de inicio de sesión de $PROVIDER$. Comprueba la conexión y vuelve a intentarlo.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorNetwork": {
+    "message": "No se ha podido conectar con $PROVIDER$. Comprueba tu conexión a Internet.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorTooManyRequests": {
+    "message": "$PROVIDER$ ha recibido demasiadas solicitudes. Vuelve a intentarlo en unos minutos.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorUnavailable": {
+    "message": "$PROVIDER$ no está disponible temporalmente. Vuelve a intentarlo más tarde.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorProvider": {
+    "message": "$PROVIDER$ ha devuelto un error: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      },
+      "reason": {
+        "content": "$2"
+      }
+    }
+  },
+  "errorProtonCredentials": {
+    "message": "Proton no ha aceptado el correo, la contraseña o el código de dos factores."
+  },
+  "errorProtonServer": {
+    "message": "No se ha podido verificar el servidor de Proton, por lo que se ha detenido el inicio de sesión."
   }
 }

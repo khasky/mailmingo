@@ -321,5 +321,62 @@
   },
   "errorProtonNoAddress": {
     "message": "此 Proton 账号没有有效的地址。"
+  },
+  "errorSignInCancelled": {
+    "message": "已取消 $PROVIDER$ 登录。",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorSignInPage": {
+    "message": "$PROVIDER$ 登录页面未能加载。请检查网络连接后重试。",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorNetwork": {
+    "message": "无法连接到 $PROVIDER$。请检查互联网连接。",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorTooManyRequests": {
+    "message": "发送到 $PROVIDER$ 的请求过多。请过几分钟再试。",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorUnavailable": {
+    "message": "$PROVIDER$ 暂时不可用。请稍后再试。",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorProvider": {
+    "message": "$PROVIDER$ 报告了错误：$REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      },
+      "reason": {
+        "content": "$2"
+      }
+    }
+  },
+  "errorProtonCredentials": {
+    "message": "Proton 未接受邮箱地址、密码或双重验证码。"
+  },
+  "errorProtonServer": {
+    "message": "无法验证 Proton 的服务器，因此已停止登录。"
   }
 }

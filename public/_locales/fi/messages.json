@@ -321,5 +321,62 @@
   },
   "errorProtonNoAddress": {
     "message": "Tällä Proton-tilillä ei ole aktiivista osoitetta."
+  },
+  "errorSignInCancelled": {
+    "message": "$PROVIDER$-kirjautuminen peruutettiin.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorSignInPage": {
+    "message": "$PROVIDER$-kirjautumissivu ei latautunut. Tarkista yhteys ja yritä uudelleen.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorNetwork": {
+    "message": "Palveluun $PROVIDER$ ei saatu yhteyttä. Tarkista internetyhteytesi.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorTooManyRequests": {
+    "message": "$PROVIDER$ sai liian monta pyyntöä. Yritä uudelleen muutaman minuutin kuluttua.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorUnavailable": {
+    "message": "$PROVIDER$ ei ole tilapäisesti käytettävissä. Yritä myöhemmin uudelleen.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorProvider": {
+    "message": "$PROVIDER$ ilmoitti virheestä: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      },
+      "reason": {
+        "content": "$2"
+      }
+    }
+  },
+  "errorProtonCredentials": {
+    "message": "Proton ei hyväksynyt sähköpostiosoitetta, salasanaa tai kaksivaiheisen todennuksen koodia."
+  },
+  "errorProtonServer": {
+    "message": "Protonin palvelinta ei voitu varmentaa, joten kirjautuminen keskeytettiin."
   }
 }

@@ -10,7 +10,7 @@ The interface follows the browser's language. Every string lives in `public/_loc
 
 `t(key, substitutions)` from `src/shared/i18n.ts` wraps `browser.i18n.getMessage`. The key type comes from the English file, so a key that does not exist fails the type check. Outside an extension, which means under Vitest, `t` answers from the English file; the build drops that fallback from the bundles.
 
-Not translated: the product name, provider names, and error text that a provider's API returns.
+Not translated: the product name, provider names, and the reason a provider's API gives for an error. That reason is shown inside a translated message (`errorProvider`, `errorSignInFailed`), while the common failures (sign-in cancelled, no connection, too many requests, service unavailable, wrong Proton credentials) have messages of their own and never show the browser's or the provider's text.
 
 ## Add or change a string
 

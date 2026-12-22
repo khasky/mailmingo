@@ -321,5 +321,62 @@
   },
   "errorProtonNoAddress": {
     "message": "Dit Proton-account heeft geen actief adres."
+  },
+  "errorSignInCancelled": {
+    "message": "Het inloggen bij $PROVIDER$ is geannuleerd.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorSignInPage": {
+    "message": "De inlogpagina van $PROVIDER$ is niet geladen. Controleer je verbinding en probeer het opnieuw.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorNetwork": {
+    "message": "Kan $PROVIDER$ niet bereiken. Controleer je internetverbinding.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorTooManyRequests": {
+    "message": "$PROVIDER$ heeft te veel verzoeken ontvangen. Probeer het over een paar minuten opnieuw.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorUnavailable": {
+    "message": "$PROVIDER$ is tijdelijk niet beschikbaar. Probeer het later opnieuw.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorProvider": {
+    "message": "$PROVIDER$ meldde een fout: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      },
+      "reason": {
+        "content": "$2"
+      }
+    }
+  },
+  "errorProtonCredentials": {
+    "message": "Proton heeft het e-mailadres, het wachtwoord of de tweestapscode niet geaccepteerd."
+  },
+  "errorProtonServer": {
+    "message": "Kan de server van Proton niet verifiëren, dus het inloggen is gestopt."
   }
 }

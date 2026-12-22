@@ -321,5 +321,62 @@
   },
   "errorProtonNoAddress": {
     "message": "這個 Proton 帳戶沒有有效的地址。"
+  },
+  "errorSignInCancelled": {
+    "message": "已取消 $PROVIDER$ 登入。",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorSignInPage": {
+    "message": "$PROVIDER$ 登入頁面未能載入。請檢查網路連線後再試一次。",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorNetwork": {
+    "message": "無法連線到 $PROVIDER$。請檢查網際網路連線。",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorTooManyRequests": {
+    "message": "傳送到 $PROVIDER$ 的要求過多。請過幾分鐘再試。",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorUnavailable": {
+    "message": "$PROVIDER$ 暫時無法使用。請稍後再試。",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorProvider": {
+    "message": "$PROVIDER$ 回報錯誤：$REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      },
+      "reason": {
+        "content": "$2"
+      }
+    }
+  },
+  "errorProtonCredentials": {
+    "message": "Proton 未接受電子郵件地址、密碼或雙重驗證碼。"
+  },
+  "errorProtonServer": {
+    "message": "無法驗證 Proton 的伺服器，因此已停止登入。"
   }
 }

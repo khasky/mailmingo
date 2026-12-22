@@ -321,5 +321,62 @@
   },
   "errorProtonNoAddress": {
     "message": "এই Proton অ্যাকাউন্টে কোনো সক্রিয় ঠিকানা নেই।"
+  },
+  "errorSignInCancelled": {
+    "message": "$PROVIDER$ সাইন-ইন বাতিল করা হয়েছে।",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorSignInPage": {
+    "message": "$PROVIDER$-এর সাইন-ইন পৃষ্ঠা লোড হয়নি। সংযোগ দেখে আবার চেষ্টা করুন।",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorNetwork": {
+    "message": "$PROVIDER$-এর সঙ্গে সংযোগ করা যায়নি। আপনার ইন্টারনেট সংযোগ দেখুন।",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorTooManyRequests": {
+    "message": "$PROVIDER$-এ খুব বেশি অনুরোধ গেছে। কয়েক মিনিট পরে আবার চেষ্টা করুন।",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorUnavailable": {
+    "message": "$PROVIDER$ সাময়িকভাবে অনুপলব্ধ। পরে আবার চেষ্টা করুন।",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorProvider": {
+    "message": "$PROVIDER$ একটি ত্রুটি জানিয়েছে: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      },
+      "reason": {
+        "content": "$2"
+      }
+    }
+  },
+  "errorProtonCredentials": {
+    "message": "Proton ইমেল, পাসওয়ার্ড বা টু-ফ্যাক্টর কোড গ্রহণ করেনি।"
+  },
+  "errorProtonServer": {
+    "message": "Proton-এর সার্ভার যাচাই করা যায়নি, তাই সাইন-ইন থামানো হয়েছে।"
   }
 }

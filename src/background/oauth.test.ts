@@ -73,7 +73,7 @@ describe("sign-in window size", () => {
 
   it("stops watching when the sign-in is cancelled", async () => {
     launchWebAuthFlow.mockRejectedValue(new Error("The user did not approve access."));
-    await expect(authorize("google", "client-id", { interactive: true })).rejects.toThrow("did not approve");
+    await expect(authorize("google", "client-id", { interactive: true })).rejects.toThrow("Google sign-in was cancelled.");
     expect(listeners.size).toBe(0);
   });
 
@@ -82,5 +82,26 @@ describe("sign-in window size", () => {
     expect((await signIn([{ id: 7, type: "popup", width: 620, height: 215 }])).accessToken).toBe("token");
     Object.assign(fakeBrowser, { windows: undefined });
     expect((await signIn([])).accessToken).toBe("token");
+  });
+});
+
+describe("sign-in errors", () => {
+  const failure = async (reason: string) => {
+    launchWebAuthFlow.mockRejectedValue(new Error(reason));
+    return authorize("google", "client-id", { interactive: true }).catch((error: Error) => error.message);
+  };
+
+  it.each([
+    ["The user did not approve access.", "Google sign-in was cancelled."],
+    ["User cancelled or denied access.", "Google sign-in was cancelled."],
+    ["Authorization page could not be loaded.", "The Google sign-in page did not load. Check your connection and try again."],
+    ["Something new.", "Google sign-in failed: Something new."],
+  ])("replaces the browser's own text: %s", async (reason, shown) => {
+    expect(await failure(reason)).toBe(shown);
+  });
+
+  it("reports a refusal on the consent page as a cancelled sign-in", async () => {
+    launchWebAuthFlow.mockResolvedValue(`${REDIRECT}#error=access_denied`);
+    await expect(authorize("microsoft", "client-id", { interactive: true })).rejects.toThrow("Microsoft sign-in was cancelled.");
   });
 });

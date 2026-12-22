@@ -321,5 +321,62 @@
   },
   "errorProtonNoAddress": {
     "message": "Esta conta Proton não tem nenhum endereço ativo."
+  },
+  "errorSignInCancelled": {
+    "message": "O login com $PROVIDER$ foi cancelado.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorSignInPage": {
+    "message": "A página de login de $PROVIDER$ não carregou. Verifique sua conexão e tente novamente.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorNetwork": {
+    "message": "Não foi possível acessar $PROVIDER$. Verifique sua conexão com a internet.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorTooManyRequests": {
+    "message": "$PROVIDER$ recebeu solicitações demais. Tente novamente em alguns minutos.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorUnavailable": {
+    "message": "$PROVIDER$ está temporariamente indisponível. Tente novamente mais tarde.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorProvider": {
+    "message": "$PROVIDER$ informou um erro: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      },
+      "reason": {
+        "content": "$2"
+      }
+    }
+  },
+  "errorProtonCredentials": {
+    "message": "O Proton não aceitou o e-mail, a senha ou o código de dois fatores."
+  },
+  "errorProtonServer": {
+    "message": "Não foi possível verificar o servidor do Proton, então o login foi interrompido."
   }
 }

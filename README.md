@@ -86,12 +86,12 @@ IMAP and SMTP need raw TCP connections, which no browser gives to an extension. 
 
 ### Browsers
 
-| Browser | Gmail and Outlook | Proton Mail | Tested |
-| --- | --- | --- | --- |
-| Chrome, Edge, Brave and other Chromium browsers | yes | yes | Chromium, by the end-to-end check; the Edge build is only built |
-| Firefox | yes, after adding its redirect URI | yes | only built |
-| Thunderbird | yes, after adding its redirect URI | yes | not covered by the automated tests |
-| Safari | no | yes | only built |
+| Browser | Gmail and Outlook | Proton Mail |
+| --- | --- | --- |
+| Chrome, Edge, Brave and other Chromium browsers | yes | yes |
+| Firefox | yes, after adding its redirect URI | yes |
+| Thunderbird | yes, after adding its redirect URI | yes |
+| Safari | no | yes |
 
 - Gmail and Outlook sign in through the browser's web auth flow (`identity.launchWebAuthFlow`). Safari has none, so only Proton works there.
 - With an OAuth client of your own, register the redirect URI of every browser you use: it differs between Chrome, Edge, Firefox and an unpacked build. The settings page shows the current one.

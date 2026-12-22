@@ -402,5 +402,77 @@
   "errorProtonNoAddress": {
     "message": "This Proton account has no active address.",
     "description": "Proton sign-in error."
+  },
+  "errorSignInCancelled": {
+    "message": "$PROVIDER$ sign-in was cancelled.",
+    "description": "Shown when the user closes the provider's sign-in window or refuses access.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "errorSignInPage": {
+    "message": "The $PROVIDER$ sign-in page did not load. Check your connection and try again.",
+    "description": "Error when the provider's sign-in page could not be opened.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "errorNetwork": {
+    "message": "Could not reach $PROVIDER$. Check your internet connection.",
+    "description": "Error when a request to the mail provider did not go through, usually because the device is offline.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "errorTooManyRequests": {
+    "message": "$PROVIDER$ received too many requests. Try again in a few minutes.",
+    "description": "Error when the mail provider limits the number of requests.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "errorUnavailable": {
+    "message": "$PROVIDER$ is temporarily unavailable. Try again later.",
+    "description": "Error when the mail provider's server fails.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Gmail"
+      }
+    }
+  },
+  "errorProvider": {
+    "message": "$PROVIDER$ reported an error: $REASON$",
+    "description": "Any other error from the mail provider; the reason is the provider's own text and may be in English.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Gmail"
+      },
+      "reason": {
+        "content": "$2",
+        "example": "Invalid label"
+      }
+    }
+  },
+  "errorProtonCredentials": {
+    "message": "Proton did not accept the email, password or two-factor code.",
+    "description": "Proton sign-in error. Proton does not say which of the three was wrong."
+  },
+  "errorProtonServer": {
+    "message": "Could not verify Proton's server, so the sign-in was stopped.",
+    "description": "Proton sign-in error: the server did not prove its identity, or its sign-in data was invalid."
   }
 }

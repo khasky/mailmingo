@@ -321,5 +321,62 @@
   },
   "errorProtonNoAddress": {
     "message": "Det här Proton-kontot har ingen aktiv adress."
+  },
+  "errorSignInCancelled": {
+    "message": "Inloggningen med $PROVIDER$ avbröts.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorSignInPage": {
+    "message": "Inloggningssidan för $PROVIDER$ lästes inte in. Kontrollera anslutningen och försök igen.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorNetwork": {
+    "message": "Det gick inte att nå $PROVIDER$. Kontrollera internetanslutningen.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorTooManyRequests": {
+    "message": "$PROVIDER$ har fått för många förfrågningar. Försök igen om några minuter.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorUnavailable": {
+    "message": "$PROVIDER$ är tillfälligt otillgängligt. Försök igen senare.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorProvider": {
+    "message": "$PROVIDER$ rapporterade ett fel: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      },
+      "reason": {
+        "content": "$2"
+      }
+    }
+  },
+  "errorProtonCredentials": {
+    "message": "Proton godtog inte e-postadressen, lösenordet eller tvåfaktorskoden."
+  },
+  "errorProtonServer": {
+    "message": "Det gick inte att verifiera Protons server, så inloggningen stoppades."
   }
 }

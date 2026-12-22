@@ -321,5 +321,62 @@
   },
   "errorProtonNoAddress": {
     "message": "บัญชี Proton นี้ไม่มีที่อยู่ที่ใช้งานอยู่"
+  },
+  "errorSignInCancelled": {
+    "message": "ยกเลิกการลงชื่อเข้าใช้ด้วย $PROVIDER$ แล้ว",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorSignInPage": {
+    "message": "หน้าลงชื่อเข้าใช้ของ $PROVIDER$ ไม่โหลด โปรดตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorNetwork": {
+    "message": "เชื่อมต่อกับ $PROVIDER$ ไม่ได้ โปรดตรวจสอบการเชื่อมต่ออินเทอร์เน็ต",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorTooManyRequests": {
+    "message": "$PROVIDER$ ได้รับคำขอมากเกินไป โปรดลองอีกครั้งในอีกไม่กี่นาที",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorUnavailable": {
+    "message": "$PROVIDER$ ไม่พร้อมใช้งานชั่วคราว โปรดลองอีกครั้งภายหลัง",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorProvider": {
+    "message": "$PROVIDER$ แจ้งข้อผิดพลาด: $REASON$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      },
+      "reason": {
+        "content": "$2"
+      }
+    }
+  },
+  "errorProtonCredentials": {
+    "message": "Proton ไม่ยอมรับอีเมล รหัสผ่าน หรือรหัสยืนยันแบบสองขั้นตอน"
+  },
+  "errorProtonServer": {
+    "message": "ตรวจสอบเซิร์ฟเวอร์ของ Proton ไม่ได้ จึงหยุดการลงชื่อเข้าใช้"
   }
 }

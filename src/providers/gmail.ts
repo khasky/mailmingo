@@ -2,7 +2,7 @@
 
 // Gmail through its official REST API.
 import { GMAIL_API, INBOX_PAGE_SIZE } from "../shared/config";
-import { AuthRequiredError } from "../shared/errors";
+import { AuthRequiredError, fetchFrom, replyError } from "../shared/errors";
 import { base64ToBytes, buildRfc822, decodeEntities, decodeMimeWords, decodeText, parseAddressList, toBase64Url, utf8 } from "../shared/mime";
 import type { Address, InboxPage, MessageAction, MessageFull, MessageSummary, OutgoingMessage } from "../shared/types";
 
@@ -12,10 +12,10 @@ export function createGmailApi(getToken: () => Promise<string>): GmailApi {
   return async (path, method = "GET", body) => {
     const init: RequestInit = { method, headers: { Authorization: `Bearer ${await getToken()}`, ...(body === undefined ? {} : { "Content-Type": "application/json" }) } };
     if (body !== undefined) init.body = JSON.stringify(body);
-    const response = await fetch(GMAIL_API + path, init);
+    const response = await fetchFrom("Gmail", GMAIL_API + path, init);
     if (response.status === 401) throw new AuthRequiredError();
     const data = await response.json().catch(() => null);
-    if (!response.ok) throw new Error(data?.error?.message ?? `Gmail API error ${response.status}`);
+    if (!response.ok) throw new Error(replyError("Gmail", response.status, data?.error?.message));
     return data;
   };
 }

@@ -56,6 +56,13 @@ function growAuthWindow(): () => void {
   return () => windows.onCreated.removeListener(onCreated);
 }
 
+/** The browser words these failures in English and gives no code: Chromium "The user did not approve access.", Firefox "User cancelled or denied access.". */
+function launchError(name: string, reason: string): string {
+  if (/did not approve|cancell?ed|denied/i.test(reason)) return t("errorSignInCancelled", name);
+  if (/could not be loaded/i.test(reason)) return t("errorSignInPage", name);
+  return t("errorSignInFailed", [name, reason]);
+}
+
 /**
  * Gets an access token through the browser's web auth flow. The implicit flow
  * issues no refresh token, so a token is renewed by running the flow again
@@ -80,9 +87,15 @@ export async function authorize(provider: OAuthProvider, clientId: string, optio
   }).toString();
 
   const stopGrowing = options.interactive ? growAuthWindow() : () => {};
-  const finalUrl = await browser.identity.launchWebAuthFlow({ url: url.toString(), interactive: options.interactive }).finally(stopGrowing);
+  const finalUrl = await browser.identity
+    .launchWebAuthFlow({ url: url.toString(), interactive: options.interactive })
+    .catch((cause: unknown) => {
+      throw new Error(launchError(name, cause instanceof Error ? cause.message : String(cause)), { cause });
+    })
+    .finally(stopGrowing);
   const params = new URLSearchParams(new URL(finalUrl ?? "").hash.slice(1));
   const accessToken = params.get("access_token");
+  if (params.get("error") === "access_denied") throw new Error(t("errorSignInCancelled", name));
   if (params.get("state") !== state || !accessToken) throw new Error(t("errorSignInFailed", [name, params.get("error_description") ?? params.get("error") ?? t("errorNoToken")]));
   return { accessToken, expiresAt: Date.now() + Number(params.get("expires_in") ?? 3600) * 1000 };
 }
