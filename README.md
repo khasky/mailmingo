@@ -108,7 +108,7 @@ Press "Add an account" in the empty inbox or in the settings (the sliders icon) 
 
 ### Gmail
 
-The store and release builds come with a built-in client ID: choose Gmail and sign in on Google's page. Until Google verifies the Mailmingo app, that client signs in only the test users on its list. Everyone else, and any build from source, needs an OAuth client of their own:
+The store and release builds come with a built-in client ID: choose Gmail and sign in on Google's page. Until Google verifies the Mailmingo app, Google first shows a "Google hasn't verified this app" page, which you can pass, and lets in at most 100 accounts in total. To use an OAuth client of your own, or in a build from source:
 
 1. In [Google Cloud Console](https://console.cloud.google.com/) create a project and enable the Gmail API.
 2. Configure the OAuth consent screen and add your Google accounts as test users.

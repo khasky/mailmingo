@@ -73,8 +73,8 @@ The settings page of the installed extension shows the exact address. The store 
 
 ### Provider approval
 
-- **Google:** `gmail.modify` is a restricted scope. Until the OAuth app is verified by Google, which for a restricted scope includes a security assessment, the default client ID signs in only the test users listed on its consent screen. Everyone else can still use their own client ID in the settings.
-- **Microsoft:** the Graph permissions in use need no admin consent for personal accounts. Publisher verification removes the "unverified" label on the consent screen.
+- **Google:** `gmail.modify` is a restricted scope. Until Google verifies the OAuth app's data access, sign-in with the default client ID shows an "unverified app" page first and is limited to 100 accounts over the lifetime of the project. After that, people need their own client ID in the settings. Google may also ask for a yearly security assessment.
+- **Microsoft:** the Graph permissions in use need no admin consent for personal accounts. Publisher verification removes the "unverified" label on the consent screen; it needs a verified Microsoft partner account. The publisher domain is confirmed by `/.well-known/microsoft-identity-association.json` on mailmingo.org.
 - **Proton:** the extension uses the API of Proton's web app, which Proton does not offer to third parties. The listing and the settings page say so.
 
 ### Not in the repository
