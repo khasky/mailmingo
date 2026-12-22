@@ -9,6 +9,7 @@
     "chrome-extension",
     "firefox-addon",
     "edge-extension",
+    "thunderbird-addon",
     "safari-extension",
     "webextension",
     "email",

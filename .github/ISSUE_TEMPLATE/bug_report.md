@@ -34,7 +34,7 @@ labels: ["bug"]
 
 ## Environment
 
-- **Browser & version:** <!-- e.g. Chrome 140, Firefox 140 -->
+- **Browser & version:** <!-- e.g. Chrome 140, Firefox 140, Thunderbird 140 -->
 - **Extension version:** <!-- chrome://extensions → Mailmingo -->
 - **OS:** <!-- e.g. Windows 11, macOS 14 -->
 - **Accounts connected:** <!-- e.g. 2 Gmail, 1 Proton -->

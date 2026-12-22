@@ -26,7 +26,7 @@ A free, open source browser extension that puts your Gmail, Outlook and Proton M
 - **26 interface languages**, following the language of the browser; see [docs/localization.md](docs/localization.md).
 - **No server of its own.** The extension talks to the mail providers directly; nothing passes through a Mailmingo backend, because there is none.
 
-Mailmingo is at an early stage: it is not in the browser stores yet, and you connect Gmail and Outlook with an OAuth client of your own.
+Mailmingo is at an early stage. It is published for [Chrome](https://chromewebstore.google.com/detail/mailmingo/bilhmihhmbbbdhdobidgbhijijnppgbn), [Edge](https://microsoftedge.microsoft.com/addons/detail/mailmingo/ecgneonmbalokiohhggeffbibmfmjmnm) and [Thunderbird](https://addons.thunderbird.net/thunderbird/addon/mailmingo/); the Firefox and Opera listings are in review.
 
 ## Screenshots
 
@@ -59,7 +59,13 @@ IMAP and SMTP need raw TCP connections, which no browser gives to an extension. 
 
 ### From the stores
 
-Not published yet.
+| Store | Covers |
+| --- | --- |
+| [Chrome Web Store](https://chromewebstore.google.com/detail/mailmingo/bilhmihhmbbbdhdobidgbhijijnppgbn) | Chrome, Brave, Opera, Vivaldi, Arc and other Chromium browsers |
+| [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/mailmingo/ecgneonmbalokiohhggeffbibmfmjmnm) | Microsoft Edge |
+| [Thunderbird Add-ons](https://addons.thunderbird.net/thunderbird/addon/mailmingo/) | Thunderbird 140 or later |
+| Firefox Add-ons | In review; until then, [load it by hand](#load-it-unpacked) |
+| Opera add-ons | In review; until then, install from the Chrome Web Store |
 
 ### Browsers
 
@@ -67,10 +73,12 @@ Not published yet.
 | --- | --- | --- | --- |
 | Chrome, Edge, Brave and other Chromium browsers | yes | yes | Chromium, by the end-to-end check; the Edge build is only built |
 | Firefox | yes, after adding its redirect URI | yes | only built |
+| Thunderbird | yes, after adding its redirect URI | yes | not covered by the automated tests |
 | Safari | no | yes | only built |
 
 - Gmail and Outlook sign in through the browser's web auth flow (`identity.launchWebAuthFlow`). Safari has none, so only Proton works there.
-- Firefox gives the extension a different redirect URI than Chromium browsers. The settings page shows it; add it to the Google OAuth client and to the Microsoft app registration next to the Chromium one.
+- With an OAuth client of your own, register the redirect URI of every browser you use: it differs between Chrome, Edge, Firefox and an unpacked build. The settings page shows the current one.
+- Thunderbird runs the Firefox package. It has no side panel, so Mailmingo opens there as a toolbar popup.
 - The colours use the CSS `light-dark()` function: Chrome and Edge 123+, Safari 17.5+. The Firefox package asks for Firefox 140 or later.
 
 ### From source
@@ -83,11 +91,14 @@ Accounts are added in the extension's settings (the sliders icon). What each per
 
 ### Gmail
 
-Google sign-in needs an OAuth client of your own:
+The store and release builds come with a default client ID, already filled in in the settings: press "Sign in with Google". Until Google verifies the Mailmingo app, that client signs in only the test users on its list. Everyone else, and any build from source, needs an OAuth client of their own:
 
 1. In [Google Cloud Console](https://console.cloud.google.com/) create a project and enable the Gmail API.
 2. Configure the OAuth consent screen and add your Google accounts as test users.
-3. Create an OAuth client of type "Web application". As "Authorized redirect URI" enter the URL the extension shows in its settings. In Chromium it is always `https://eaknhkfmeheceiemlggiilgbocimjjmb.chromiumapp.org/`, because the manifest pins the extension ID.
+3. Create an OAuth client of type "Web application". As "Authorized redirect URI" enter the URL the extension shows in its settings. It depends on where the extension came from:
+   - Chrome Web Store: `https://bilhmihhmbbbdhdobidgbhijijnppgbn.chromiumapp.org/`
+   - Edge Add-ons: `https://ecgneonmbalokiohhggeffbibmfmjmnm.chromiumapp.org/`
+   - an unpacked Chromium build: `https://eaknhkfmeheceiemlggiilgbocimjjmb.chromiumapp.org/`, because its manifest pins the extension ID
 4. Paste the client ID into the extension's settings and press "Sign in with Google". To bake it into a build instead, copy `.env.example` to `.env` and set `WXT_GOOGLE_CLIENT_ID`.
 
 The extension asks for the `gmail.modify` scope: read, label, trash and send.
@@ -96,7 +107,7 @@ Google's flow for browser-only clients issues no refresh token. An access token 
 
 ### Outlook
 
-Works for Outlook.com, Hotmail, Live and Microsoft 365 mailboxes.
+Works for Outlook.com, Hotmail, Live and Microsoft 365 mailboxes. The store and release builds come with a default client ID: press "Sign in with Microsoft". To use an app registration of your own, or in a build from source:
 
 1. In the [Microsoft Entra admin center](https://entra.microsoft.com), register an app that accepts personal and work accounts.
 2. Add a "Single-page application" platform with the redirect URI shown in the extension's settings, and allow access tokens for the implicit flow.

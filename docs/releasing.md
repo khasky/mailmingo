@@ -45,9 +45,13 @@ The listing text is in [store-listing-copy.md](store-listing-copy.md), its trans
 
 | Store | Package | Notes |
 | --- | --- | --- |
-| Chrome Web Store | `mailmingo-<version>-chrome-store.zip` | From `pnpm zip:store` |
-| Microsoft Edge Add-ons | `mailmingo-<version>-edge-store.zip` | From `pnpm zip:store` |
-| Firefox Add-ons | `mailmingo-<version>-firefox.zip` and `-sources.zip` | From the release; the reviewer's build steps are in [amo-reviewer-build.md](amo-reviewer-build.md) |
+| [Chrome Web Store](https://chromewebstore.google.com/detail/mailmingo/bilhmihhmbbbdhdobidgbhijijnppgbn) | `mailmingo-<version>-chrome-store.zip` | Published. From `pnpm zip:store` |
+| [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/mailmingo/ecgneonmbalokiohhggeffbibmfmjmnm) | `mailmingo-<version>-edge-store.zip` | Published. From `pnpm zip:store` |
+| [Thunderbird Add-ons](https://addons.thunderbird.net/thunderbird/addon/mailmingo/) | `mailmingo-<version>-firefox.zip` and `-sources.zip` | Published. The Firefox package, under the same add-on ID |
+| Firefox Add-ons | `mailmingo-<version>-firefox.zip` and `-sources.zip` | In review. From the release; the reviewer's build steps are in [amo-reviewer-build.md](amo-reviewer-build.md) |
+| Opera add-ons | A Chromium package | In review |
+
+When a review ends, update the store table in [README.md](../README.md#from-the-stores) and `stores` in `src/data/site.ts` of the website repository.
 
 `pnpm zip:store` builds the Chromium packages without the manifest `key`. The Chrome Web Store and Edge Add-ons assign their own extension ID and refuse a package that carries a key, while every other build keeps it so that an unpacked copy has a stable ID. Run it on the released tag, with the two client ID variables set in `.env`.
 
@@ -57,6 +61,13 @@ Sign-in returns to `https://<extension id>.chromiumapp.org/` in Chromium browser
 
 - in the Google Cloud OAuth client, under "Authorized redirect URIs";
 - in the Microsoft Entra app registration, under the single-page application platform.
+
+| Install | Extension ID |
+| --- | --- |
+| Chrome Web Store | `bilhmihhmbbbdhdobidgbhijijnppgbn` |
+| Edge Add-ons | `ecgneonmbalokiohhggeffbibmfmjmnm` |
+| Unpacked Chromium build | `eaknhkfmeheceiemlggiilgbocimjjmb` |
+| Firefox and Thunderbird | `mailmingo@khasky.github.io` |
 
 The settings page of the installed extension shows the exact address. The store assigns the ID when the first package is uploaded as a draft, so the URIs can be registered before the listing goes public.
 

@@ -1,6 +1,6 @@
 # Store Listing Copy
 
-The text for the store listing forms, in English: Chrome Web Store (CWS), Microsoft Edge Add-ons and Firefox Add-ons (AMO). Each value sits in its own block, ready to paste. The same listing in the other shipped languages is in [store-listing-translations.md](store-listing-translations.md).
+The text for the store listing forms, in English: Chrome Web Store (CWS), Microsoft Edge Add-ons, Firefox Add-ons (AMO), Thunderbird Add-ons and Opera add-ons. Each value sits in its own block, ready to paste. The same listing in the other shipped languages is in [store-listing-translations.md](store-listing-translations.md).
 
 ## Extension Name
 
