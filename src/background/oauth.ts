@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
-import { browser } from "wxt/browser";
+import { type Browser, browser } from "wxt/browser";
 import { GOOGLE_AUTH_URL, MICROSOFT_AUTH_URL } from "../shared/config";
 import { t } from "../shared/i18n";
 
@@ -21,6 +21,39 @@ const PROVIDERS: Record<OAuthProvider, { name: string; url: string; scope: strin
 /** The URL to register as the redirect URI of the OAuth client. */
 export function redirectUrl(): string {
   return browser.identity?.getRedirectURL?.() ?? "";
+}
+
+const AUTH_WINDOW = { width: 800, height: 760 };
+
+/**
+ * Chromium gives the sign-in window no bounds of its own, so it takes the restored
+ * size of the last normal window, which can be too small to use. The first popup
+ * window the flow opens is grown and centred over the browser window; one that is
+ * already large enough is left alone. Returns a function that stops the watch.
+ */
+function growAuthWindow(): () => void {
+  const windows = browser.windows;
+  if (!windows?.onCreated) return () => {};
+  const onCreated = (popup: Browser.windows.Window) => {
+    if (popup.type !== "popup" || popup.id === undefined) return;
+    windows.onCreated.removeListener(onCreated);
+    // Closed before it could be resized: nothing left to grow.
+    grow(popup.id, popup.width ?? 0, popup.height ?? 0).catch(() => {});
+  };
+  const grow = async (id: number, currentWidth: number, currentHeight: number) => {
+    if (currentWidth >= AUTH_WINDOW.width && currentHeight >= AUTH_WINDOW.height) return;
+    const base = await windows.getLastFocused({ windowTypes: ["normal"] });
+    // A maximized window shows how much room the screen has; a smaller one is no limit.
+    const room: Partial<typeof AUTH_WINDOW> = base.state === "maximized" || base.state === "fullscreen" ? base : {};
+    const width = Math.max(currentWidth, Math.min(AUTH_WINDOW.width, room.width ?? AUTH_WINDOW.width));
+    const height = Math.max(currentHeight, Math.min(AUTH_WINDOW.height, room.height ?? AUTH_WINDOW.height));
+    // Never above or left of the browser window, where the title bar could leave the screen.
+    const left = (base.left ?? 0) + Math.max(0, Math.round(((base.width ?? width) - width) / 2));
+    const top = (base.top ?? 0) + Math.max(0, Math.round(((base.height ?? height) - height) / 2));
+    await windows.update(id, { width, height, left, top });
+  };
+  windows.onCreated.addListener(onCreated);
+  return () => windows.onCreated.removeListener(onCreated);
 }
 
 /**
@@ -46,7 +79,8 @@ export async function authorize(provider: OAuthProvider, clientId: string, optio
     ...(options.interactive ? (options.loginHint ? {} : { prompt: "select_account" }) : { prompt: "none" }),
   }).toString();
 
-  const finalUrl = await browser.identity.launchWebAuthFlow({ url: url.toString(), interactive: options.interactive });
+  const stopGrowing = options.interactive ? growAuthWindow() : () => {};
+  const finalUrl = await browser.identity.launchWebAuthFlow({ url: url.toString(), interactive: options.interactive }).finally(stopGrowing);
   const params = new URLSearchParams(new URL(finalUrl ?? "").hash.slice(1));
   const accessToken = params.get("access_token");
   if (params.get("state") !== state || !accessToken) throw new Error(t("errorSignInFailed", [name, params.get("error_description") ?? params.get("error") ?? t("errorNoToken")]));
