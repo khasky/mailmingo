@@ -32,15 +32,32 @@ Mailmingo is at an early stage. It is published for [Chrome](https://chromewebst
 
 The screenshots show demo accounts and messages, captured by `scripts/demo-shots.mjs`.
 
-| The merged inbox | Reading a message |
-| :-: | :-: |
-| <img src="assets/screenshots/inbox.png" alt="Inbox with messages from three accounts, each marked with its colour" width="330" /> | <img src="assets/screenshots/message.png" alt="An open message with remote images blocked" width="330" /> |
-| Every account in one list; the chips on top filter by account, a dot marks unread mail. | Click a row to read it in place. The buttons reply, open the message on the provider site, star, mark unread, archive and delete. |
-
-| Writing a message | Dark theme |
-| :-: | :-: |
-| <img src="assets/screenshots/compose.png" alt="New message form with the sending account selected" width="330" /> | <img src="assets/screenshots/inbox-dark.png" alt="The inbox in the dark theme" width="330" /> |
-| The pencil button opens a new message; choose the account to send from. | The theme follows the system or is set in the settings. |
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <strong>The merged inbox</strong><br /><br />
+      <img src="assets/screenshots/inbox.png" alt="Inbox with messages from three accounts, each marked with its colour" width="330" /><br /><br />
+      Every account in one list; the chips on top filter by account, a dot marks unread mail.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <strong>Reading a message</strong><br /><br />
+      <img src="assets/screenshots/message.png" alt="An open message with remote images blocked" width="330" /><br /><br />
+      Click a row to read it in place. The buttons reply, open the message on the provider site, star, mark unread, archive and delete.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <strong>Writing a message</strong><br /><br />
+      <img src="assets/screenshots/compose.png" alt="New message form with the sending account selected" width="330" /><br /><br />
+      The pencil button opens a new message; choose the account to send from.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <strong>Dark theme</strong><br /><br />
+      <img src="assets/screenshots/inbox-dark.png" alt="The inbox in the dark theme" width="330" /><br /><br />
+      The theme follows the system or is set in the settings.
+    </td>
+  </tr>
+</table>
 
 ## Supported providers
 
@@ -64,8 +81,8 @@ IMAP and SMTP need raw TCP connections, which no browser gives to an extension. 
 | [Chrome Web Store](https://chromewebstore.google.com/detail/mailmingo/bilhmihhmbbbdhdobidgbhijijnppgbn) | Chrome, Brave, Opera, Vivaldi, Arc and other Chromium browsers |
 | [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/mailmingo/ecgneonmbalokiohhggeffbibmfmjmnm) | Microsoft Edge |
 | [Thunderbird Add-ons](https://addons.thunderbird.net/thunderbird/addon/mailmingo/) | Thunderbird 140 or later |
-| Firefox Add-ons | In review; until then, [load it by hand](#load-it-unpacked) |
-| Opera add-ons | In review; until then, install from the Chrome Web Store |
+| [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/mailmingo/) | Firefox 140 or later |
+| [Opera add-ons](https://addons.opera.com/extensions/details/mailmingo/) | Opera |
 
 ### Browsers
 
