@@ -5,6 +5,7 @@ packages:
 # when the package that pulls it in raises its own range.
 overrides:
   css-what: ^8.1.0 # GHSA-2xp8-p559-r942, GHSA-4x64-245j-54h4, GHSA-9j36-46c5-8qff (build tooling only)
+  domutils: ^4.1.0 # GHSA-42h4-gpjh-8xhf, GHSA-67qx-9g9r-35qr and four more (build tooling only)
   katex: ^0.18.2 # GHSA-238p-pmpm-9mq7 (markdownlint math, docs lint only)
 
 allowBuilds:
