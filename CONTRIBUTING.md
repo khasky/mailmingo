@@ -19,7 +19,7 @@ The pre-PR gates talk to no real mail provider: a real mailbox cannot be reset, 
 
 - **Unit tests (`src/**/*.test.ts`, Vitest)** cover the provider modules against the mock, and the logic that needs no browser: MIME building and parsing, the SRP math against published vectors, the merged-inbox horizon, link building.
 - **The end-to-end check (`scripts/smoke.mjs`, Playwright)** builds the extension against the mock, loads it into Chromium and drives the popup. Everything that depends on the extension platform belongs here: sign-in through `launchWebAuthFlow`, storage, the badge, notifications, drafts, paging, the theme.
-- **The live suite (`e2e/`, Playwright Test)** drives the same build against the real Gmail, Microsoft Graph and Proton APIs on test accounts: send, receive, read, flag, reply, trash. It runs on a schedule and on demand, not on a pull request; [e2e/README.md](./e2e/README.md) covers the accounts and the settings.
+- **The live suite (`e2e/`, Playwright Test)** drives the same build against the real Gmail, Microsoft Graph and Proton APIs on test accounts: send, receive, read, flag, reply, trash. It runs on demand, not on a pull request; [e2e/README.md](./e2e/README.md) covers the accounts and the settings.
 
 A change to how a provider answers is made in the mock first, with the provider's real response as the reference, so the unit tests and the end-to-end check keep agreeing on it.
 

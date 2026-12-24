@@ -65,7 +65,7 @@ Put the test account's sign-in into `E2E_PROTON_USERNAME` and `E2E_PROTON_PASSWO
 
 ## CI
 
-`.github/workflows/e2e-live.yml` runs the suite every Monday and on demand. It is not a required check of a pull request: it depends on services this repository does not control. It reads the same names as repository secrets, which `gh` can take straight from the file:
+`.github/workflows/e2e-live.yml` runs the suite on demand (Actions → Live end-to-end → Run workflow). It is not a required check of a pull request: it depends on services this repository does not control. It reads the same names as repository secrets, which `gh` can take straight from the file:
 
 ```bash
 gh secret set -f .env.e2e -R khasky/mailmingo

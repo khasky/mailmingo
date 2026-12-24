@@ -2,11 +2,9 @@ name: Live end-to-end
 
 # Drives the built extension against the real Gmail, Microsoft Graph and Proton
 # APIs on dedicated test accounts (e2e/README.md). It depends on services this
-# repository does not control, so it runs on a schedule and on demand, and is
-# not a required check of a pull request.
+# repository does not control, so it runs on demand only, and is not a required
+# check of a pull request.
 on:
-  schedule:
-    - cron: "17 5 * * 1"
   workflow_dispatch:
 
 permissions:
