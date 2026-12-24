@@ -168,14 +168,13 @@ Full policy: https://mailmingo.org/privacy
 
 ## Release notes
 
-For version 0.1.0.
+For version 0.1.1.
 
 ```text
-First release.
-- One inbox for Gmail, Outlook and Proton Mail accounts, in the toolbar popup or the side panel.
-- Read, reply and write in plain text; mark read or unread, star, archive, move to trash.
-- Unread badge and new-mail notifications.
-- Light, dark and system themes; 26 interface languages.
+- Reading a message also marks the earlier ones in its conversation as read, so the conversation no longer stays unread on the provider's site.
+- Adding an account has its own screen, with clearer steps.
+- Common errors are shown in the language of the interface.
+- The Google and Microsoft sign-in window opens at a usable size.
 ```
 
 ## Notes to reviewer (AMO, 3000 characters)
