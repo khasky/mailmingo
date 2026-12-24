@@ -2,6 +2,18 @@
 
 All notable changes are documented here. The format follows [Conventional Commits](https://www.conventionalcommits.org/) and the version scheme is [Semantic Versioning](https://semver.org/).
 
+## [0.1.1](https://github.com/khasky/mailmingo/compare/v0.1.0...v0.1.1) (2026-12-24)
+
+### Features
+
+* **settings:** move adding an account to its own screen ([f9dd96e](https://github.com/khasky/mailmingo/commit/f9dd96e6a846a11086bc4505d3d3df06d63b4f9b))
+
+### Bug Fixes
+
+* **i18n:** show common errors in the interface language ([1cd7206](https://github.com/khasky/mailmingo/commit/1cd7206a6c98f1f4e0178ab5c545083215303ca0))
+* mark the earlier messages of a conversation read ([11bb4bd](https://github.com/khasky/mailmingo/commit/11bb4bdb3a895086e7f5f57f0b6f7e46cd74d27a))
+* **oauth:** grow the sign-in window the browser opens too small ([e2f8996](https://github.com/khasky/mailmingo/commit/e2f8996f5b32e3c79ace5990fd6abbe816858e3a))
+
 ## 0.1.0 (2026-12-20)
 
 ### Features

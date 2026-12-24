@@ -1,6 +1,6 @@
 {
   "name": "mailmingo",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "One inbox for your Gmail, Outlook and Proton Mail accounts in the browser toolbar or side panel.",
   "keywords": [
