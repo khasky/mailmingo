@@ -51,7 +51,6 @@ const providers: Provider[] = [
 ];
 
 const run = Date.now().toString(36);
-const literal = (text: string): RegExp => new RegExp(`^${text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}$`);
 
 for (const provider of providers) {
   // Outside the group below, which is skipped as a whole when a setting is missing.
@@ -72,7 +71,7 @@ for (const provider of providers) {
     let address = "";
     let blocked = "";
 
-    const row = (title: string): Locator => page.locator(".row").filter({ has: page.locator(".subject", { hasText: literal(title) }) });
+    const row = (title: string): Locator => page.locator(".row").filter({ has: page.locator(".subject").and(page.getByText(title, { exact: true })) });
 
     // The button stays disabled for as long as the request to the provider runs.
     const refresh = async () => {
