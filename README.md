@@ -26,7 +26,7 @@ A free, open source browser extension that puts your Gmail, Outlook and Proton M
 - **26 interface languages**, following the language of the browser; see [docs/localization.md](docs/localization.md).
 - **No server of its own.** The extension talks to the mail providers directly; nothing passes through a Mailmingo backend, because there is none.
 
-Mailmingo is at an early stage. It is published for [Chrome](https://chromewebstore.google.com/detail/mailmingo/bilhmihhmbbbdhdobidgbhijijnppgbn), [Edge](https://microsoftedge.microsoft.com/addons/detail/mailmingo/ecgneonmbalokiohhggeffbibmfmjmnm) and [Thunderbird](https://addons.thunderbird.net/thunderbird/addon/mailmingo/); the Firefox and Opera listings are in review.
+Mailmingo is at an early stage. It is published for [Chrome](https://chromewebstore.google.com/detail/mailmingo/bilhmihhmbbbdhdobidgbhijijnppgbn), [Edge](https://microsoftedge.microsoft.com/addons/detail/mailmingo/ecgneonmbalokiohhggeffbibmfmjmnm), [Thunderbird](https://addons.thunderbird.net/thunderbird/addon/mailmingo/) and [Firefox](https://addons.mozilla.org/firefox/addon/mailmingo/); the Opera listing is in review.
 
 ## Screenshots
 

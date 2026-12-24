@@ -48,7 +48,7 @@ The listing text is in [store-listing-copy.md](store-listing-copy.md), its trans
 | [Chrome Web Store](https://chromewebstore.google.com/detail/mailmingo/bilhmihhmbbbdhdobidgbhijijnppgbn) | `mailmingo-<version>-chrome-store.zip` | Published. From `pnpm zip:store` |
 | [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/mailmingo/ecgneonmbalokiohhggeffbibmfmjmnm) | `mailmingo-<version>-edge-store.zip` | Published. From `pnpm zip:store` |
 | [Thunderbird Add-ons](https://addons.thunderbird.net/thunderbird/addon/mailmingo/) | `mailmingo-<version>-firefox.zip` and `-sources.zip` | Published. The Firefox package, under the same add-on ID |
-| Firefox Add-ons | `mailmingo-<version>-firefox.zip` and `-sources.zip` | In review. From the release; the reviewer's build steps are in [amo-reviewer-build.md](amo-reviewer-build.md) |
+| [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/mailmingo/) | `mailmingo-<version>-firefox.zip` and `-sources.zip` | Published. From the release; the reviewer's build steps are in [amo-reviewer-build.md](amo-reviewer-build.md) |
 | Opera add-ons | A Chromium package | In review |
 
 When a review ends, update the store table in [README.md](../README.md#from-the-stores) and `stores` in `src/data/site.ts` of the website repository.
